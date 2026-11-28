@@ -133,6 +133,7 @@ const updatedStr = d.updatedDate ? formatDate(d.updatedDate, lang) : null;
   description={d.description}
   altPath={hreflangAltPath}
   ogImage={d.cover}
+  ogImageAlt={d.cover ? d.coverAlt : undefined}
 >
   <Nav lang={lang} altLang={altLang} altLangPath={navAltLangPath} />
 

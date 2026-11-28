@@ -115,8 +115,9 @@ pubDate: 2026-06-16            # date du jour (date +%F)
 draft: false                   # false = publié
 ---
 ```
-> `author` vaut « Anthony Profit » par défaut (ne pas le mettre). `cover` est
-> optionnel (laisser vide : retombe sur /og.png). Tags FR vs EN peuvent différer
+> `author` vaut « Anthony Profit » par défaut (ne pas le mettre). `cover` vaut
+> `/blog/<slug-fr>.jpg` quand la routine a généré l'image avec Magnific (`.claude/blog/ROUTINE.md` §4), avec
+> `coverAlt` ; sans image, laisser vide : retombe sur /og.png. Tags FR vs EN peuvent différer
 > (ex. `IA` ↔ `AI`).
 
 **Corps MDX** — juste après le frontmatter, importe ce dont tu te sers :

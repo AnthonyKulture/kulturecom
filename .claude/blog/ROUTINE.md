@@ -66,6 +66,25 @@ et sur l'EN avant d'écrire les fichiers. Règles dures :
   identiques font disparaître une des deux versions).
 - Ajoute une ligne FR et une ligne EN dans la section Guides de `public/llms.txt` (même format que les lignes
   existantes).
+- Image de couverture (partage social et image du schéma `BlogPosting`, pas affichée dans la page), générée avec le
+  connecteur Magnific (ex-Freepik, abonnement Premium ; jamais Higgsfield) :
+  1. Prompt en anglais, 60 à 100 mots : photographie éditoriale sobre liée au sujet, ancrée à Nice, Cannes ou
+     Monaco quand l'article l'est (façades, port, Promenade, commerce local, bureau lumineux face à la mer…),
+     lumière naturelle méditerranéenne, palette froide et claire proche du site (blanc, gris, un bleu Méditerranée),
+     cadrage large avec de l'air. Toujours : no text, no logos, no screens with readable UI, no watermark, no
+     recognizable faces, not an illustration. Jamais un vrai commerce, une vraie marque ou une personne réelle.
+  2. `images_generate` avec `{ prompt, mode: "imagen-nano-banana-2-1", aspectRatio: "16:9", resolution: "2k",
+     count: 1 }` (65 crédits), sans `brandKitId`. Puis `creations_wait` avec l'identifiant (sans `timeoutSeconds`),
+     jusqu'à `allTerminal`, et `creations_read` pour la regarder. Rendu douteux : une seule nouvelle génération.
+  3. `creations_register_download` avec l'identifiant, puis :
+     ```bash
+     curl -sL -o /tmp/<slug-fr>.png "<results.url>" && node .claude/blog/cover.mjs <slug-fr> /tmp/<slug-fr>.png
+     ```
+     Le script écrit `public/blog/<slug-fr>.jpg` (1200 × 630).
+  4. Dans les deux .mdx : `cover: /blog/<slug-fr>.jpg` et `coverAlt:` (description courte de l'image, en FR dans le
+     .mdx FR, en EN dans le .mdx EN).
+  Si Magnific est indisponible ou si deux générations échouent : pas de `cover` (repli sur `/og.png`), et le
+  compte-rendu le dit. Ça ne bloque pas l'article.
 - Optionnel : si le sujet appelle un dessin spécifique sur l'index, ajoute une entrée à `BY_KEY` dans
   `src/components/blog/PostDrawing.astro` en réutilisant une figure existante (`serp`, `chat`, `ads`, `aiSerp`, `chart`,
   `coast` + `city`, `profile`, `langs`). Ne modifie rien d'autre dans les composants.
@@ -109,7 +128,9 @@ et sur l'EN avant d'écrire les fichiers. Règles dures :
    ```bash
    grep -cE '\]\(/(en/)?(seo-geo|creation-site-internet|web-development|identite-de-marque|brand-design|outils-applications-ia|apps-ai-tools)/\)' src/content/blog/fr/<slug-fr>.mdx src/content/blog/en/<slug-en>.mdx
    ```
-6. Le script du pack sort `OK` (code 1 = règle non respectée, code 2 = texte qui déborde : corrige et relance).
+6. Si une couverture existe : ouvre `public/blog/<slug-fr>.jpg` avec `Read` (sujet cohérent, aucun texte, rien de
+   déformé) et vérifie qu'elle sort dans les balises : `grep -c 'og:image" content="[^"]*/blog/<slug-fr>.jpg' dist/blog/<slug-fr>/index.html` = 1.
+7. Le script du pack sort `OK` (code 1 = règle non respectée, code 2 = texte qui déborde : corrige et relance).
    Ouvre `card.jpg`, la cover, la slide `list` et la slide `cta` avec `Read` et vérifie : texte lisible, rien de coupé,
    accents corrects, un seul passage en bleu par visuel. Un pack raté ne bloque pas l'article : publie l'article sans
    le pack et signale-le dans le compte-rendu.
@@ -120,6 +141,7 @@ Si une étape échoue et que tu ne peux pas la corriger proprement : ne pousse r
 git pull --rebase origin main
 git add src/content/blog/fr/<slug-fr>.mdx src/content/blog/en/<slug-en>.mdx public/llms.txt .claude/blog/BACKLOG.md \
   .claude/blog/social/<slug-fr>/
+# + public/blog/<slug-fr>.jpg si une couverture a été générée
 # + src/components/blog/PostDrawing.astro si modifié
 git commit -m "feat(blog): <titre FR court>" -m "Co-Authored-By: Claude <noreply@anthropic.com>"
 git push origin main
@@ -131,5 +153,6 @@ Après le push, envoie le pack avec `SendUserFile` (`status: "proactive"`) : `ca
 publié). La routine ne publie rien sur Instagram elle-même.
 
 ## 7. Compte-rendu final
-Sujet, mot-clé principal, URLs FR et EN, dossier du pack Instagram et titre de la cover, nombre de mots FR, liens internes, sources pour chaque chiffre clé, points
+Sujet, mot-clé principal, URLs FR et EN, image de couverture (fichier et crédits Magnific, ou raison de l'absence),
+dossier du pack Instagram et titre de la cover, nombre de mots FR, liens internes, sources pour chaque chiffre clé, points
 incertains, hash du commit et confirmation du push.
