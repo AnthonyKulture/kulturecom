@@ -1,0 +1,84 @@
+{
+  "card": {
+    "kicker": "SEO yachting · Côte d'Azur",
+    "title": "Ton client charter te cherche *en anglais*",
+    "subtitle": "Pages par yacht, par destination et par salon : ce qui fait sortir une société de yachting sur Google et dans ChatGPT."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "SEO yachting · Monaco, Antibes, Cannes",
+      "title": "Ton client charter te cherche *depuis Londres*.",
+      "body": "Ce qui fait sortir une société de yachting sur Google et dans ChatGPT."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Le constat",
+      "title": "Il tape *en anglais*, de loin.",
+      "body": "« Yacht charter Monaco Grand Prix », « boat rental Antibes with skipper » : ta version anglaise se travaille comme la version principale."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les fiches yachts",
+      "title": "Une description *qui n'existe pas ailleurs*.",
+      "body": "Le même yacht figure chez plusieurs courtiers avec le texte de la brochure. Face à des pages identiques, Google choisit lui-même laquelle montrer."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Le calendrier",
+      "title": "Les salons se préparent *des mois avant*.",
+      "body": "Cannes Yachting Festival du 7 au 12 septembre 2027, Monaco Yacht Show du 22 au 25 septembre 2027 (sites officiels des deux salons)."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les IA",
+      "title": "ChatGPT ne donne *jamais la même liste*.",
+      "body": "Même question sur la location de yacht à Nice posée 3 fois : 14 noms cités, 3 seulement à chaque fois (mon baromètre IA de Nice, novembre 2026)."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Par où commencer",
+      "title": "Ta *checklist*",
+      "items": [
+        {
+          "t": "Une version anglaise réécrite",
+          "sub": "Avec les mots que tapent tes clients"
+        },
+        {
+          "t": "Une fiche en texte par yacht",
+          "sub": "Cabines, équipage, tarif, port d'embarquement"
+        },
+        {
+          "t": "Une page par événement",
+          "sub": "Publiée dès l'automne pour la saison suivante"
+        },
+        {
+          "t": "OAI-SearchBot autorisé",
+          "sub": "Dans le robots.txt, pour ChatGPT search"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Parlons-en",
+      "title": "Visible sur Google *et dans les IA*.",
+      "body": "Le guide complet est en lien dans la bio.",
+      "cta": "DM « YACHT » et on regarde ton site ensemble."
+    }
+  ],
+  "caption": "Ta société de yachting sort-elle quand un client tape « yacht charter Monaco » depuis Londres ?\n\nLe SEO yachting sur la Côte d'Azur se travaille d'abord en anglais : une fiche en texte par yacht, une page par destination au départ de Cannes, Antibes ou Monaco, et une page par salon publiée des mois avant. Ce sont aussi ces pages que ChatGPT et Gemini lisent quand on leur demande un courtier ou une location de yacht.\n\nEnregistre ce post pour ta prochaine mise à jour de site, et envoie-le à un courtier ou un loueur de la côte. Le guide complet (SEO yachting, charter Monaco, Antibes, Cannes) est en lien dans la bio.",
+  "hashtags": [
+    "#yachting",
+    "#yachtcharter",
+    "#seolocal",
+    "#monaco",
+    "#cotedazur"
+  ],
+  "stories": [
+    "Le visuel carré (card.jpg) avec un sticker lien vers https://anthonyprofit.com/blog/seo-yachting-charter-cote-azur/ : « Le guide complet est ici ».",
+    "Sondage sur fond uni : « Ton site de yachting, il est d'abord écrit… » Réponses : « En français » / « En anglais ».",
+    "Slide 05 du carrousel (les IA) avec le texte : « 14 noms cités, 3 seulement à chaque fois. Tu as déjà demandé à ChatGPT qui il recommande ? »",
+    "Boîte à questions : « Ta question sur Google ou ChatGPT pour ton activité de yachting ? » (les réponses donnent les prochains sujets)."
+  ],
+  "reel": "Plan 1, texte à l'écran : « Ton yacht sur Google ». Face caméra sur le quai de Port Vauban à Antibes : « Le même yacht est souvent en ligne chez plusieurs courtiers, avec le texte de la brochure recopié partout. Quand Google voit des pages identiques, il choisit lui-même laquelle montrer, et c'est rarement celle du petit courtier. Alors écris ta propre description : ce que tu as vu à bord, pour quel groupe le bateau convient, l'itinéraire que tu conseilles au départ d'Antibes. C'est aussi ce texte que ChatGPT lit quand on lui demande un charter. » Fin : « Le guide complet est en lien dans ma bio. »"
+}
