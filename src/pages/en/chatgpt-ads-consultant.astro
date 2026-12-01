@@ -1,0 +1,12 @@
+---
+import BaseLayout from "~/layouts/BaseLayout.astro";
+import Nav from "~/components/Nav.astro";
+import ChatgptAdsPage from "~/components/ChatgptAdsPage.astro";
+
+const lang = "en" as const;
+---
+
+<BaseLayout lang={lang} pathname="/en/chatgpt-ads-consultant/" altPath="/consultant-chatgpt-ads/">
+  <Nav lang={lang} altLang="fr" altLangPath="/consultant-chatgpt-ads/" />
+  <ChatgptAdsPage lang={lang} />
+</BaseLayout>

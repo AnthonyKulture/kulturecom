@@ -1,0 +1,12 @@
+---
+import BaseLayout from "~/layouts/BaseLayout.astro";
+import Nav from "~/components/Nav.astro";
+import GbpPage from "~/components/GbpPage.astro";
+
+const lang = "en" as const;
+---
+
+<BaseLayout lang={lang} pathname="/en/google-business-profile-optimization/" altPath="/optimisation-google-business-profile/">
+  <Nav lang={lang} altLang="fr" altLangPath="/optimisation-google-business-profile/" />
+  <GbpPage lang={lang} />
+</BaseLayout>

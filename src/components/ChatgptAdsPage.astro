@@ -1,0 +1,404 @@
+---
+// "Consultant ChatGPT Ads" landing page (FR + EN). The ChatGPT Ads offer and
+// the Google Ads + ChatGPT Ads pack live on the SEO & GEO page: this page
+// answers the ChatGPT Ads queries and reuses those offers (same source), so
+// prices, timelines and commitments never differ between the two.
+import type { Lang } from "~/i18n/ui";
+import CTA from "~/components/CTA.astro";
+import Eyebrow from "~/components/Eyebrow.astro";
+import { AREA_SERVED } from "~/lib/schema";
+import { getPosts, postPath } from "~/lib/blog";
+import { getServicePage, offerPriceText } from "~/lib/service-pages";
+import { COMMITMENT, DELAY, PRICE, formatPrice } from "~/lib/facts";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const isFr = lang === "fr";
+const seo = getServicePage("seo", lang)!;
+const pathname = isFr ? "/consultant-chatgpt-ads/" : "/en/chatgpt-ads-consultant/";
+const canonical = new URL(pathname, Astro.site).toString();
+const homeUrl = new URL(isFr ? "/" : "/en/", Astro.site).toString();
+const seoUrl = new URL(seo.path[lang], Astro.site).toString();
+const eur = (k: keyof typeof PRICE): string => formatPrice(PRICE[k], lang);
+
+const offers = seo.content.offers.filter((o) => o.price === "chatgptAdsLaunch" || o.price === "adsComboLaunch");
+// Position of the ChatGPT Ads offer in the SEO & GEO list: the project form
+// opens on it.
+const adsOffer = seo.content.offers.findIndex((o) => o.price === "chatgptAdsLaunch");
+
+const GUIDE_KEYS = ["chatgpt-ads", "chatgpt-ads-premiere-campagne", "seo-geo-chatgpt", "mesurer-visibilite-ia"];
+const guides = (await getPosts(lang))
+  .filter((p) => GUIDE_KEYS.includes(p.data.translationKey))
+  .sort((a, b) => GUIDE_KEYS.indexOf(a.data.translationKey) - GUIDE_KEYS.indexOf(b.data.translationKey));
+
+const OPENAI_HELP = "https://help.openai.com/en/articles/20001047-ads-in-chatgpt";
+
+const c = isFr
+  ? {
+      name: "Consultant ChatGPT Ads",
+      h1: ["Consultant ChatGPT Ads :", "votre annonce sous la réponse de ChatGPT."],
+      lead: `Je lance et je gère vos campagnes de publicité dans ChatGPT, pour les entreprises de Nice, de la Côte d'Azur et de toute la France. Lancement en ${DELAY.chatgptAdsLaunch.fr} pour ${eur("chatgptAdsLaunch")}, puis ${eur("chatgptAdsMonthly")} par mois de suivi, budget publicitaire en plus.`,
+      facts: [`Lancement en ${DELAY.chatgptAdsLaunch.fr}`, "Suivi RGPD des conversions", "Réponse sous 48 h", "Nice et à distance"],
+      ctaStart: "Lancer ma campagne",
+      callback: "Être rappelé",
+      whatTitle: "Qu'est-ce que ChatGPT Ads ?",
+      what: [
+        "ChatGPT Ads est la régie publicitaire d'OpenAI. Une entreprise paie pour qu'une annonce (un titre, un texte court, un lien) s'affiche sous la réponse de ChatGPT quand la conversation touche à ce qu'elle vend. L'annonce est séparée de la réponse et marquée « sponsorisé ».",
+        "Les annonces sont diffusées en France depuis le 24 août 2026, et l'Ads Manager en libre-service est ouvert aux annonceurs éligibles depuis le 31 août 2026, encore en bêta. Elles ne s'affichent qu'aux comptes Free et Go : les abonnés Plus, Pro, Business, Enterprise et Edu n'en voient pas.",
+        "Il n'y a pas de mots-clés à acheter. On décrit les contextes de conversation où l'annonce doit apparaître, on choisit les zones, et on paie au clic ou à l'impression. En Europe, le ciblage est uniquement contextuel : il ne s'appuie ni sur l'historique des conversations ni sur la mémoire. OpenAI s'engage à ce que les annonces n'influencent pas les réponses.",
+      ],
+      helpLabel: "La page d'aide d'OpenAI sur les annonces",
+      doTitle: "Ce que je fais pour votre campagne",
+      do: [
+        { title: "Le cadrage", body: "Votre offre, votre zone et votre budget : je vous dis franchement si ChatGPT Ads a du sens pour votre activité, ou si le budget sera mieux placé ailleurs." },
+        { title: "Le compte", body: "Ouverture et vérification du compte annonceur, moyen de paiement à votre nom : le budget est payé directement à OpenAI et vous le gardez en main." },
+        { title: "Les contextes et les annonces", body: "Les contextes de conversation où vos clients se renseignent, ceux où vous ne voulez pas apparaître (« Negative Phrases » quand le compte y a accès), puis des annonces rédigées et testées." },
+        { title: "La page d'arrivée", body: "Une page qui dit clairement ce que vous vendez, où et pour qui : elle sert au rapprochement avec les conversations, et c'est elle qui transforme le clic en contact." },
+        { title: "Le suivi des conversions", body: "Pixel OpenAI branché sur votre bandeau cookies, comme l'exige la CNIL, API Conversions quand c'est possible, liens tagués pour lire ce canal dans GA4." },
+        { title: "L'optimisation mensuelle", body: "Budget, contextes et annonces ajustés chaque mois, et un rapport croisé avec vos citations dans les réponses de ChatGPT." },
+      ],
+      forTitle: "Pour quelles entreprises ?",
+      for: "Mon critère : un panier moyen élevé, une décision préparée en amont, souvent en discutant avec une IA, et une offre qui se décrit bien. Hôtels et villas, immobilier de prestige, location de yachts, événementiel : à tester. Restaurants et dépannage, où le client décide en quelques secondes sur Google Maps : plutôt attendre. Santé : les conversations de santé sont exclues des annonces. Sur la Côte d'Azur, gardez en tête qu'un client qui paie ChatGPT Plus ou Pro ne voit jamais d'annonce.",
+      geoTitle: "Payer sous la réponse, ou être cité dedans",
+      geo: "ChatGPT Ads vous place sous la réponse, contre paiement, sans rien changer à ce que dit l'IA. Le GEO travaille la réponse elle-même : faire en sorte que ChatGPT vous cite parce qu'il comprend votre entreprise et lui fait confiance. Les deux se complètent : si la réponse recommande trois concurrents, votre annonce arrive après trois recommandations qui semblent neutres. Je conseille donc de poser les fondations organiques, puis de mettre du budget là où un contact vaut cher.",
+      geoLink: "Consultant GEO à Nice",
+      offersTitle: "Les formules",
+      offersNote: `Budget publicitaire en plus, payé directement à OpenAI (et à Google pour le pack). Suivi mensuel obligatoire et engagement de ${COMMITMENT.ads} mois, le temps que les campagnes apprennent. Prix nets (TVA non applicable).`,
+      offersLink: "Toutes les formules SEO, GEO et publicité",
+      delay: "Délai",
+      term: "Engagement",
+      faqTitle: "Questions fréquentes",
+      faq: [
+        { q: "Agence ou consultant : qui peut gérer une campagne ChatGPT Ads ?", a: `En France, deux voies existent : confier la campagne à une agence ou à un partenaire, ou ouvrir soi-même un compte sur ads.openai.com, en libre-service (bêta), après avoir fait vérifier son entreprise. Seul, il faut écrire les contextes, les annonces, la page d'arrivée et brancher un suivi conforme au RGPD. Je le fais en consultant indépendant, depuis Nice : lancement en ${DELAY.chatgptAdsLaunch.fr} pour ${eur("chatgptAdsLaunch")}, puis ${eur("chatgptAdsMonthly")} par mois.` },
+        { q: "ChatGPT Ads est-il disponible en France ?", a: "Oui. Les annonces sont diffusées en France depuis le 24 août 2026, et l'Ads Manager en libre-service est ouvert aux annonceurs éligibles depuis le 31 août 2026, encore en version bêta. Certaines catégories d'annonceurs ne sont pas encore éligibles." },
+        { q: "Combien coûte la publicité dans ChatGPT ?", a: `Il n'y a pas de budget minimum en libre-service selon le Blog du Modérateur, et OpenAI ne publie pas de grille de prix : la même source évoque un coût par clic de 3 à 5 $, à prendre comme un ordre de grandeur qui varie selon les secteurs. À ce budget s'ajoute la gestion : chez moi, ${eur("chatgptAdsLaunch")} pour le lancement puis ${eur("chatgptAdsMonthly")} par mois (${COMMITMENT.ads} mois d'engagement), ou ${eur("adsComboLaunch")} puis ${eur("adsComboMonthly")} par mois avec Google Ads. Prix nets, TVA non applicable.` },
+        { q: "Payer ChatGPT Ads améliore-t-il ma place dans les réponses ?", a: "Non. OpenAI s'engage à ce que les annonces n'influencent pas les réponses, et les annonceurs ne reçoivent que des statistiques agrégées, jamais le contenu des conversations. Pour être cité dans la réponse elle-même, il faut travailler le GEO.", link: { href: "/consultant-geo-nice/", label: "Consultant GEO à Nice" } },
+        { q: "Les annonces ChatGPT sont-elles personnalisées en Europe ?", a: "Pas pour l'instant. Dans l'Espace économique européen et en Suisse, le ciblage repose sur le contexte de la conversation en cours, la langue, l'appareil, l'heure et la localisation approximative, sans historique ni mémoire." },
+        { q: "Pouvez-vous garantir un coût par clic ou des ventes ?", a: "Non, personne ne le peut sur une plateforme aussi jeune. Je fixe avec vous un budget de test et une date de bilan, pour décider sur des chiffres réels. Si votre activité fait partie de celles qui devraient attendre, je vous le dis avant de lancer quoi que ce soit." },
+      ],
+      guidesTitle: "Guides pour aller plus loin",
+      seoLink: "Tout le service SEO & GEO",
+    }
+  : {
+      name: "ChatGPT Ads consultant",
+      h1: ["ChatGPT Ads consultant:", "your ad right below ChatGPT's answer."],
+      lead: `I launch and manage your advertising campaigns in ChatGPT, for businesses in Nice, on the French Riviera and across France. Launch in ${DELAY.chatgptAdsLaunch.en} for ${eur("chatgptAdsLaunch")}, then ${eur("chatgptAdsMonthly")} a month of management, ad budget on top.`,
+      facts: [`Launch in ${DELAY.chatgptAdsLaunch.en}`, "GDPR-compliant tracking", "Reply within 2 business days", "Nice and remote"],
+      ctaStart: "Launch my campaign",
+      callback: "Get a call back",
+      whatTitle: "What is ChatGPT Ads?",
+      what: [
+        "ChatGPT Ads is OpenAI's ad platform. A business pays for an ad (a headline, a short text, a link) to show below ChatGPT's answer when the conversation touches on what it sells. The ad is kept apart from the answer and labelled \"sponsored\".",
+        "Ads have run in France and across Europe since 24 August 2026, and the self-serve Ads Manager has been open to eligible advertisers since 31 August 2026, still in beta. They only show on Free and Go accounts: Plus, Pro, Business, Enterprise and Edu subscribers don't see them.",
+        "There are no keywords to buy. You describe the conversation contexts where the ad should appear, pick locations, and pay per click or per impression. In Europe, targeting is contextual only: it doesn't use chat history or memory. OpenAI commits to ads not influencing the answers.",
+      ],
+      helpLabel: "OpenAI's help page on ads",
+      doTitle: "What I do for your campaign",
+      do: [
+        { title: "Scoping", body: "Your offer, your area and your budget: I tell you frankly whether ChatGPT Ads makes sense for your business, or whether the budget is better spent elsewhere." },
+        { title: "The account", body: "Advertiser account opened and verified, payment method in your name: the budget is paid directly to OpenAI and stays in your hands." },
+        { title: "Contexts and ads", body: "The conversation contexts where your customers do their research, those where you don't want to appear (\"Negative Phrases\" when the account has access), then ads written and tested." },
+        { title: "The landing page", body: "A page that says clearly what you sell, where and to whom: it's used to match conversations, and it's what turns the click into a lead." },
+        { title: "Conversion tracking", body: "OpenAI pixel wired to your cookie banner, as the French data authority (CNIL) requires, Conversions API where possible, tagged links to read this channel in GA4." },
+        { title: "Monthly optimization", body: "Budget, contexts and ads adjusted every month, and a report cross-checked with your citations in ChatGPT's answers." },
+      ],
+      forTitle: "Which businesses is it for?",
+      for: "My rule of thumb: a high average order, a decision prepared in advance, often by chatting with an AI, and an offer that's easy to describe. Hotels and villas, luxury real estate, yacht charter, events: worth testing. Restaurants and emergency repairs, where customers decide in seconds on Google Maps: better wait. Health: health conversations are excluded from ads. On the Riviera, keep in mind that a customer paying for ChatGPT Plus or Pro never sees an ad.",
+      geoTitle: "Pay below the answer, or get cited in it",
+      geo: "ChatGPT Ads places you below the answer, for a fee, without changing what the AI says. GEO works on the answer itself: getting ChatGPT to cite you because it understands and trusts your business. The two complement each other: if the answer recommends three competitors, your ad comes after three recommendations that look neutral. So I advise laying the organic foundations first, then putting budget where a lead is worth a lot.",
+      geoLink: "GEO consultant in Nice",
+      offersTitle: "Packages",
+      offersNote: `Ad budget on top, paid directly to OpenAI (and to Google for the pack). Monthly management required, ${COMMITMENT.ads}-month commitment, so the campaigns have time to learn. Net prices (no VAT charged).`,
+      offersLink: "All SEO, GEO and ads packages",
+      delay: "Timeline",
+      term: "Commitment",
+      faqTitle: "Frequently asked questions",
+      faq: [
+        { q: "Agency or consultant: who can run a ChatGPT Ads campaign?", a: `In France, there are two routes: hand the campaign to an agency or a partner, or open an account yourself on ads.openai.com, self-serve (beta), once your business is verified. On your own, you write the contexts, the ads and the landing page, and set up GDPR-compliant tracking. I do it as an independent consultant, from Nice: launch in ${DELAY.chatgptAdsLaunch.en} for ${eur("chatgptAdsLaunch")}, then ${eur("chatgptAdsMonthly")} a month.` },
+        { q: "Is ChatGPT Ads available in France?", a: "Yes. Ads have run in France since 24 August 2026, and the self-serve Ads Manager has been open to eligible advertisers since 31 August 2026, still in beta. Some advertiser categories aren't eligible yet." },
+        { q: "How much does advertising in ChatGPT cost?", a: `There's no minimum budget in self-serve according to Blog du Modérateur, and OpenAI publishes no rate card: the same source mentions a cost per click of $3 to $5, to be read as a rough order of magnitude that varies by sector. Management comes on top of that budget: with me, ${eur("chatgptAdsLaunch")} for the launch then ${eur("chatgptAdsMonthly")} a month (${COMMITMENT.ads}-month commitment), or ${eur("adsComboLaunch")} then ${eur("adsComboMonthly")} a month together with Google Ads. Net prices, no VAT charged.` },
+        { q: "Does paying for ChatGPT Ads improve my place in the answers?", a: "No. OpenAI commits to ads not influencing the answers, and advertisers only get aggregated statistics, never the content of conversations. To get cited in the answer itself, you need GEO.", link: { href: "/en/geo-consultant-nice/", label: "GEO consultant in Nice" } },
+        { q: "Are ChatGPT ads personalized in Europe?", a: "Not for now. In the European Economic Area and Switzerland, targeting relies on the context of the current conversation, language, device, time and approximate location, with no history or memory." },
+        { q: "Can you guarantee a cost per click or sales?", a: "No, nobody can on such a young platform. We set a test budget and a review date together, so you decide on real figures. If your business is one that should wait, I tell you before launching anything." },
+      ],
+      guidesTitle: "Guides to go further",
+      seoLink: "The full SEO & GEO service",
+    };
+
+const h2 = "font-display text-[clamp(26px,2.8vw,40px)] leading-[1.15] text-[var(--color-ink)]";
+const sheet = (n: string, fr: string, en: string): string => (isFr ? `Planche ${n} · ${fr}` : `Sheet ${n} · ${en}`);
+const geoPath = isFr ? "/consultant-geo-nice/" : "/en/geo-consultant-nice/";
+
+// Structured data — Service + FAQPage + 3-level breadcrumb, joined to the
+// global graph (BaseLayout) by @id.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": `${canonical}#service`,
+      "name": c.name,
+      "serviceType": "ChatGPT Ads campaign management",
+      "url": canonical,
+      "description": c.lead,
+      "provider": { "@id": `${Astro.site}#service` },
+      "areaServed": AREA_SERVED,
+      "isRelatedTo": { "@id": `${seoUrl}#service` },
+      "isPartOf": { "@id": `${Astro.site}#website` },
+      "inLanguage": isFr ? "fr-FR" : "en-US",
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonical}#faq`,
+      "inLanguage": isFr ? "fr-FR" : "en-US",
+      "mainEntity": c.faq.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a },
+      })),
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${canonical}#breadcrumb`,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": isFr ? "Accueil" : "Home", "item": homeUrl },
+        { "@type": "ListItem", "position": 2, "name": seo.content.name, "item": seoUrl },
+        { "@type": "ListItem", "position": 3, "name": c.name, "item": canonical },
+      ],
+    },
+  ],
+};
+---
+
+<main id="main-content" class="bg-[var(--color-bg)] text-[var(--color-ink)]">
+
+  {/* ========== HERO ========== */}
+  <section class="px-4 pb-14 pt-24 sm:px-6 md:px-12 md:pb-20 md:pt-32">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <nav aria-label={isFr ? "Fil d'Ariane" : "Breadcrumb"} class="text-[15px] text-[var(--color-ink-muted)]">
+        <a href={isFr ? "/" : "/en/"} class="underline-offset-4 hover:underline">{isFr ? "Accueil" : "Home"}</a>
+        <span aria-hidden="true"> / </span>
+        <a href={seo.path[lang]} class="underline-offset-4 hover:underline">{seo.content.name}</a>
+        <span aria-hidden="true"> / </span>
+        <span aria-current="page" class="text-[var(--color-ink)]">{c.name}</span>
+      </nav>
+      <h1 data-vapor class="mt-5 max-w-[22ch] font-display text-[clamp(34px,4.4vw,60px)] leading-[1.08] text-balance">
+        <span>{c.h1[0]} </span><span class="text-[var(--color-ink-muted)]">{c.h1[1]}</span>
+      </h1>
+      <p class="mt-5 max-w-[60ch] text-[clamp(18px,1.5vw,21px)] leading-[1.5] text-[var(--color-ink-muted)]">{c.lead}</p>
+      <ul class="mt-7 flex flex-wrap gap-2 text-[15px]">
+        {c.facts.map((f, i) => <li class:list={["fact", i === 0 && "fact--accent"]}>{f}</li>)}
+      </ul>
+      <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+        <a href="#contact" data-project-open="seo" data-project-offer={adsOffer} class="btn btn-primary">{c.ctaStart} <span aria-hidden="true">→</span></a>
+        <button type="button" data-callback-open class="text-[16px] font-medium text-[var(--color-ink)] underline underline-offset-4 hover:text-[var(--color-accent)]">
+          {c.callback}
+        </button>
+      </div>
+    </div>
+  </section>
+
+  {/* ========== WHAT CHATGPT ADS IS ========== */}
+  <section data-surface="tint" class="bg-[var(--color-bg)] px-4 py-16 sm:px-6 md:px-12 md:py-24">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <Eyebrow label={sheet("01", "Définition", "Definition")} class="mb-6 md:mb-8" />
+      <h2 class={h2}>{c.whatTitle}</h2>
+      <div class="mt-8 max-w-[68ch] space-y-5 text-[17px] leading-[1.65] md:text-[18px]">
+        {c.what.map((p) => <p>{p}</p>)}
+      </div>
+      <a href={OPENAI_HELP} rel="noopener" class="mt-5 inline-flex items-center gap-2 text-[17px] text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-accent-strong)]">
+        {c.helpLabel} <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  {/* ========== WHAT I DO ========== */}
+  <section class="px-4 py-16 sm:px-6 md:px-12 md:py-24">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <Eyebrow label={sheet("02", "Méthode", "Method")} class="mb-6 md:mb-8" />
+      <h2 class={h2}>{c.doTitle}</h2>
+      <ol class="mt-8 grid gap-8 sm:grid-cols-2 md:mt-10 lg:grid-cols-3 lg:gap-x-8 lg:gap-y-10">
+        {c.do.map((step, i) => (
+          <li class="border-t-2 border-[var(--color-accent)] pt-5">
+            <span class="font-display text-[18px] text-[var(--color-accent)]">{String(i + 1).padStart(2, "0")}</span>
+            <h3 class="mt-2 text-[19px] font-medium leading-snug md:text-[20px]">{step.title}</h3>
+            <p class="mt-2 text-[16px] leading-[1.55] text-[var(--color-ink-muted)]">{step.body}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  {/* ========== FOR WHOM + GEO ========== */}
+  <section data-surface="tint" class="bg-[var(--color-bg)] px-4 py-16 sm:px-6 md:px-12 md:py-24">
+    <div class="mx-auto grid w-full max-w-[var(--container-wide)] gap-12 md:grid-cols-2 md:gap-16">
+      <div>
+        <Eyebrow label={sheet("03", "Pour qui", "Who for")} class="mb-6 md:mb-8" />
+        <h2 class={h2}>{c.forTitle}</h2>
+        <p class="mt-6 text-[17px] leading-[1.65] md:text-[18px]">{c.for}</p>
+      </div>
+      <div>
+        <Eyebrow label={sheet("04", "GEO", "GEO")} class="mb-6 md:mb-8" />
+        <h2 class={h2}>{c.geoTitle}</h2>
+        <p class="mt-6 text-[17px] leading-[1.65] md:text-[18px]">{c.geo}</p>
+        <a href={geoPath} class="mt-5 inline-flex items-center gap-2 text-[17px] text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-accent-strong)]">
+          {c.geoLink} <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  {/* ========== PACKAGES (same source as the SEO & GEO page) ========== */}
+  <section id="formules" class="px-4 py-16 sm:px-6 md:px-12 md:py-24">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <Eyebrow label={sheet("05", "Formules", "Packages")} class="mb-6 md:mb-8" />
+      <h2 class={h2}>{c.offersTitle}</h2>
+      <p class="mt-3 max-w-[60ch] text-[16px] text-[var(--color-ink-muted)]">{c.offersNote}</p>
+      <ul class="mt-8 flex flex-col md:mt-10">
+        {offers.map((o) => (
+          <li class="grid gap-2 border-t border-[var(--color-border)] py-5 md:grid-cols-12 md:items-baseline md:gap-8">
+            <span class="text-[19px] font-medium md:col-span-5">{o.name}</span>
+            <span class="font-display text-[22px] text-[var(--color-accent)] md:col-span-3">{offerPriceText(o, lang)}</span>
+            <span class="text-[15px] text-[var(--color-ink-muted)] md:col-span-4">
+              {[o.delay && `${c.delay} : ${o.delay}`, o.term && `${c.term} : ${o.term}`].filter(Boolean).join(" · ")}
+            </span>
+          </li>
+        ))}
+      </ul>
+      <a href={`${seo.path[lang]}#formules`} class="mt-6 inline-flex items-center gap-2 text-[17px] text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-accent-strong)]">
+        {c.offersLink} <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  {/* ========== FAQ ========== */}
+  <section data-surface="tint" class="bg-[var(--color-bg)] px-4 py-16 sm:px-6 md:px-12 md:py-24">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <Eyebrow label={sheet("06", "Questions", "Questions")} class="mb-6 md:mb-8" />
+    </div>
+    <div class="mx-auto grid w-full max-w-[var(--container-wide)] gap-8 md:grid-cols-12 md:gap-10">
+      <h2 class:list={[h2, "md:col-span-4"]}>{c.faqTitle}</h2>
+      <div class="md:col-span-8">
+        {c.faq.map((f) => (
+          <details class="qa">
+            <summary>
+              <h3 class="text-[18px] font-medium leading-snug md:text-[19px]">{f.q}</h3>
+              <span class="qa-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="pb-6">
+              <p class="max-w-[65ch] text-[17px] leading-[1.6] text-[var(--color-ink-muted)]">{f.a}</p>
+              {f.link && (
+                <a href={f.link.href} class="mt-3 inline-flex items-center gap-2 text-[17px] text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-accent-strong)]">
+                  {f.link.label} <span aria-hidden="true">→</span>
+                </a>
+              )}
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* ========== GUIDES + SERVICE ========== */}
+  <section class="px-4 pt-16 sm:px-6 md:px-12 md:pt-20">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <h2 class="text-[22px] font-medium">{c.guidesTitle}</h2>
+      <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+        {guides.map((g) => (
+          <li>
+            <a href={postPath(g)} class="link-card group">
+              <span class="text-[17px] font-medium leading-snug">{g.data.title}</span>
+              <span aria-hidden="true" class="text-[var(--color-accent)] transition-transform duration-300 group-hover:translate-x-1">→</span>
+            </a>
+          </li>
+        ))}
+        <li>
+          <a href={seo.path[lang]} class="link-card group">
+            <span class="text-[17px] font-medium leading-snug">{c.seoLink}</span>
+            <span aria-hidden="true" class="text-[var(--color-accent)] transition-transform duration-300 group-hover:translate-x-1">→</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <CTA lang={lang} need="seo" />
+
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />
+</main>
+
+<style>
+  /* Same chips, FAQ rows and link cards as the service pages (ServicePage). */
+  .fact {
+    padding: 7px 14px;
+    border: 1px solid var(--color-border);
+    background: var(--color-bg);
+    color: var(--color-ink);
+  }
+  .fact--accent {
+    border-color: transparent;
+    background: color-mix(in srgb, var(--color-accent) 10%, transparent);
+    color: var(--color-accent);
+    font-weight: 500;
+  }
+  #formules {
+    scroll-margin-top: 64px;
+  }
+  .qa {
+    border-bottom: 1px solid var(--color-border);
+  }
+  .qa summary {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 20px 0;
+    list-style: none;
+    cursor: pointer;
+  }
+  .qa summary::-webkit-details-marker {
+    display: none;
+  }
+  .qa-icon {
+    position: relative;
+    flex-shrink: 0;
+    width: 14px;
+    height: 14px;
+    margin-top: 6px;
+  }
+  .qa-icon::before,
+  .qa-icon::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: currentColor;
+    transition: transform 0.3s var(--ease-power3);
+  }
+  .qa-icon::after {
+    transform: rotate(90deg);
+  }
+  details[open] > summary .qa-icon::after {
+    transform: rotate(0deg);
+  }
+  .link-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    height: 100%;
+    padding: 18px 20px;
+    border: 1px solid var(--color-border);
+    color: var(--color-ink);
+    text-decoration: none;
+    transition: border-color 0.2s var(--ease-power3);
+  }
+  .link-card:hover {
+    border-color: color-mix(in srgb, var(--color-accent) 45%, transparent);
+  }
+</style>

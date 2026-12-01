@@ -1,0 +1,429 @@
+---
+// "Optimisation de fiche Google Business Profile" landing page (FR + EN), for
+// Nice, Cannes, Antibes, Monaco and the rest of the Alpes-Maritimes. There is
+// no separate price for the profile: its optimization is part of the SEO & GEO
+// packages, reused here from the same source so the two pages never differ.
+import type { Lang } from "~/i18n/ui";
+import CTA from "~/components/CTA.astro";
+import Eyebrow from "~/components/Eyebrow.astro";
+import { AREA_SERVED } from "~/lib/schema";
+import { getPosts, postPath } from "~/lib/blog";
+import { getServicePage, offerPriceText } from "~/lib/service-pages";
+import { caseStudyPath } from "~/lib/case-studies";
+import { COMMITMENT, DELAY, GOOGLE_PROFILE, PRICE, formatPrice } from "~/lib/facts";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const isFr = lang === "fr";
+const seo = getServicePage("seo", lang)!;
+const pathname = isFr ? "/optimisation-google-business-profile/" : "/en/google-business-profile-optimization/";
+const canonical = new URL(pathname, Astro.site).toString();
+const homeUrl = new URL(isFr ? "/" : "/en/", Astro.site).toString();
+const seoUrl = new URL(seo.path[lang], Astro.site).toString();
+const eur = (k: keyof typeof PRICE): string => formatPrice(PRICE[k], lang);
+const rating = GOOGLE_PROFILE.rating.toLocaleString(isFr ? "fr-FR" : "en-GB", { minimumFractionDigits: 1 });
+
+// The packages that include the profile: the free audit, the fix (profile
+// optimized) and the monthly follow-up (fix included).
+const offers = seo.content.offers.filter((o) => o.free || o.price === "seoFix" || o.price === "seoMonthly");
+
+const GUIDE_KEYS = ["gbp-nice", "geo-local", "schema-localbusiness", "seo-cannes", "seo-monaco", "seo-antibes-sophia"];
+const guides = (await getPosts(lang))
+  .filter((p) => GUIDE_KEYS.includes(p.data.translationKey))
+  .sort((a, b) => GUIDE_KEYS.indexOf(a.data.translationKey) - GUIDE_KEYS.indexOf(b.data.translationKey));
+
+const RANKING_HELP = isFr
+  ? "https://support.google.com/business/answer/7091?hl=fr"
+  : "https://support.google.com/business/answer/7091?hl=en";
+
+const c = isFr
+  ? {
+      name: "Optimisation de fiche Google Business Profile",
+      h1: ["Optimisation de fiche Google Business Profile", "à Nice, Cannes et Monaco."],
+      lead: "J'optimise la fiche Google (l'ancien Google My Business) des entreprises des Alpes-Maritimes, pour apparaître sur Google Maps et dans le bloc des trois établissements en haut des résultats. Tout commence par un audit gratuit de votre fiche, de vos avis et de vos concurrents.",
+      facts: ["Audit gratuit", `Résultat en ${DELAY.seoAudit.fr}`, "Réponse sous 48 h", "Tout le 06"],
+      ctaAudit: "Faire auditer ma fiche",
+      callback: "Être rappelé",
+      whatTitle: "Comment Google classe les fiches",
+      what: [
+        "Google Business Profile est le nom donné en 2021 à Google My Business : c'est la fiche qui affiche votre adresse, vos horaires, vos photos et vos avis sur Google Maps et dans le « Local Pack », le bloc carte avec trois établissements. Créer et gérer cette fiche est gratuit.",
+        "Google cite trois facteurs principaux pour classer les fiches : la pertinence (votre fiche correspond-elle à la recherche ?), la distance (entre votre établissement et la personne qui cherche) et la proéminence (à quel point vous êtes connu : avis, liens, articles). Google précise aussi qu'on ne peut pas payer pour améliorer son classement local.",
+        "La distance ne se règle pas. Le reste, si : une catégorie juste, une adresse conforme, des services décrits, des avis réguliers et des informations identiques partout. C'est ce que je travaille.",
+      ],
+      helpLabel: "La page d'aide de Google sur le classement local",
+      doTitle: "Ce que je fais sur votre fiche",
+      do: [
+        { title: "L'audit de départ", body: "Votre fiche face aux trois premières sur vos recherches clés, à Nice, Cannes, Antibes ou Monaco : catégories, avis, photos, informations manquantes, risques de suspension." },
+        { title: "Catégories et services", body: "La catégorie principale la plus précise, les catégories secondaires utiles, puis vos services et produits décrits avec les mots de vos clients." },
+        { title: "Adresse et zone desservie", body: "Établissement avec adresse ou zone desservie (jusqu'à 20 villes ou codes postaux) : je règle la fiche selon les règles de Google, sans domiciliation ni nom gonflé de mots-clés, deux causes fréquentes de suspension." },
+        { title: "Les avis, dans les règles", body: "Un lien et un QR code pour demander un avis à tous vos clients, des modèles de réponse, et rien de ce qui est interdit : ni contrepartie, ni tri des clients, ni faux avis." },
+        { title: "Les mêmes informations partout", body: "Site, fiche Google, Bing Places, Apple Business Connect et annuaires alignés, avec les données structurées LocalBusiness sur le site. C'est aussi ce que recoupent ChatGPT et les autres IA." },
+        { title: "Le suivi", body: "Appels, itinéraires, clics vers le site et position sur vos recherches, relevés avant et après, puis chaque mois si vous prenez le suivi." },
+      ],
+      areaTitle: "Nice, Cannes, Antibes, Monaco : une fiche, plusieurs villes",
+      area: "Une fiche n'apparaît pas partout dans le département : Google tient compte de la position de la personne qui cherche. Une entreprise de Nice ne sortira pas en tête à Cannes juste en ajoutant « Cannes » à son nom, et ce bourrage de mots-clés expose la fiche à une suspension. Ce qui marche : une fiche par établissement réel, une zone desservie bien déclarée si vous vous déplacez, et des pages par ville sur votre site, reliées à la fiche. À Monaco, la fiche garde son adresse réelle, à Monaco, Beausoleil ou Cap-d'Ail. Basé à Nice, je travaille sur tout le 06, et à distance partout en France.",
+      aiTitle: "La fiche compte aussi pour les IA",
+      ai: "Depuis juillet 2026, l'AI Mode de Google est disponible en France. Sur les recherches locales, les tests publiés par Whitespark et Human Level montrent qu'il affiche des fiches Google avec leur note, leurs horaires et un résumé tiré des avis. ChatGPT, lui, ne publie pas ses sources locales ; les analyses du secteur citent l'index Bing, des annuaires et des sites d'avis. Une fiche complète, et les mêmes informations sur Bing Places, servent donc aussi à être recommandé par une IA.",
+      offersTitle: "Les formules",
+      offersNote: "L'optimisation de la fiche Google est comprise dans la mise en conformité SEO & GEO et dans le suivi mensuel. Prix nets (TVA non applicable), confirmés par écrit avec le délai après un premier échange.",
+      offersLink: "Le détail de chaque formule",
+      delay: "Délai",
+      term: "Engagement",
+      proofTitle: "Sur le terrain",
+      proof: "Movida, bar-restaurant sur la Promenade des Anglais à Nice : site, maintenance et SEO local.",
+      proofLink: "Voir l'étude de cas",
+      proofSelf: `Ma propre fiche : ${rating}/5 sur ${GOOGLE_PROFILE.reviewCount} avis Google. En novembre 2026, elle sort dans les trois premiers résultats de Google sur « consultant seo nice » (données Search Console).`,
+      profileLink: "Voir ma fiche Google",
+      faqTitle: "Questions fréquentes",
+      faq: [
+        { q: "Google My Business et Google Business Profile, c'est la même chose ?", a: "Oui. Google a renommé Google My Business en Google Business Profile fin 2021. La fiche se gère aujourd'hui directement depuis la recherche Google ou l'application Google Maps." },
+        { q: "Combien coûte l'optimisation d'une fiche Google ?", a: `La fiche elle-même est gratuite : Google ne fait payer ni sa création ni sa gestion, et précise qu'on ne peut pas acheter un meilleur classement local. Ce qui se paie, c'est le temps passé à la régler et à la suivre. Chez moi, l'audit est gratuit, l'optimisation de la fiche est comprise dans la mise en conformité SEO & GEO (dès ${eur("seoFix")}, en ${DELAY.seoFix.fr}) et dans le suivi SEO & GEO (dès ${eur("seoMonthly")} par mois, ${COMMITMENT.seo} mois minimum). Prix nets, TVA non applicable.`, link: { href: "/blog/prix-referencement-nice-seo/", label: "Voir les prix du référencement à Nice" } },
+        { q: "Peut-on apparaître sur Google Maps à Cannes ou à Monaco sans y avoir d'adresse ?", a: "En partie. Une entreprise qui se déplace chez ses clients peut déclarer une zone desservie, jusqu'à 20 villes ou codes postaux, mais Google tient toujours compte de la distance avec la personne qui cherche. Une domiciliation, un bureau virtuel ou une ville ajoutée au nom de la fiche sont refusés et exposent à une suspension. Pour une autre ville, le levier reste une page dédiée sur votre site." },
+        { q: "En combien de temps une fiche entre-t-elle dans le Local Pack ?", a: "Ça dépend de la concurrence de votre catégorie et de votre quartier. Une correction de catégorie ou d'adresse peut faire bouger la fiche en quelques jours ; la proéminence (avis, liens, presse) se construit sur plusieurs mois." },
+        { q: "Pouvez-vous garantir la première place sur Google Maps ?", a: "Non, et méfiez-vous de qui le promet : la distance avec la personne qui cherche joue sur chaque recherche, et personne ne la contrôle. Même chose pour les avis : en acheter, offrir une contrepartie ou ne solliciter que les clients contents enfreint les règles de Google, et les faux avis sont une pratique commerciale trompeuse en France (article L121-4 du Code de la consommation)." },
+        { q: "Ma fiche a été suspendue : que faire ?", a: "Ne créez pas une nouvelle fiche : corrigez d'abord ce qui a déclenché la suspension (souvent l'adresse, le nom ou une catégorie), puis faites la demande de réexamen depuis la fiche, avec les justificatifs que Google demande, comme une vidéo de vérification. Je peux m'en charger dans le cadre de la mise en conformité.", link: { href: "/blog/google-business-profile-nice-guide/", label: "Lire le guide de la fiche Google à Nice" } },
+      ],
+      guidesTitle: "Guides pour aller plus loin",
+      seoLink: "Tout le service SEO & GEO",
+    }
+  : {
+      name: "Google Business Profile optimization",
+      h1: ["Google Business Profile optimization", "in Nice, Cannes and Monaco."],
+      lead: "I optimize the Google profile (formerly Google My Business) of businesses across the Alpes-Maritimes, so they show up on Google Maps and in the block of three businesses at the top of the results. It starts with a free audit of your profile, your reviews and your competitors.",
+      facts: ["Free audit", `Results in ${DELAY.seoAudit.en}`, "Reply within 2 business days", "The whole Riviera"],
+      ctaAudit: "Get my profile audited",
+      callback: "Get a call back",
+      whatTitle: "How Google ranks profiles",
+      what: [
+        "Google Business Profile is the name Google My Business was given in 2021: the listing that shows your address, opening hours, photos and reviews on Google Maps and in the \"Local Pack\", the map block with three businesses. Creating and managing it is free.",
+        "Google names three main factors for ranking profiles: relevance (does your profile match the search?), distance (between your business and the person searching) and prominence (how well known you are: reviews, links, articles). Google also states that you can't pay to improve your local ranking.",
+        "Distance can't be tuned. The rest can: the right category, a compliant address, described services, regular reviews and the same details everywhere. That's what I work on.",
+      ],
+      helpLabel: "Google's help page on local ranking",
+      doTitle: "What I do on your profile",
+      do: [
+        { title: "The starting audit", body: "Your profile against the top three on your key searches, in Nice, Cannes, Antibes or Monaco: categories, reviews, photos, missing details, suspension risks." },
+        { title: "Categories and services", body: "The most precise primary category, the useful secondary ones, then your services and products described in your customers' words." },
+        { title: "Address and service area", body: "Storefront or service-area business (up to 20 cities or postcodes): I set the profile up within Google's rules, with no mail-drop address and no keyword-stuffed name, two common causes of suspension." },
+        { title: "Reviews, by the rules", body: "A link and a QR code to ask every customer for a review, reply templates, and nothing that's banned: no incentives, no filtering customers, no fake reviews." },
+        { title: "The same details everywhere", body: "Website, Google profile, Bing Places, Apple Business Connect and directories aligned, with LocalBusiness structured data on the site. It's also what ChatGPT and other AI engines cross-check." },
+        { title: "Tracking", body: "Calls, direction requests, website clicks and rankings on your searches, measured before and after, then every month if you take the follow-up." },
+      ],
+      areaTitle: "Nice, Cannes, Antibes, Monaco: one profile, several towns",
+      area: "A profile doesn't rank everywhere in the region: Google takes the searcher's location into account. A Nice business won't top the results in Cannes by adding \"Cannes\" to its name, and that keyword stuffing puts the profile at risk of suspension. What works: one profile per real location, a properly declared service area if you travel to customers, and town pages on your website, linked to the profile. In Monaco, the profile keeps its real address, in Monaco, Beausoleil or Cap-d'Ail. Based in Nice, I work across the Riviera, and remotely across France.",
+      aiTitle: "The profile matters for AI too",
+      ai: "Google's AI Mode has been available in France since July 2026. On local searches, tests published by Whitespark and Human Level show it lists Google profiles with their rating, opening hours and a summary drawn from reviews. ChatGPT doesn't publish its local sources; industry analyses cite the Bing index, directories and review sites. A complete profile, with the same details on Bing Places, also helps you get recommended by an AI.",
+      offersTitle: "Packages",
+      offersNote: "Google profile optimization is included in the SEO & GEO compliance fix and in the monthly follow-up. Net prices (no VAT charged), confirmed in writing with the timeline after a first call.",
+      offersLink: "Each package in detail",
+      delay: "Timeline",
+      term: "Commitment",
+      proofTitle: "In the field",
+      proof: "Movida, a bar-restaurant on the Promenade des Anglais in Nice: website, maintenance and local SEO.",
+      proofLink: "See the case study",
+      proofSelf: `My own profile: ${rating}/5 from ${GOOGLE_PROFILE.reviewCount} Google reviews. In November 2026, it shows in Google's top three results for "consultant seo nice" (Search Console data).`,
+      profileLink: "See my Google profile",
+      faqTitle: "Frequently asked questions",
+      faq: [
+        { q: "Are Google My Business and Google Business Profile the same thing?", a: "Yes. Google renamed Google My Business to Google Business Profile in late 2021. The profile is now managed straight from Google Search or the Google Maps app." },
+        { q: "How much does Google profile optimization cost?", a: `The profile itself is free: Google charges nothing to create or manage it, and states that a better local ranking can't be bought. What you pay for is the time spent setting it up and following it. With me, the audit is free, and profile optimization is included in the SEO & GEO compliance fix (from ${eur("seoFix")}, in ${DELAY.seoFix.en}) and in SEO & GEO follow-up (from ${eur("seoMonthly")} a month, ${COMMITMENT.seo} months minimum). Net prices, no VAT charged.`, link: { href: "/en/blog/seo-cost-nice-pricing/", label: "See SEO prices in Nice" } },
+        { q: "Can I show up on Google Maps in Cannes or Monaco without an address there?", a: "Partly. A business that travels to its customers can declare a service area, up to 20 cities or postcodes, but Google still weighs the distance to the person searching. A mail-drop address, a virtual office or a town added to the profile name are not allowed and risk a suspension. For another town, the lever is a dedicated page on your website." },
+        { q: "How long does it take to get into the Local Pack?", a: "It depends on the competition in your category and neighbourhood. Fixing a category or an address can move the profile within days; prominence (reviews, links, press) builds up over several months." },
+        { q: "Can you guarantee the top spot on Google Maps?", a: "No, and beware of anyone who promises it: the distance to the searcher plays on every search, and nobody controls it. Same for reviews: buying them, offering an incentive or only asking happy customers breaks Google's rules, and fake reviews are a misleading commercial practice under French law (article L121-4 of the Consumer Code)." },
+        { q: "My profile was suspended: what now?", a: "Don't create a new profile: first fix what triggered the suspension (often the address, the name or a category), then request a review from the profile, with the evidence Google asks for, such as a verification video. I can handle it as part of the compliance fix.", link: { href: "/en/blog/nice-google-business-profile-guide/", label: "Read the Google profile guide for Nice" } },
+      ],
+      guidesTitle: "Guides to go further",
+      seoLink: "The full SEO & GEO service",
+    };
+
+const h2 = "font-display text-[clamp(26px,2.8vw,40px)] leading-[1.15] text-[var(--color-ink)]";
+const sheet = (n: string, fr: string, en: string): string => (isFr ? `Planche ${n} · ${fr}` : `Sheet ${n} · ${en}`);
+
+// Structured data — Service + FAQPage + 3-level breadcrumb, joined to the
+// global graph (BaseLayout) by @id.
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": `${canonical}#service`,
+      "name": c.name,
+      "serviceType": "Google Business Profile optimization",
+      "url": canonical,
+      "description": c.lead,
+      "provider": { "@id": `${Astro.site}#service` },
+      "areaServed": AREA_SERVED,
+      "isRelatedTo": { "@id": `${seoUrl}#service` },
+      "isPartOf": { "@id": `${Astro.site}#website` },
+      "inLanguage": isFr ? "fr-FR" : "en-US",
+    },
+    {
+      "@type": "FAQPage",
+      "@id": `${canonical}#faq`,
+      "inLanguage": isFr ? "fr-FR" : "en-US",
+      "mainEntity": c.faq.map((f) => ({
+        "@type": "Question",
+        "name": f.q,
+        "acceptedAnswer": { "@type": "Answer", "text": f.a },
+      })),
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": `${canonical}#breadcrumb`,
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": isFr ? "Accueil" : "Home", "item": homeUrl },
+        { "@type": "ListItem", "position": 2, "name": seo.content.name, "item": seoUrl },
+        { "@type": "ListItem", "position": 3, "name": c.name, "item": canonical },
+      ],
+    },
+  ],
+};
+---
+
+<main id="main-content" class="bg-[var(--color-bg)] text-[var(--color-ink)]">
+
+  {/* ========== HERO ========== */}
+  <section class="px-4 pb-14 pt-24 sm:px-6 md:px-12 md:pb-20 md:pt-32">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <nav aria-label={isFr ? "Fil d'Ariane" : "Breadcrumb"} class="text-[15px] text-[var(--color-ink-muted)]">
+        <a href={isFr ? "/" : "/en/"} class="underline-offset-4 hover:underline">{isFr ? "Accueil" : "Home"}</a>
+        <span aria-hidden="true"> / </span>
+        <a href={seo.path[lang]} class="underline-offset-4 hover:underline">{seo.content.name}</a>
+        <span aria-hidden="true"> / </span>
+        <span aria-current="page" class="text-[var(--color-ink)]">{c.name}</span>
+      </nav>
+      <h1 data-vapor class="mt-5 max-w-[22ch] font-display text-[clamp(34px,4.4vw,60px)] leading-[1.08] text-balance">
+        <span>{c.h1[0]} </span><span class="text-[var(--color-ink-muted)]">{c.h1[1]}</span>
+      </h1>
+      <p class="mt-5 max-w-[60ch] text-[clamp(18px,1.5vw,21px)] leading-[1.5] text-[var(--color-ink-muted)]">{c.lead}</p>
+      <ul class="mt-7 flex flex-wrap gap-2 text-[15px]">
+        {c.facts.map((f, i) => <li class:list={["fact", i === 0 && "fact--accent"]}>{f}</li>)}
+      </ul>
+      <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
+        <a href="#contact" data-project-open="seo" data-project-offer="0" class="btn btn-primary">{c.ctaAudit} <span aria-hidden="true">→</span></a>
+        <button type="button" data-callback-open class="text-[16px] font-medium text-[var(--color-ink)] underline underline-offset-4 hover:text-[var(--color-accent)]">
+          {c.callback}
+        </button>
+      </div>
+    </div>
+  </section>
+
+  {/* ========== HOW GOOGLE RANKS ========== */}
+  <section data-surface="tint" class="bg-[var(--color-bg)] px-4 py-16 sm:px-6 md:px-12 md:py-24">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <Eyebrow label={sheet("01", "Classement", "Ranking")} class="mb-6 md:mb-8" />
+      <h2 class={h2}>{c.whatTitle}</h2>
+      <div class="mt-8 max-w-[68ch] space-y-5 text-[17px] leading-[1.65] md:text-[18px]">
+        {c.what.map((p) => <p>{p}</p>)}
+      </div>
+      <a href={RANKING_HELP} rel="noopener" class="mt-5 inline-flex items-center gap-2 text-[17px] text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-accent-strong)]">
+        {c.helpLabel} <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  {/* ========== WHAT I DO ========== */}
+  <section class="px-4 py-16 sm:px-6 md:px-12 md:py-24">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <Eyebrow label={sheet("02", "Méthode", "Method")} class="mb-6 md:mb-8" />
+      <h2 class={h2}>{c.doTitle}</h2>
+      <ol class="mt-8 grid gap-8 sm:grid-cols-2 md:mt-10 lg:grid-cols-3 lg:gap-x-8 lg:gap-y-10">
+        {c.do.map((step, i) => (
+          <li class="border-t-2 border-[var(--color-accent)] pt-5">
+            <span class="font-display text-[18px] text-[var(--color-accent)]">{String(i + 1).padStart(2, "0")}</span>
+            <h3 class="mt-2 text-[19px] font-medium leading-snug md:text-[20px]">{step.title}</h3>
+            <p class="mt-2 text-[16px] leading-[1.55] text-[var(--color-ink-muted)]">{step.body}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  {/* ========== TOWNS + AI ========== */}
+  <section data-surface="tint" class="bg-[var(--color-bg)] px-4 py-16 sm:px-6 md:px-12 md:py-24">
+    <div class="mx-auto grid w-full max-w-[var(--container-wide)] gap-12 md:grid-cols-2 md:gap-16">
+      <div>
+        <Eyebrow label={sheet("03", "Alpes-Maritimes", "French Riviera")} class="mb-6 md:mb-8" />
+        <h2 class={h2}>{c.areaTitle}</h2>
+        <p class="mt-6 text-[17px] leading-[1.65] md:text-[18px]">{c.area}</p>
+      </div>
+      <div>
+        <Eyebrow label={sheet("04", "IA", "AI")} class="mb-6 md:mb-8" />
+        <h2 class={h2}>{c.aiTitle}</h2>
+        <p class="mt-6 text-[17px] leading-[1.65] md:text-[18px]">{c.ai}</p>
+      </div>
+    </div>
+  </section>
+
+  {/* ========== PACKAGES (same source as the SEO & GEO page) ========== */}
+  <section id="formules" class="px-4 py-16 sm:px-6 md:px-12 md:py-24">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <Eyebrow label={sheet("05", "Formules", "Packages")} class="mb-6 md:mb-8" />
+      <h2 class={h2}>{c.offersTitle}</h2>
+      <p class="mt-3 max-w-[60ch] text-[16px] text-[var(--color-ink-muted)]">{c.offersNote}</p>
+      <ul class="mt-8 flex flex-col md:mt-10">
+        {offers.map((o) => (
+          <li class="grid gap-2 border-t border-[var(--color-border)] py-5 md:grid-cols-12 md:items-baseline md:gap-8">
+            <span class="text-[19px] font-medium md:col-span-5">{o.name}</span>
+            <span class="font-display text-[22px] text-[var(--color-accent)] md:col-span-3">{offerPriceText(o, lang)}</span>
+            <span class="text-[15px] text-[var(--color-ink-muted)] md:col-span-4">
+              {[o.delay && `${c.delay} : ${o.delay}`, o.term && `${c.term} : ${o.term}`].filter(Boolean).join(" · ")}
+            </span>
+          </li>
+        ))}
+      </ul>
+      <a href={`${seo.path[lang]}#formules`} class="mt-6 inline-flex items-center gap-2 text-[17px] text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-accent-strong)]">
+        {c.offersLink} <span aria-hidden="true">→</span>
+      </a>
+    </div>
+  </section>
+
+  {/* ========== PROOF ========== */}
+  <section class="px-4 pb-16 sm:px-6 md:px-12 md:pb-24">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <Eyebrow label={sheet("06", "Références", "References")} class="mb-6 md:mb-8" />
+      <h2 class={h2}>{c.proofTitle}</h2>
+      <div class="mt-6 max-w-[68ch] space-y-4 text-[17px] leading-[1.65] md:text-[18px]">
+        <p>
+          {c.proof}{" "}
+          <a href={caseStudyPath("movida", lang)} class="text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-accent-strong)]">{c.proofLink}</a>
+        </p>
+        <p>
+          {c.proofSelf}{" "}
+          <a href={GOOGLE_PROFILE.url} rel="noopener" class="text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-accent-strong)]">{c.profileLink}</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  {/* ========== FAQ ========== */}
+  <section data-surface="tint" class="bg-[var(--color-bg)] px-4 py-16 sm:px-6 md:px-12 md:py-24">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <Eyebrow label={sheet("07", "Questions", "Questions")} class="mb-6 md:mb-8" />
+    </div>
+    <div class="mx-auto grid w-full max-w-[var(--container-wide)] gap-8 md:grid-cols-12 md:gap-10">
+      <h2 class:list={[h2, "md:col-span-4"]}>{c.faqTitle}</h2>
+      <div class="md:col-span-8">
+        {c.faq.map((f) => (
+          <details class="qa">
+            <summary>
+              <h3 class="text-[18px] font-medium leading-snug md:text-[19px]">{f.q}</h3>
+              <span class="qa-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="pb-6">
+              <p class="max-w-[65ch] text-[17px] leading-[1.6] text-[var(--color-ink-muted)]">{f.a}</p>
+              {f.link && (
+                <a href={f.link.href} class="mt-3 inline-flex items-center gap-2 text-[17px] text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-accent-strong)]">
+                  {f.link.label} <span aria-hidden="true">→</span>
+                </a>
+              )}
+            </div>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* ========== GUIDES + SERVICE ========== */}
+  <section class="px-4 pt-16 sm:px-6 md:px-12 md:pt-20">
+    <div class="mx-auto w-full max-w-[var(--container-wide)]">
+      <h2 class="text-[22px] font-medium">{c.guidesTitle}</h2>
+      <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+        {guides.map((g) => (
+          <li>
+            <a href={postPath(g)} class="link-card group">
+              <span class="text-[17px] font-medium leading-snug">{g.data.title}</span>
+              <span aria-hidden="true" class="text-[var(--color-accent)] transition-transform duration-300 group-hover:translate-x-1">→</span>
+            </a>
+          </li>
+        ))}
+        <li>
+          <a href={seo.path[lang]} class="link-card group">
+            <span class="text-[17px] font-medium leading-snug">{c.seoLink}</span>
+            <span aria-hidden="true" class="text-[var(--color-accent)] transition-transform duration-300 group-hover:translate-x-1">→</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <CTA lang={lang} need="seo" />
+
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />
+</main>
+
+<style>
+  /* Same chips, FAQ rows and link cards as the service pages (ServicePage). */
+  .fact {
+    padding: 7px 14px;
+    border: 1px solid var(--color-border);
+    background: var(--color-bg);
+    color: var(--color-ink);
+  }
+  .fact--accent {
+    border-color: transparent;
+    background: color-mix(in srgb, var(--color-accent) 10%, transparent);
+    color: var(--color-accent);
+    font-weight: 500;
+  }
+  #formules {
+    scroll-margin-top: 64px;
+  }
+  .qa {
+    border-bottom: 1px solid var(--color-border);
+  }
+  .qa summary {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 20px 0;
+    list-style: none;
+    cursor: pointer;
+  }
+  .qa summary::-webkit-details-marker {
+    display: none;
+  }
+  .qa-icon {
+    position: relative;
+    flex-shrink: 0;
+    width: 14px;
+    height: 14px;
+    margin-top: 6px;
+  }
+  .qa-icon::before,
+  .qa-icon::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 0;
+    width: 100%;
+    height: 2px;
+    background: currentColor;
+    transition: transform 0.3s var(--ease-power3);
+  }
+  .qa-icon::after {
+    transform: rotate(90deg);
+  }
+  details[open] > summary .qa-icon::after {
+    transform: rotate(0deg);
+  }
+  .link-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    height: 100%;
+    padding: 18px 20px;
+    border: 1px solid var(--color-border);
+    color: var(--color-ink);
+    text-decoration: none;
+    transition: border-color 0.2s var(--ease-power3);
+  }
+  .link-card:hover {
+    border-color: color-mix(in srgb, var(--color-accent) 45%, transparent);
+  }
+</style>

@@ -139,6 +139,22 @@ export const routes: Record<string, RouteMeta> = {
     description:
       `Consultant GEO à Nice : je fais citer votre entreprise par ChatGPT, Perplexity, Gemini, Copilot et les réponses IA de Google. Audit gratuit en ${DELAY.seoAudit.fr}.`,
   },
+  "/optimisation-google-business-profile/": {
+    lang: "fr",
+    alt: "/en/google-business-profile-optimization/",
+    crumb: "Optimisation de fiche Google Business Profile",
+    title: `Optimisation fiche Google Business Profile (06) | Anthony Profit`,
+    description:
+      `Optimisation de fiche Google Business Profile (Google My Business) à Nice, Cannes, Antibes et Monaco : catégories, adresse, avis, Google Maps et IA. Audit gratuit en ${DELAY.seoAudit.fr}.`,
+  },
+  "/consultant-chatgpt-ads/": {
+    lang: "fr",
+    alt: "/en/chatgpt-ads-consultant/",
+    crumb: "Consultant ChatGPT Ads",
+    title: `Consultant ChatGPT Ads : publicité dans ChatGPT | Anthony Profit`,
+    description:
+      `Consultant ChatGPT Ads à Nice : je lance votre publicité dans ChatGPT en ${DELAY.chatgptAdsLaunch.fr} pour ${formatPrice(PRICE.chatgptAdsLaunch, "fr")}, puis ${formatPrice(PRICE.chatgptAdsMonthly, "fr")}/mois de suivi. Ciblage, annonces, suivi RGPD.`,
+  },
   "/consultant-seo-monaco/": {
     lang: "fr",
     alt: "/en/seo-consultant-monaco/",
@@ -345,6 +361,22 @@ export const routes: Record<string, RouteMeta> = {
     title: `GEO consultant in Nice: get cited by ChatGPT | Anthony Profit`,
     description:
       `GEO consultant in Nice: I get your business cited by ChatGPT, Perplexity, Gemini, Copilot and Google's AI answers. Free audit in ${DELAY.seoAudit.en}.`,
+  },
+  "/en/google-business-profile-optimization/": {
+    lang: "en",
+    alt: "/optimisation-google-business-profile/",
+    crumb: "Google Business Profile optimization",
+    title: `Google Business Profile optimization, Riviera | Anthony Profit`,
+    description:
+      `Google Business Profile (Google My Business) optimization in Nice, Cannes, Antibes and Monaco: categories, address, reviews, Google Maps and AI. Free audit in ${DELAY.seoAudit.en}.`,
+  },
+  "/en/chatgpt-ads-consultant/": {
+    lang: "en",
+    alt: "/consultant-chatgpt-ads/",
+    crumb: "ChatGPT Ads consultant",
+    title: `ChatGPT Ads consultant: advertising in ChatGPT | Anthony Profit`,
+    description:
+      `ChatGPT Ads consultant in Nice: I launch your ChatGPT ads in ${DELAY.chatgptAdsLaunch.en} for ${formatPrice(PRICE.chatgptAdsLaunch, "en")}, then ${formatPrice(PRICE.chatgptAdsMonthly, "en")}/month of management. Targeting, ads, GDPR tracking.`,
   },
   "/en/seo-consultant-monaco/": {
     lang: "en",
