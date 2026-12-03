@@ -90,6 +90,7 @@ const socialImageType = /\.jpe?g$/i.test(new URL(socialImage).pathname)
 const linkedinUrl = "https://www.linkedin.com/in/anthony-profit/";
 const instagramUrl = "https://www.instagram.com/antho_profit/";
 const behanceUrl = "https://www.behance.net/anthonyprofit";
+const maltUrl = "https://www.malt.fr/profile/anthonyprofit1";
 // Google Business Profile (canonical CID URL) — powers the local entity link.
 const gbpUrl = GOOGLE_PROFILE.url;
 
@@ -150,7 +151,7 @@ const graph: Record<string, any>[] = [
       "React",
       "TypeScript",
     ],
-    "sameAs": [linkedinUrl, instagramUrl, behanceUrl, githubUrl],
+    "sameAs": [linkedinUrl, instagramUrl, behanceUrl, githubUrl, maltUrl],
     "worksFor": { "@id": serviceId },
   },
   {
@@ -220,7 +221,7 @@ const graph: Record<string, any>[] = [
     // Real span of the published prices (entry offers), not a symbol.
     "priceRange": `${formatPrice(Math.min(...Object.values(PRICE)), lang)} – ${formatPrice(Math.max(...Object.values(PRICE)), lang)}`,
     "hasMap": gbpUrl,
-    "sameAs": [gbpUrl, linkedinUrl, instagramUrl, behanceUrl, githubUrl],
+    "sameAs": [gbpUrl, linkedinUrl, instagramUrl, behanceUrl, githubUrl, maltUrl],
   },
   {
     "@type": "WebSite",
