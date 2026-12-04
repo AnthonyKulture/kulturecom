@@ -1,0 +1,84 @@
+{
+  "card": {
+    "kicker": "Mots-clés locaux · Nice",
+    "title": "Ce que tes clients tapent *vraiment* sur Google",
+    "subtitle": "Fiche Google, Search Console, saisie automatique : la méthode gratuite pour trouver tes mots-clés à Nice."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Mots-clés locaux · Nice",
+      "title": "Tu sais ce que tes clients *tapent* sur Google ?",
+      "body": "La méthode gratuite pour le savoir, sans abonnement à un outil SEO."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "La fiche Google",
+      "title": "Tes vraies recherches sont *dans ta fiche*.",
+      "body": "Fiche Google, Performances, « Recherches » : la liste des termes tapés pour te trouver, mise à jour chaque début de mois."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "La Search Console",
+      "title": "Filtre tes requêtes *par ville*.",
+      "body": "Dans le rapport Performances, garde les requêtes qui contiennent « nice » et regarde celles où tu es entre la 8e et la 20e position."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Près de moi",
+      "title": "Inutile d'écrire *« près de moi »*.",
+      "body": "Seuls 6 % des établissements du Local Pack avaient un site optimisé pour « near me » (BrightLocal, juin 2025, requêtes américaines)."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les IA",
+      "title": "À l'IA, on pose *une question entière*.",
+      "body": "Google indique qu'une recherche dans l'AI Mode est en moyenne trois fois plus longue qu'une recherche classique."
+    },
+    {
+      "type": "list",
+      "eyebrow": "La méthode",
+      "title": "Tes *étapes*",
+      "items": [
+        {
+          "t": "Liste tes services",
+          "sub": "Avec les mots du client, pas les tiens"
+        },
+        {
+          "t": "Croise avec les lieux",
+          "sub": "Nice, ton quartier, les communes voisines"
+        },
+        {
+          "t": "Vérifie dans les outils",
+          "sub": "Fiche Google, Search Console, saisie automatique"
+        },
+        {
+          "t": "Une intention par page",
+          "sub": "Et la question complète en FAQ"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Parlons-en",
+      "title": "Les bons mots, *sur les bonnes pages*.",
+      "body": "Le guide complet est en lien dans la bio.",
+      "cta": "DM « MOTS » et on regarde tes requêtes ensemble."
+    }
+  ],
+  "caption": "Tu connais les mots-clés que tes clients tapent pour trouver un commerce comme le tien à Nice ?\n\nPas besoin d'outil payant. Ta fiche Google liste les recherches qui t'ont fait apparaître. La Search Console montre les requêtes qui affichent ton site. La saisie automatique de Google te donne les formulations, quartier par quartier : Riquier, Libération, le port.\n\nEt pour ChatGPT ou l'AI Mode, note la question entière, comme un client la poserait.\n\nEnregistre ce post pour ta prochaine séance SEO, et envoie-le à un commerçant niçois qui en a besoin. Le guide complet (mots-clés locaux, SEO Nice, référencement local) est en lien dans la bio.",
+  "hashtags": [
+    "#seo",
+    "#seolocal",
+    "#motscles",
+    "#referencementlocal",
+    "#nice06"
+  ],
+  "stories": [
+    "Le visuel carré (card.jpg) avec un sticker lien vers https://anthonyprofit.com/blog/mots-cles-locaux-nice/ : « Le guide complet est ici ».",
+    "Sondage sur fond uni : « La rubrique Recherches de ta fiche Google, tu l'as déjà ouverte ? » Réponses : « Oui » / « C'est où ? ».",
+    "Slide 04 du carrousel (« près de moi ») avec le texte : « Et toi, tu l'as écrit sur ton site ? »",
+    "Boîte à questions : « Sur quelle recherche tu aimerais sortir à Nice ? » (les réponses donnent les prochains sujets)."
+  ],
+  "reel": "Plan 1, texte à l'écran : « Tes mots-clés gratuits ». Face caméra place Garibaldi à Nice : « Tu veux savoir ce que tes clients tapent pour te trouver ? Ouvre ta fiche Google, clique sur Performances, puis descends jusqu'à Recherches. Tu as la liste des termes qui ont fait apparaître ta fiche, mise à jour chaque début de mois. Note-les tels quels, et reprends ces mots dans ta description et dans ta liste de services. C'est gratuit, et presque personne ne l'ouvre. » Fin : « Le guide complet est en lien dans ma bio. »"
+}

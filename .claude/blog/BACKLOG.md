@@ -26,9 +26,9 @@ librement : l'ordre de la liste est l'ordre de parution.
 - [x] llms.txt : à quoi sert ce fichier, ce qu'en dit Google, et faut-il en mettre un en 2026 → /blog/llms-txt-faut-il-en-mettre-un/
 - [x] Contenu écrit par l'IA et SEO : ce que Google sanctionne vraiment (scaled content abuse) → /blog/contenu-ia-seo-google-sanctions/
 - [x] Yachting et charter (Monaco, Antibes, Cannes) : SEO international et visibilité dans les réponses IA → /blog/seo-yachting-charter-cote-azur/
+- [x] Trouver les mots-clés locaux de ses clients à Nice : méthode et outils gratuits → /blog/mots-cles-locaux-nice/
 
 ## À écrire
-- [ ] Trouver les mots-clés locaux de ses clients à Nice : méthode et outils gratuits
 - [ ] Core Web Vitals en 2026 : leur poids réel sur le SEO et comment les mesurer sur un site niçois
 - [ ] SEO pour artisans à Nice : plombier, électricien, serrurier (urgence, zone desservie, avis, Local Services)
 - [ ] Netlinking local sur la Côte d'Azur : obtenir des liens et des mentions qui comptent pour Google et les IA
