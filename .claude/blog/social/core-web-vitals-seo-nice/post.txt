@@ -1,0 +1,22 @@
+LÉGENDE DU CARROUSEL
+
+Ton site à Nice est-il trop lent pour Google ?
+
+Les Core Web Vitals comptent dans le classement, mais comme critère de départage : un contenu plus pertinent passe devant. Trois seuils à passer chez tes vrais visiteurs : LCP, INP, CLS.
+
+Avant de viser 100 sur PageSpeed, regarde le bloc des données réelles. Et commence par la photo d'en-tête : sur un site de restaurant à Nice, d'hôtel à Cannes ou d'agence à Monaco, c'est souvent elle qui ralentit tout.
+
+Enregistre ce post pour ton prochain point SEO, et envoie-le à quelqu'un qui stresse devant son score orange. Le guide complet (Core Web Vitals, vitesse de site, SEO Nice) est en lien dans la bio.
+
+#seo #corewebvitals #vitessesite #referencementlocal #nice06
+
+STORIES
+
+1. Le visuel carré (card.jpg) avec un sticker lien vers https://anthonyprofit.com/blog/core-web-vitals-seo-nice/ : « Le guide complet est ici ».
+2. Sondage sur fond uni : « Ton score PageSpeed sur mobile, tu le connais ? » Réponses : « Oui » / « Jamais regardé ».
+3. Slide 03 du carrousel (les trois seuils) avec le texte : « Tu passes les trois ? »
+4. Boîte à questions : « Quelle page de ton site met le plus de temps à s'afficher ? »
+
+REEL (face caméra, 30 à 45 s)
+
+Plan 1, texte à l'écran : « Ton score PageSpeed ». Face caméra sur la Promenade des Anglais à Nice, téléphone à la main : « Ton score PageSpeed est orange et tu paniques ? Ce score sur 100 est un test de laboratoire. Ouvre PageSpeed Insights, entre l'adresse de ta page et lis le bloc du haut : ce sont les mesures prises chez tes vrais visiteurs. Si les trois sont au vert, tu passes. Sinon, commence par ta photo d'en-tête : compresse-la et mets-la aux bonnes dimensions. Et teste ton site ici, en 4G, pas sur le Wi-Fi du bureau. » Fin : « Le guide complet est en lien dans ma bio. »

@@ -1,0 +1,84 @@
+{
+  "card": {
+    "kicker": "Core Web Vitals · Nice",
+    "title": "Ton score PageSpeed *ne dit pas tout*",
+    "subtitle": "Ce que Google regarde vraiment, les trois seuils à passer et comment les mesurer sur ton site."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Core Web Vitals · Nice",
+      "title": "Ton site est-il *trop lent* pour Google ?",
+      "body": "Le poids réel de la vitesse sur ton SEO en 2026, et comment la mesurer."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Le poids SEO",
+      "title": "Google s'en sert pour *départager*.",
+      "body": "Sa documentation le dit : les Core Web Vitals sont utilisées par ses systèmes de classement, mais le contenu le plus pertinent passe devant."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les seuils",
+      "title": "Trois mesures, *trois seuils*.",
+      "body": "LCP à 2,5 s ou moins, INP à 200 ms ou moins, CLS à 0,1 ou moins, au 75e centile des visites."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les autres sites",
+      "title": "*Un site sur deux* passe sur mobile.",
+      "body": "48 % des sites ont de bons Core Web Vitals sur mobile (Web Almanac 2025, HTTP Archive, mesures de juillet 2025)."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Le score sur 100",
+      "title": "Regarde d'abord *tes vrais visiteurs*.",
+      "body": "Dans PageSpeed Insights, lis le bloc du haut, celui des données réelles, avant le score. Le score est un test de laboratoire."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Les corrections",
+      "title": "Par où *commencer*",
+      "items": [
+        {
+          "t": "La photo d'en-tête",
+          "sub": "Compressée, aux bonnes dimensions, chargée en priorité"
+        },
+        {
+          "t": "Les scripts tiers",
+          "sub": "Chat, carte, pixels : retire ceux qui ne servent plus"
+        },
+        {
+          "t": "La page qui saute",
+          "sub": "Réserve la place des images et du bandeau de cookies"
+        },
+        {
+          "t": "Un vrai téléphone",
+          "sub": "Teste en 4G, hors du Wi-Fi du bureau"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Parlons-en",
+      "title": "Un site rapide, *sur les bonnes pages*.",
+      "body": "Le guide complet est en lien dans la bio.",
+      "cta": "DM « VITESSE » et on regarde ton site ensemble."
+    }
+  ],
+  "caption": "Ton site à Nice est-il trop lent pour Google ?\n\nLes Core Web Vitals comptent dans le classement, mais comme critère de départage : un contenu plus pertinent passe devant. Trois seuils à passer chez tes vrais visiteurs : LCP, INP, CLS.\n\nAvant de viser 100 sur PageSpeed, regarde le bloc des données réelles. Et commence par la photo d'en-tête : sur un site de restaurant à Nice, d'hôtel à Cannes ou d'agence à Monaco, c'est souvent elle qui ralentit tout.\n\nEnregistre ce post pour ton prochain point SEO, et envoie-le à quelqu'un qui stresse devant son score orange. Le guide complet (Core Web Vitals, vitesse de site, SEO Nice) est en lien dans la bio.",
+  "hashtags": [
+    "#seo",
+    "#corewebvitals",
+    "#vitessesite",
+    "#referencementlocal",
+    "#nice06"
+  ],
+  "stories": [
+    "Le visuel carré (card.jpg) avec un sticker lien vers https://anthonyprofit.com/blog/core-web-vitals-seo-nice/ : « Le guide complet est ici ».",
+    "Sondage sur fond uni : « Ton score PageSpeed sur mobile, tu le connais ? » Réponses : « Oui » / « Jamais regardé ».",
+    "Slide 03 du carrousel (les trois seuils) avec le texte : « Tu passes les trois ? »",
+    "Boîte à questions : « Quelle page de ton site met le plus de temps à s'afficher ? »"
+  ],
+  "reel": "Plan 1, texte à l'écran : « Ton score PageSpeed ». Face caméra sur la Promenade des Anglais à Nice, téléphone à la main : « Ton score PageSpeed est orange et tu paniques ? Ce score sur 100 est un test de laboratoire. Ouvre PageSpeed Insights, entre l'adresse de ta page et lis le bloc du haut : ce sont les mesures prises chez tes vrais visiteurs. Si les trois sont au vert, tu passes. Sinon, commence par ta photo d'en-tête : compresse-la et mets-la aux bonnes dimensions. Et teste ton site ici, en 4G, pas sur le Wi-Fi du bureau. » Fin : « Le guide complet est en lien dans ma bio. »"
+}

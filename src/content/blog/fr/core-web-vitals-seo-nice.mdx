@@ -1,0 +1,153 @@
+---
+lang: fr
+slug: core-web-vitals-seo-nice
+translationKey: core-web-vitals
+title: "Core Web Vitals en 2026 : leur poids réel sur le SEO et comment les mesurer sur un site niçois"
+metaTitle: "Core Web Vitals 2026 : poids SEO et mesure"
+description: "Core Web Vitals en 2026 : ce que Google dit de leur poids sur le SEO, les seuils LCP, INP et CLS, et comment les mesurer sur le site d'une entreprise à Nice."
+keywords:
+  - Core Web Vitals
+  - Core Web Vitals SEO
+  - mesurer Core Web Vitals
+  - LCP INP CLS
+  - vitesse site SEO Nice
+tags:
+  - SEO
+  - Référencement local
+pillar: seo
+pubDate: 2026-12-08
+draft: false
+---
+
+import ServiceCTA from "~/components/blog/ServiceCTA.astro";
+import Callout from "~/components/blog/Callout.astro";
+
+Les Core Web Vitals comptent dans le classement de Google en 2026, mais leur poids est faible : ils départagent des pages de pertinence comparable et ne font pas remonter un contenu moyen. Pour le site d'une entreprise à Nice, la bonne méthode consiste à regarder d'abord les mesures prises chez vos vrais visiteurs (PageSpeed Insights, Search Console), puis à corriger ce qui gêne sur mobile.
+
+Un score PageSpeed orange inquiète souvent plus qu'il ne devrait : ce score sur 100 est un test de laboratoire, alors que les Core Web Vitals se mesurent sur le terrain.
+
+## Que mesurent les Core Web Vitals ?
+
+Les Core Web Vitals sont trois mesures de l'expérience réelle sur une page : la vitesse d'affichage, la réactivité et la stabilité visuelle. Google les évalue au 75e centile des visites, séparément sur mobile et sur ordinateur. Trois visites sur quatre doivent donc être sous le seuil pour que la page soit classée « bonne ».
+
+| Mesure | Ce qu'elle regarde | Bon | Médiocre |
+|---|---|---|---|
+| LCP (Largest Contentful Paint) | le temps d'affichage du plus grand élément visible | 2,5 s ou moins | plus de 4 s |
+| INP (Interaction to Next Paint) | le délai entre un clic ou un appui et la réaction de la page | 200 ms ou moins | plus de 500 ms |
+| CLS (Cumulative Layout Shift) | les décalages de mise en page pendant la visite | 0,1 ou moins | plus de 0,25 |
+
+Ces seuils sont ceux de [l'aide de la Search Console](https://support.google.com/webmasters/answer/9205520?hl=fr). Ils n'ont pas bougé depuis que l'INP a remplacé le FID, en mars 2024.
+
+Sur un site local, le LCP, c'est la grande photo de terrasse en haut de la page d'un restaurant du Vieux-Nice. L'INP, c'est le temps que met le menu à s'ouvrir quand on appuie dessus, ou le bouton « Réserver » à réagir. Le CLS, c'est le bandeau de cookies qui pousse le texte au moment où vous alliez toucher le numéro de téléphone.
+
+## Quel est leur poids réel sur le SEO en 2026 ?
+
+Google répond en quatre points dans sa documentation sur [l'expérience sur la page](https://developers.google.com/search/docs/appearance/page-experience?hl=fr) :
+
+- « Les Core Web Vitals sont utilisées par nos systèmes de classement. »
+- De bons résultats dans le rapport de la Search Console ou dans des outils tiers ne garantissent pas « que vos pages s'afficheront en haut des résultats de recherche ».
+- « Essayer d'obtenir un score parfait uniquement pour des raisons de SEO n'est pas forcément pertinent. »
+- La recherche Google s'efforce d'afficher le contenu le plus pertinent, « même si l'expérience sur la page est décevante ». Quand beaucoup de contenus utiles existent pour une requête, une bonne expérience « peut contribuer à votre réussite ».
+
+Ma lecture : c'est un critère de départage. Sur « avocat droit immobilier Nice », où dix cabinets ont des pages proches, une page rapide et stable part avec un petit avantage. Elle ne passera pas devant un concurrent dont le contenu répond mieux à la question ou dont la fiche Google est mieux tenue. Si vous devez choisir entre une semaine à gagner 200 millisecondes et une semaine à écrire vos pages de services, écrivez les pages.
+
+La même documentation précise que l'évaluation se fait en général page par page, avec quelques évaluations à l'échelle du site.
+
+La vitesse rapporte surtout en dehors du classement. Un visiteur qui attend la photo, rate le bouton parce que la page a sauté, puis repart, c'est une réservation ou un appel perdu, quelle que soit votre position.
+
+## Où en sont les autres sites ?
+
+D'après le chapitre Performance du [Web Almanac 2025](https://almanac.httparchive.org/en/2025/performance) de HTTP Archive (publié en janvier 2026, sur des mesures de juillet 2025), 48 % des sites ont de bons Core Web Vitals sur mobile, contre 56 % sur ordinateur. Sur mobile, 62 % des sites passent le LCP, 77 % l'INP et 81 % le CLS.
+
+Environ un site sur deux n'est donc pas au vert sur mobile, et la mesure la plus souvent ratée est le LCP, l'affichage du contenu principal.
+
+## Données de terrain ou de laboratoire : lesquelles regarder ?
+
+Les données de terrain d'abord : elles décrivent ce que vivent vos visiteurs. Le laboratoire sert ensuite à trouver la cause d'un problème.
+
+| | Données de terrain | Données de laboratoire |
+|---|---|---|
+| Source | Chrome UX Report (CrUX) : mesures anonymisées de vrais utilisateurs de Chrome | Lighthouse : un chargement simulé |
+| Période | les 28 derniers jours | l'instant du test |
+| Conditions | les téléphones et les réseaux de vos visiteurs | un téléphone de milieu de gamme simulé, sur réseau mobile |
+| INP | mesuré | impossible sans utilisateur ; le Total Blocking Time sert d'indice |
+| Usage | savoir si la page passe | comprendre pourquoi elle ne passe pas |
+
+Les données de terrain ont deux limites qui touchent directement les sites de la Côte d'Azur.
+
+### Les petits sites n'ont souvent aucune donnée
+
+CrUX ne publie que les pages et les sites assez visités, sans communiquer le seuil. Quand une page manque de données, PageSpeed Insights se rabat sur le site entier. Si le site en manque aussi, l'outil n'affiche aucune donnée réelle. C'est fréquent pour le site vitrine d'un artisan ou d'un commerce de quartier, et il ne reste alors que le laboratoire et votre propre téléphone.
+
+### Les iPhone ne sont pas comptés
+
+CrUX collecte sur Chrome pour ordinateur et pour Android. Chrome sur iOS n'en fait pas partie, Safari non plus. Pour un hôtel à Cannes ou une agence à Monaco dont une bonne part de la clientèle navigue sur iPhone, les chiffres de Google décrivent donc l'autre partie des visiteurs. Depuis Safari 26.2, sorti le 12 décembre 2025, le LCP et l'INP sont mesurables dans les trois grands moteurs de navigateurs, comme l'explique [web.dev](https://web.dev/blog/lcp-and-inp-are-now-baseline-newly-available). Un outil de mesure installé sur votre site peut donc couvrir les iPhone à jour. Le CLS reste réservé aux navigateurs basés sur Chromium.
+
+## Comment mesurer les Core Web Vitals de votre site ?
+
+1. PageSpeed Insights. Entrez l'adresse d'une page et lisez le bloc du haut, celui des données réelles, avant de regarder le score. Restez sur l'onglet mobile. L'évaluation est réussie quand le 75e centile des trois mesures est bon.
+2. Le rapport Core Web Vitals de la Search Console. Il regroupe vos URL indexées par pages d'expérience similaire, et l'état d'un groupe est celui de sa plus mauvaise mesure. Un groupe « médiocre » de quarante fiches produit ou annonces a souvent une seule cause, le gabarit.
+3. CrUX Vis (`cruxvis.withgoogle.com`). Cet outil de Chrome affiche l'historique semaine par semaine, jusqu'à 40 semaines. Vous y voyez si une refonte, une nouvelle extension ou un widget a dégradé le site, et à quelle date.
+4. Lighthouse, dans Chrome ou dans la partie diagnostic de PageSpeed Insights, pour la liste des causes.
+5. Votre téléphone, en 4G, hors du Wi-Fi du bureau. Ouvrez le site sur la Promenade ou dans le tram, comme le ferait un client.
+
+Testez les pages qui rapportent, pas seulement l'accueil : une page de service, la page de réservation ou de contact, une fiche bien positionnée. Le Web Almanac relève d'ailleurs que les pages d'accueil passent moins souvent que les pages intérieures (45 % contre 56 % sur mobile).
+
+Après une correction, comptez un mois : les données de terrain portent sur 28 jours glissants, et la validation d'un correctif dans la Search Console ouvre une surveillance de 28 jours. Le test de laboratoire change tout de suite.
+
+<ServiceCTA service="seo-geo" lang="fr" text="Je mesure vos Core Web Vitals sur les pages qui rapportent et je vous dis ce qui vaut la peine d'être corrigé." />
+
+## Quoi corriger en premier sur un site vitrine local ?
+
+| Mesure | Cause fréquente | Correction |
+|---|---|---|
+| LCP | photo d'en-tête trop lourde, diaporama, image principale chargée en différé | image compressée en WebP ou AVIF, aux bonnes dimensions, chargée en priorité |
+| INP | trop de scripts tiers : chat, moteur de réservation, carte, pixels publicitaires | retirer ceux qui ne servent plus, charger la carte ou le widget au clic |
+| CLS | images sans dimensions, bandeau de cookies, polices qui arrivent tard, widget d'avis | réserver la place de chaque élément avant son chargement |
+
+Je commence presque toujours par les photos. Sur les sites de restaurants, d'hôtels, d'immobilier ou de yachts, l'image est l'argument de vente, et c'est elle qui plombe le LCP. Une photo de villa exportée telle quelle depuis l'appareil du photographe pèse plusieurs mégaoctets, bien plus qu'il n'en faut pour un écran de téléphone.
+
+Si la plateforme ou le thème est en cause, le correctif a ses limites, et une refonte devient le bon moment pour repartir propre. J'explique comment la mener dans [refonte de site sans perdre son référencement](/blog/refonte-site-sans-perdre-referencement/).
+
+## Ce qui change pour les sites en application monopage
+
+Le 13 octobre 2026, Chrome a publié dans CrUX des versions expérimentales du LCP, de l'INP et du CLS qui comptent les « soft navigations ». Une soft navigation est un changement de page géré en JavaScript, sans rechargement, comme dans une application monopage : un moteur de recherche d'annonces immobilières ou un parcours de réservation, par exemple. Jusqu'ici, les mesures étaient rattachées au premier chargement de la page.
+
+D'après [l'annonce sur web.dev](https://web.dev/blog/crux-experimental-soft-navs), les mesures stables restent inchangées pendant l'évaluation, et environ 70 % des sites suivis ont peu ou pas de navigations de ce type. Chrome vise mai 2027 pour faire sortir ces mesures de la phase expérimentale, sous réserve des retours, et la Search Console basculera à ce moment-là. Si votre site est une application monopage, comparez les deux séries dans CrUX Vis. Un site vitrine classique n'a rien à faire.
+
+## Et pour les réponses IA de Google ?
+
+Les Core Web Vitals ne vous feront pas citer dans une AI Overview. La documentation de Google sur les fonctionnalités d'IA générative demande qu'une page soit indexée et éligible à un extrait, et rappelle que les bonnes pratiques techniques habituelles restent utiles, dont une bonne expérience sur la page pour ceux qui arrivent sur le site (affichage correct sur tous les appareils, latence réduite). Elle ne donne aucun seuil de vitesse.
+
+Le visiteur qui clique depuis une réponse IA arrive en revanche sur votre page comme n'importe quel autre, et une page lente le fait repartir. Le reste du sujet est dans l'article sur [les AI Overviews et l'AI Mode](/blog/ai-overviews-ai-mode-google-entreprises-locales/).
+
+## Ce que je fais pour mes clients
+
+L'audit visibilité Google + IA est gratuit et livré en 5 jours. Il couvre la santé technique du site, vitesse comprise, avec vos positions et votre présence dans les IA. La mise en conformité SEO & GEO (dès 390 €, en 1 à 2 semaines) corrige ensuite ce que l'audit a relevé, dont la vitesse et l'affichage mobile. Tout est détaillé sur la page [SEO & GEO](/seo-geo/).
+
+Quand je construis le site moi-même, les Core Web Vitals au vert font partie de la livraison : voyez la [création de site internet](/creation-site-internet/). Je travaille pour des entreprises de Nice, de Cannes et de Monaco, et à distance partout en France. Pour la stratégie locale d'ensemble, lisez [le référencement à Nice](/blog/referencement-nice-dominer-google-et-ia/).
+
+<ServiceCTA service="seo-geo" lang="fr" />
+
+## Questions fréquentes
+
+### Les Core Web Vitals sont-ils un facteur de classement Google en 2026 ?
+
+Oui. Google écrit que ses systèmes de classement les utilisent. Il ajoute que de bons résultats ne garantissent pas une bonne position et que le contenu le plus pertinent passe devant, même avec une expérience décevante.
+
+### Faut-il viser 100 sur PageSpeed Insights ?
+
+Non. Le score sur 100 est un test de laboratoire, et la documentation de PageSpeed Insights précise qu'il varie d'un essai à l'autre selon le réseau et la machine. Ce qui compte, c'est de passer les trois seuils chez vos vrais visiteurs : LCP à 2,5 s ou moins, INP à 200 ms ou moins, CLS à 0,1 ou moins.
+
+### Pourquoi PageSpeed Insights n'affiche-t-il aucune donnée réelle pour mon site ?
+
+Parce que votre site n'a pas assez de visiteurs sur Chrome pour figurer dans le Chrome UX Report. C'est courant pour un site local. Appuyez-vous sur Lighthouse et sur des tests faits avec un vrai téléphone en 4G.
+
+<Callout title="À retenir">
+
+- Google utilise les Core Web Vitals dans son classement, comme critère de départage entre des pages de pertinence proche. Le contenu et la fiche Google pèsent plus lourd.
+- Les seuils de 2026 : LCP à 2,5 s ou moins, INP à 200 ms ou moins, CLS à 0,1 ou moins, au 75e centile des visites.
+- Regardez les données de terrain avant le score sur 100. Elles ignorent les iPhone et manquent souvent sur les petits sites.
+- Sur un site vitrine local, commencez par la photo d'en-tête, puis les scripts tiers, puis les éléments qui font sauter la page.
+
+</Callout>

@@ -1,0 +1,153 @@
+---
+lang: en
+slug: core-web-vitals-seo-ranking-impact
+translationKey: core-web-vitals
+title: "Core Web Vitals in 2026: how much they weigh in SEO, and how to measure them on a business site in Nice"
+metaTitle: "Core Web Vitals 2026: SEO impact, measurement"
+description: "Core Web Vitals in 2026: what Google says about their SEO weight, the LCP, INP and CLS thresholds, and how to measure them on a local business site in Nice."
+keywords:
+  - Core Web Vitals
+  - Core Web Vitals SEO
+  - measure Core Web Vitals
+  - LCP INP CLS
+  - site speed SEO Nice
+tags:
+  - SEO
+  - Local SEO
+pillar: seo
+pubDate: 2026-12-08
+draft: false
+---
+
+import ServiceCTA from "~/components/blog/ServiceCTA.astro";
+import Callout from "~/components/blog/Callout.astro";
+
+Core Web Vitals count in Google's ranking in 2026, but they carry little weight: they separate pages of similar relevance and will not lift average content. For a business site in Nice, the sound method is to look first at measurements taken from your real visitors (PageSpeed Insights, Search Console), then fix what gets in the way on mobile.
+
+An orange PageSpeed score worries people more than it should. That score out of 100 is a lab test, while Core Web Vitals are measured in the field.
+
+## What do Core Web Vitals measure?
+
+Core Web Vitals are three measurements of the real experience on a page: loading speed, responsiveness and visual stability. Google assesses them at the 75th percentile of visits, separately for mobile and desktop. So three visits out of four have to be under the threshold for a page to be rated "good".
+
+| Metric | What it looks at | Good | Poor |
+|---|---|---|---|
+| LCP (Largest Contentful Paint) | how long the largest visible element takes to show | 2.5 s or less | over 4 s |
+| INP (Interaction to Next Paint) | the delay between a click or tap and the page's response | 200 ms or less | over 500 ms |
+| CLS (Cumulative Layout Shift) | layout shifts during the visit | 0.1 or less | over 0.25 |
+
+These thresholds come from [Search Console Help](https://support.google.com/webmasters/answer/9205520?hl=en). They have not moved since INP replaced FID in March 2024.
+
+On a local site, LCP is the big terrace photo at the top of a restaurant page in Old Nice. INP is how long the menu takes to open when you tap it, or the "Book" button to react. CLS is the cookie banner pushing the text down just as you were about to tap the phone number.
+
+## How much do they weigh in SEO in 2026?
+
+Google answers in four points in its documentation on [page experience](https://developers.google.com/search/docs/appearance/page-experience):
+
+- "Core Web Vitals are used by our ranking systems."
+- Good results in Search Console's report or in third-party tools do not guarantee "that your pages will rank at the top of Google Search results".
+- "Trying to get a perfect score just for SEO reasons may not be the best use of your time."
+- Google Search seeks to show the most relevant content, "even if the page experience is sub-par". When a query has lots of helpful content, a great page experience "can contribute to success in Search".
+
+I read that as a tie-breaker. On a search like "property lawyer Nice", where ten firms have similar pages, a fast and stable page starts with a small edge. It will not outrank a competitor whose content answers the question better or whose Google Business Profile is better kept. If you have to choose between a week spent shaving 200 milliseconds and a week spent writing your service pages, write the pages.
+
+The same documentation says the assessment is generally made page by page, with some site-wide assessments.
+
+Speed pays off mostly outside ranking. A visitor who waits for the photo, misses the button because the page jumped, then leaves is a lost booking or phone call, whatever your position.
+
+## Where do other sites stand?
+
+According to the Performance chapter of HTTP Archive's [Web Almanac 2025](https://almanac.httparchive.org/en/2025/performance) (published in January 2026, on July 2025 measurements), 48% of websites have good Core Web Vitals on mobile, against 56% on desktop. On mobile, 62% of sites pass LCP, 77% pass INP and 81% pass CLS.
+
+So roughly one site in two is not in the green on mobile, and the metric sites miss most often is LCP, the display of the main content.
+
+## Field data or lab data: which should you look at?
+
+Field data first, because it describes what your visitors go through. Lab data then helps you find the cause of a problem.
+
+| | Field data | Lab data |
+|---|---|---|
+| Source | Chrome UX Report (CrUX): anonymized measurements from real Chrome users | Lighthouse: one simulated page load |
+| Period | the previous 28 days | the moment of the test |
+| Conditions | your visitors' phones and networks | a simulated mid-tier phone on a mobile network |
+| INP | measured | impossible without a user; Total Blocking Time is the proxy |
+| Use | knowing whether the page passes | understanding why it does not |
+
+Field data has two limits that affect French Riviera sites directly.
+
+### Small sites often have no data at all
+
+CrUX only publishes pages and sites with enough visitors, and does not disclose the threshold. When a page lacks data, PageSpeed Insights falls back to the whole site. If the site lacks data too, the tool shows no real-user data. That is common for a tradesperson's or a neighbourhood shop's website, and you are then left with lab tests and your own phone.
+
+### iPhones are not counted
+
+CrUX collects from Chrome on desktop and on Android. Chrome on iOS is not part of it, and neither is Safari. For a hotel in Cannes or an agency in Monaco with many clients browsing on an iPhone, Google's figures describe the other part of the audience. Since Safari 26.2, released on 12 December 2025, LCP and INP can be measured in all three major browser engines, as [web.dev](https://web.dev/blog/lcp-and-inp-are-now-baseline-newly-available) explains. A measurement tool installed on your own site can therefore cover up-to-date iPhones. CLS is still limited to Chromium-based browsers.
+
+## How do you measure your site's Core Web Vitals?
+
+1. PageSpeed Insights. Enter a page address and read the top block, the real-user data, before you look at the score. Stay on the mobile tab. The assessment passes when the 75th percentile of all three metrics is good.
+2. The Core Web Vitals report in Search Console. It groups your indexed URLs into pages with a similar experience, and a group's status is that of its worst metric. A "poor" group of forty product or listing pages usually has a single cause: the template.
+3. CrUX Vis (`cruxvis.withgoogle.com`). This Chrome tool shows week-by-week history, up to 40 weeks. You can see whether a redesign, a new plugin or a widget made the site slower, and when.
+4. Lighthouse, in Chrome or in the diagnostics section of PageSpeed Insights, for the list of causes.
+5. Your phone, on 4G, away from the office Wi-Fi. Open the site on the Promenade des Anglais or on the tram, the way a customer would.
+
+Test the pages that bring in money as well as the home page: a service page, the booking or contact page, a page that ranks well. The Web Almanac also notes that home pages pass less often than inner pages (45% against 56% on mobile).
+
+After a fix, allow a month. Field data covers a rolling 28 days, and validating a fix in Search Console starts a 28-day monitoring session. The lab test changes straight away.
+
+<ServiceCTA service="seo-geo" lang="en" text="I measure your Core Web Vitals on the pages that bring in business and tell you what is worth fixing." />
+
+## What should you fix first on a local business site?
+
+| Metric | Common cause | Fix |
+|---|---|---|
+| LCP | hero photo too heavy, slider, main image lazy-loaded | image compressed to WebP or AVIF, at the right dimensions, loaded with priority |
+| INP | too many third-party scripts: chat, booking engine, map, ad pixels | remove the ones you no longer use, load the map or widget on click |
+| CLS | images without dimensions, cookie banner, late-loading fonts, reviews widget | reserve the space for each element before it loads |
+
+I almost always start with the photos. On restaurant, hotel, real estate and yacht sites, the image is the sales pitch, and it is what drags LCP down. A villa photo exported straight from the photographer's camera weighs several megabytes, far more than a phone screen needs.
+
+If the platform or the theme is the cause, fixes only go so far, and a redesign becomes the right time to start clean. I explain how to run one in [website redesign without losing your SEO](/en/blog/website-redesign-without-losing-seo/).
+
+## What changes for single-page applications
+
+On 13 October 2026, Chrome published experimental versions of LCP, INP and CLS in CrUX that count soft navigations. A soft navigation is a page change handled in JavaScript, without a reload, as in a single-page application: a property search engine or a booking flow, for example. Until now, measurements were attached to the initial page load.
+
+According to [the announcement on web.dev](https://web.dev/blog/crux-experimental-soft-navs), the stable metrics stay unchanged during the evaluation, and about 70% of tracked sites have little or no navigation of this kind. Chrome is aiming for May 2027 to take these metrics out of the experimental stage, subject to feedback, and Search Console will switch at that point. If your site is a single-page application, compare the two series in CrUX Vis. A classic brochure site has nothing to do.
+
+## What about Google's AI answers?
+
+Core Web Vitals will not get you cited in an AI Overview. Google's documentation on generative AI features requires a page to be indexed and eligible for a snippet, and says the usual technical best practices remain worthwhile, including a good page experience for people who arrive on the site (displaying well on all devices, reducing latency). It gives no speed threshold.
+
+The visitor who clicks through from an AI answer still lands on your page like anyone else, and a slow page sends them away. The rest of the topic is in the article on [AI Overviews and AI Mode](/en/blog/google-ai-overviews-ai-mode-local-business/).
+
+## What I do for clients
+
+The Google + AI visibility audit is free and delivered in 5 days. It covers the site's technical health, speed included, along with your rankings and your presence in AI answers. The SEO & GEO compliance fix (from €390, in 1 to 2 weeks) then corrects what the audit found, speed and mobile display among it. Everything is detailed on the [SEO & GEO](/en/seo-geo/) page.
+
+When I build the site myself, green Core Web Vitals are part of the delivery: see [web development](/en/web-development/). I work for businesses in Nice, Cannes and Monaco, and remotely across France. For the overall local strategy, read [how to rank on Google in Nice](/en/blog/rank-on-google-in-nice-local-seo/).
+
+<ServiceCTA service="seo-geo" lang="en" />
+
+## Frequently asked questions
+
+### Are Core Web Vitals a Google ranking factor in 2026?
+
+Yes. Google writes that its ranking systems use them. It adds that good results do not guarantee a top position and that the most relevant content comes first, even with a sub-par page experience.
+
+### Should you aim for 100 on PageSpeed Insights?
+
+No. The score out of 100 is a lab test, and the PageSpeed Insights documentation says it varies from one run to the next with the network and the machine. What counts is passing the three thresholds for your real visitors: LCP at 2.5 s or less, INP at 200 ms or less, CLS at 0.1 or less.
+
+### Why does PageSpeed Insights show no real-user data for my site?
+
+Because your site does not have enough Chrome visitors to appear in the Chrome UX Report. That is common for a local site. Rely on Lighthouse and on tests run with a real phone on 4G.
+
+<Callout title="Key takeaways">
+
+- Google uses Core Web Vitals in ranking, as a tie-breaker between pages of similar relevance. Content and your Google Business Profile weigh more.
+- The 2026 thresholds: LCP at 2.5 s or less, INP at 200 ms or less, CLS at 0.1 or less, at the 75th percentile of visits.
+- Look at field data before the score out of 100. It leaves out iPhones and is often missing for small sites.
+- On a local business site, start with the hero photo, then third-party scripts, then the elements that make the page jump.
+
+</Callout>
