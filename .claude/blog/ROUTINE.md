@@ -73,8 +73,8 @@ et sur l'EN avant d'écrire les fichiers. Règles dures :
      lumière naturelle méditerranéenne, palette froide et claire proche du site (blanc, gris, un bleu Méditerranée),
      cadrage large avec de l'air. Toujours : no text, no logos, no screens with readable UI, no watermark, no
      recognizable faces, not an illustration. Jamais un vrai commerce, une vraie marque ou une personne réelle.
-  2. `images_generate` avec `{ prompt, mode: "imagen-nano-banana-2-1", aspectRatio: "16:9", resolution: "2k",
-     count: 1 }` (65 crédits), sans `brandKitId`. Puis `creations_wait` avec l'identifiant (sans `timeoutSeconds`),
+  2. `images_generate` avec `{ prompt, mode: "seedream-5-5", aspectRatio: "16:9", resolution: "2k",
+     count: 1 }` (40 crédits ; jamais `mode: "auto"`), sans `brandKitId`. Puis `creations_wait` avec l'identifiant (sans `timeoutSeconds`),
      jusqu'à `allTerminal`, et `creations_read` pour la regarder. Rendu douteux : une seule nouvelle génération.
   3. `creations_register_download` avec l'identifiant, puis :
      ```bash
