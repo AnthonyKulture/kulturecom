@@ -1,0 +1,84 @@
+{
+  "card": {
+    "kicker": "SEO local · Nice",
+    "title": "Artisan à Nice : sors sur Google *quand ça urge*",
+    "subtitle": "Fiche Google sans adresse, zones desservies, prix affichés, avis : ce qui fait sonner le téléphone."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "SEO local · Nice",
+      "title": "Plombier, électricien, serrurier : *introuvable* sur Google ?",
+      "body": "Ce qui fait sortir un artisan niçois sur Maps et dans ChatGPT."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Le constat",
+      "title": "En urgence, ton client *appelle la carte*.",
+      "body": "« Plombier Nice urgence », « serrurier ouvert dimanche » : il regarde la note, l'horaire, et il appelle. Il lit rarement ton site."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "La fiche Google",
+      "title": "Une seule fiche, *20 zones* au maximum.",
+      "body": "Tu ne reçois pas de clients ? Google demande de retirer l'adresse et d'indiquer tes zones desservies, par ville ou code postal."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Le nom",
+      "title": "Ton vrai nom, *sans mots-clés*.",
+      "body": "« Serrurier Nice 24h/24 pas cher » dans le nom de la fiche : Google peut la suspendre."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les prix",
+      "title": "Tes tarifs *sur ton site*.",
+      "body": "Taux horaire TTC, forfaits, frais de déplacement : l'arrêté du 24 janvier 2017 l'impose pour le dépannage. Et les IA citent ce qui est chiffré."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Par où commencer",
+      "title": "Ta *checklist*",
+      "items": [
+        {
+          "t": "Une fiche Google réglée",
+          "sub": "Zones réalistes, horaires vrais"
+        },
+        {
+          "t": "Une page par prestation",
+          "sub": "Avec les mots de tes clients"
+        },
+        {
+          "t": "Une page tarifs",
+          "sub": "Taux horaire, forfaits, déplacement"
+        },
+        {
+          "t": "Un SMS d'avis après chaque chantier",
+          "sub": "Sans rien offrir en échange"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Parlons-en",
+      "title": "Visible sur Maps *et dans les IA*.",
+      "body": "Le guide complet est en lien dans la bio.",
+      "cta": "DM « ARTISAN » et on regarde ta fiche ensemble."
+    }
+  ],
+  "caption": "Plombier, électricien ou serrurier à Nice : est-ce que tu sors sur Google Maps quand un client a une fuite un dimanche ?\n\nLe SEO d'un artisan à Nice commence par la fiche Google : une seule fiche, l'adresse retirée si tu ne reçois personne, des zones desservies réalistes (Nice, Saint-Laurent-du-Var, Cagnes-sur-Mer), ton vrai nom sans mots-clés.\nSur ton site : une page par prestation et une page tarifs. Ce sont aussi les infos que ChatGPT lit quand on lui demande un plombier à Nice.\n\nEnregistre ce post pour ta prochaine mise à jour de fiche, et envoie-le à un artisan niçois qui en a besoin. Le guide complet est en lien dans la bio.",
+  "hashtags": [
+    "#artisan",
+    "#plombiernice",
+    "#seolocal",
+    "#googlemaps",
+    "#nice06"
+  ],
+  "stories": [
+    "Le visuel carré (card.jpg) avec un sticker lien vers https://anthonyprofit.com/blog/seo-artisan-nice/ : « Le guide complet est ici ».",
+    "Sondage sur fond uni : « Ton adresse perso est visible sur ta fiche Google ? » Réponses : « Oui » / « Non, masquée ».",
+    "Slide 05 du carrousel (les prix) avec le texte : « Tes tarifs sont sur ton site ? »",
+    "Boîte à questions : « Ta question sur Google Maps ou ChatGPT pour ton activité d'artisan ? » (les réponses donnent les prochains sujets)."
+  ],
+  "reel": "Plan 1, texte à l'écran : « Artisan sur Google Maps ». Face caméra place Garibaldi à Nice : « Tu es plombier ou serrurier et tu travailles depuis chez toi ? Sur ta fiche Google, retire ton adresse et indique tes zones desservies, par ville ou code postal. Tu peux en mettre vingt au maximum, alors choisis celles où tu vas vraiment : Nice, Saint-Laurent-du-Var, Cagnes-sur-Mer. Et garde ton vrai nom d'entreprise, sans \"urgence 24h\" dedans : Google peut suspendre la fiche. » Fin : « Le guide complet est en lien dans ma bio. »"
+}
