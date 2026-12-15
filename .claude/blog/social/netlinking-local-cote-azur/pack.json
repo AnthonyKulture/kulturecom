@@ -1,0 +1,84 @@
+{
+  "card": {
+    "kicker": "Netlinking local · Côte d'Azur",
+    "title": "Les liens locaux qui te font *citer par les IA*",
+    "subtitle": "CCI, office de tourisme, presse, partenaires : où obtenir des mentions qui comptent, sans acheter de liens."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Netlinking local · Côte d'Azur",
+      "title": "Qui parle de ton entreprise *à part toi* ?",
+      "body": "Les liens et mentions locales qui comptent pour Google et pour ChatGPT."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Le principe",
+      "title": "Google regarde *qui te cite*.",
+      "body": "Pour la carte, il tient compte du nombre de sites qui renvoient vers ton établissement, en plus des avis (aide Google sur le classement local)."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les IA",
+      "title": "Les IA regardent *tes mentions*.",
+      "body": "Étude Ahrefs 2025 sur 75 000 marques : les mentions sur le web sont le facteur le plus corrélé à la présence dans les AI Overviews."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les sources",
+      "title": "Tes liens sont *déjà autour de toi*.",
+      "body": "Réseau de la CCI, office de tourisme, presse locale, fournisseurs, clubs que tu soutiens. Il suffit souvent de demander."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "L'interdit",
+      "title": "Acheter des liens, c'est *du spam*.",
+      "body": "Google le classe dans le spam de liens. Un lien de sponsoring reste permis s'il porte l'attribut rel sponsored."
+    },
+    {
+      "type": "list",
+      "eyebrow": "La méthode",
+      "title": "Tes *4 premières* étapes",
+      "items": [
+        {
+          "t": "Fais l'inventaire",
+          "sub": "Rapport Liens de la Search Console"
+        },
+        {
+          "t": "Corrige ce qui existe",
+          "sub": "Même nom, adresse et téléphone partout"
+        },
+        {
+          "t": "Liste tes relations réelles",
+          "sub": "Fournisseurs, réseaux, labels, clubs"
+        },
+        {
+          "t": "Donne une raison de te citer",
+          "sub": "Un chiffre, un guide, une actu"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Parlons-en",
+      "title": "Cité à Nice, *et par les IA*.",
+      "body": "Le guide complet est en lien dans la bio.",
+      "cta": "DM « LIENS » et on regarde qui te cite déjà."
+    }
+  ],
+  "caption": "Netlinking à Nice, Cannes ou Monaco : qui cite ton entreprise en ligne, à part toi ?\n\nPour le SEO local, Google tient compte des sites qui renvoient vers ton établissement. Et pour les IA, l'étude Ahrefs de 2025 sur 75 000 marques montre que les mentions de marque sont le facteur le plus corrélé à la présence dans les AI Overviews. Les bonnes sources sont souvent déjà là : réseau de la CCI, office de tourisme, presse locale, fournisseurs.\n\nÀ éviter : les liens achetés, que Google classe dans le spam de liens.\n\nEnregistre ce post pour ton prochain point visibilité, et envoie-le à un commerçant de la Côte d'Azur. Le guide complet est en lien dans la bio.",
+  "hashtags": [
+    "#seo",
+    "#netlinking",
+    "#seolocal",
+    "#referencementnaturel",
+    "#cotedazur"
+  ],
+  "stories": [
+    "Le visuel carré (card.jpg) avec un sticker lien vers https://anthonyprofit.com/blog/netlinking-local-cote-azur/ : « Le guide complet est ici ».",
+    "Sondage sur fond uni : « As-tu déjà cherché ton nom d'entreprise entre guillemets sur Google ? » Réponses : « Oui » / « Jamais ».",
+    "Slide 05 du carrousel (l'interdit) avec le texte : « On t'a déjà proposé un pack de liens par e-mail ? »",
+    "Boîte à questions : « Ta question sur les liens, la presse locale ou les IA ? » (les réponses donnent les prochains sujets)."
+  ],
+  "reel": "Plan 1, texte à l'écran : « Qui te cite ? ». Face caméra sur le port de Nice : « Tape le nom de ton entreprise entre guillemets dans Google. Regarde quels sites parlent de toi : ton fournisseur, ton réseau, un journal local ? Google tient compte de ces sites pour la carte, et les IA aussi quand elles recommandent une adresse. S'il n'y a que ton propre site, commence par tes relations réelles : demande à tes partenaires une place sur leur page. Et n'achète pas de liens, Google appelle ça du spam. » Fin : « Le guide complet est en lien dans ma bio. »"
+}

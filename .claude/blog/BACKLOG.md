@@ -29,9 +29,15 @@ librement : l'ordre de la liste est l'ordre de parution.
 - [x] Trouver les mots-clés locaux de ses clients à Nice : méthode et outils gratuits → /blog/mots-cles-locaux-nice/
 - [x] Core Web Vitals en 2026 : leur poids réel sur le SEO et comment les mesurer sur un site niçois → /blog/core-web-vitals-seo-nice/
 - [x] SEO pour artisans à Nice : plombier, électricien, serrurier (urgence, zone desservie, avis, Local Services) → /blog/seo-artisan-nice/
+- [x] Netlinking local sur la Côte d'Azur : obtenir des liens et des mentions qui comptent pour Google et les IA → /blog/netlinking-local-cote-azur/
 
 ## À écrire
-- [ ] Netlinking local sur la Côte d'Azur : obtenir des liens et des mentions qui comptent pour Google et les IA
 - [ ] Gemini et Google Maps : comment l'IA de Google recommande les commerces locaux
 - [ ] Menton, Villefranche-sur-Mer et Saint-Jean-Cap-Ferrat : SEO local pour le tourisme haut de gamme de la Riviera est
 - [ ] Avis clients et GEO : comment les avis (Google, Tripadvisor, Trustpilot) influencent les recommandations des IA
+- [ ] Vidéo et SEO local : YouTube, Shorts et vidéos de la fiche Google pour un commerce de Nice, et ce qu'en retiennent les IA
+- [ ] Grasse, Mougins et Valbonne : SEO local pour la parfumerie, la gastronomie et l'arrière-pays cannois
+- [ ] Google Ads ou ChatGPT Ads pour un commerce de la Côte d'Azur : où mettre son premier budget publicitaire
+- [ ] SEO pour professions libérales à Nice et Monaco : avocats, experts-comptables, médecins (règles de communication, fiche Google, IA)
+- [ ] Événements de la Côte d'Azur (Festival de Cannes, Grand Prix de Monaco, Carnaval de Nice) : préparer ses pages et sa fiche Google avant le pic de recherches
+- [ ] Page FAQ et données structurées : écrire des réponses que Google et les IA reprennent, exemples pour un commerce azuréen
