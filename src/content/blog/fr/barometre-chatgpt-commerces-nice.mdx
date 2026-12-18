@@ -2,9 +2,9 @@
 lang: fr
 slug: barometre-chatgpt-commerces-nice
 translationKey: barometre-ia-nice
-title: "Quels commerces niçois ChatGPT recommande-t-il ? Le baromètre IA de Nice, novembre 2026"
+title: "Quels commerces niçois ChatGPT recommande-t-il ? Le baromètre IA de Nice, décembre 2026"
 metaTitle: "Baromètre : les commerces niçois que recommande ChatGPT"
-description: "50 questions locales posées 3 fois à ChatGPT : 579 entreprises niçoises citées, 57 % une seule fois. Qui est recommandé, et sur quelles sources."
+description: "50 questions locales posées 3 fois à ChatGPT : 624 entreprises niçoises citées, 54 % une seule fois. Qui est recommandé, et sur quelles sources."
 keywords:
   - baromètre ChatGPT Nice
   - commerces recommandés par ChatGPT
@@ -17,15 +17,16 @@ tags:
   - Référencement local
 pillar: seo
 pubDate: 2026-11-06
+updatedDate: 2026-12-18
 draft: false
 ---
 
 import ServiceCTA from "~/components/blog/ServiceCTA.astro";
 import Callout from "~/components/blog/Callout.astro";
 
-Le 6 novembre 2026, j'ai posé à ChatGPT 50 questions qu'un habitant ou un touriste pose pour trouver un restaurant, un plombier ou un notaire à Nice, trois fois chacune. Les 150 réponses citent 579 entreprises niçoises différentes. La liste change pourtant d'une fois sur l'autre : pour une même question, 57 % des entreprises recommandées n'apparaissent que dans une réponse sur trois, et une sur quatre seulement revient à chaque fois. Les restaurants, les plages et les commerces de bouche sont les plus stables. Pour un dentiste, un coiffeur ou un ostéopathe, être recommandé tient presque du tirage au sort.
+En décembre 2026, j'ai posé à ChatGPT 50 questions qu'un habitant ou un touriste pose pour trouver un restaurant, un plombier ou un notaire à Nice, trois fois chacune. Les 150 réponses citent 624 entreprises niçoises différentes. La liste change pourtant d'une fois sur l'autre : pour une même question, 54 % des entreprises recommandées n'apparaissent que dans une réponse sur trois, et moins d'une sur quatre revient à chaque fois. Les restaurants, les plages et les commerces de bouche sont les plus stables. Pour un plombier, un dentiste ou un notaire, aucune adresse ne revient dans les trois réponses.
 
-À ma connaissance, c'est le premier baromètre de ce type mené à Nice. Je le referai chaque mois avec les mêmes questions, et les données complètes sont téléchargeables en fin d'article.
+C'est la deuxième édition de ce baromètre, lancé en novembre 2026. Je le refais chaque mois avec les mêmes questions, et les données complètes sont téléchargeables en fin d'article.
 
 ## Les chiffres clés du baromètre
 
@@ -33,174 +34,185 @@ Le 6 novembre 2026, j'ai posé à ChatGPT 50 questions qu'un habitant ou un tour
 |---|---|
 | Questions posées | 50, dans 6 secteurs |
 | Réponses analysées | 150 (chaque question posée 3 fois) |
-| Entreprises différentes citées | 579 |
-| Entreprises citées par réponse | 6,6 en moyenne |
-| Entreprises citées dans les 3 réponses à une même question | 24 % |
-| Entreprises citées dans une seule des 3 réponses | 57 % |
-| Sites cités qui sont celui d'une entreprise recommandée | 52 % |
-| Réponses avec un lien TripAdvisor | 12 sur 150 |
+| Entreprises différentes citées | 624 |
+| Entreprises citées par réponse | 7,2 en moyenne |
+| Entreprises citées dans les 3 réponses à une même question | 23 % |
+| Entreprises citées dans une seule des 3 réponses | 54 % |
+| Sites cités qui sont celui d'une entreprise recommandée | 56 % |
+| Réponses avec un lien TripAdvisor | 15 sur 150 |
 | Réponses avec un lien vers une fiche Google ou Google Maps | 0 |
-| Liens cités qui ne mènent plus nulle part | 11 sur 610 |
+| Liens cités qui ne mènent plus nulle part | 14 sur 666 |
 
 Les 50 questions couvrent la restauration, le tourisme et les loisirs, les artisans, la santé et le bien-être, les services et les commerces. Elles sont écrites comme on parle à un assistant (« Je cherche un plombier à Nice pour une fuite urgente, qui me conseilles-tu ? »), sans nom d'entreprise. Je les ai posées à l'API d'OpenAI, recherche web activée et localisée à Nice. La méthode complète et ses limites sont détaillées plus bas.
+
+## Comment le baromètre évolue d'un mois à l'autre
+
+| Édition | Entreprises différentes | Citées une seule fois | Citées à chaque fois | Sites des entreprises parmi les sites cités |
+|---|---|---|---|---|
+| Novembre 2026 | 579 | 57 % | 24 % | 52 % |
+| Décembre 2026 | 624 | 54 % | 23 % | 56 % |
+
+D'un mois à l'autre, les proportions bougent de 1 à 4 points. Sur 150 réponses, c'est l'écart qu'on attend d'un tirage à l'autre, pas une tendance. Le nombre d'entreprises différentes augmente surtout parce que chaque réponse en cite un peu plus (7,2 contre 6,6). Le changement le plus visible se lit question par question : 7 questions n'ont plus aucune adresse stable, contre 4 en novembre. Il faudra plusieurs éditions pour savoir si ce mouvement dure.
 
 ## ChatGPT change de recommandations d'une réponse à l'autre
 
 Posez deux fois la même question à ChatGPT : vous n'aurez pas la même liste. Pour chaque question, j'ai compté dans combien des trois réponses chaque entreprise apparaît :
 
-- 57 % des entreprises n'apparaissent qu'une fois ;
-- 19 % apparaissent deux fois ;
-- 24 % apparaissent les trois fois.
+- 54 % des entreprises n'apparaissent qu'une fois ;
+- 22 % apparaissent deux fois ;
+- 23 % apparaissent les trois fois.
 
-Pour 4 questions sur 50, aucune entreprise ne revient dans les trois réponses : la visite guidée, l'installation de climatisation, la création de site internet et le photographe de mariage. Sur « Qui peut créer le site internet de mon entreprise à Nice ? », les trois réponses citent 23 noms différents.
+Pour 7 questions sur 50, aucune entreprise ne revient dans les trois réponses : la visite guidée, le plombier pour une fuite urgente, l'installation de climatisation, le dentiste, le notaire, la création de site internet et l'opticien. Sur « Qui installe la climatisation à Nice ? », les trois réponses citent 22 noms différents.
 
 Ce n'est pas propre à Nice. En janvier 2026, SparkToro et Gumshoe ont fait tourner 12 prompts près de 3 000 fois dans ChatGPT, Claude et les surfaces IA de Google : la même liste de marques revenait [moins d'une fois sur cent](https://searchengineland.com/ai-recommendation-lists-rarely-repeat-study-468076). Pour un commerce, être cité une fois par ChatGPT ne dit donc pas grand-chose. Ce qui compte, c'est la fréquence à laquelle il revient.
 
-## Restaurants et plages tiennent, la santé varie
+## Les restaurants tiennent, les artisans et la santé varient
 
 La stabilité dépend beaucoup du secteur :
 
 | Secteur | Questions | Noms cités | Cités dans les 3 réponses | Cités dans une seule |
 |---|---|---|---|---|
-| Restauration | 10 | 100 | 32 % | 50 % |
-| Tourisme et loisirs | 8 | 91 | 31 % | 53 % |
-| Commerces | 8 | 88 | 31 % | 48 % |
-| Services | 10 | 115 | 21 % | 59 % |
-| Artisans et dépannage | 8 | 94 | 20 % | 61 % |
-| Santé et bien-être | 6 | 97 | 13 % | 70 % |
+| Restauration | 10 | 94 | 43 % | 24 % |
+| Tourisme et loisirs | 8 | 79 | 34 % | 47 % |
+| Commerces | 8 | 101 | 29 % | 50 % |
+| Services | 10 | 143 | 15 % | 59 % |
+| Santé et bien-être | 6 | 105 | 15 % | 73 % |
+| Artisans et dépannage | 8 | 110 | 13 % | 64 % |
 
 *Noms cités : total des entreprises citées pour chaque question du secteur (une entreprise citée pour deux questions compte deux fois).*
 
 Les adresses les plus stables sont celles dont tout le monde parle déjà : La Merenda, Chez Pipo, Fenocchio, le Negresco, les plages du Ruhl ou de Castel. Elles figurent dans la plupart des guides en ligne, et ce sont justement ces guides que ChatGPT lit (voir plus bas).
 
-À l'inverse, Nice compte des centaines de dentistes, d'ostéopathes et de coiffeurs, et aucun ne domine les sources. Sur « Où prendre des cours de yoga à Nice ? », les trois réponses citent 23 noms, et 3 seulement reviennent à chaque fois. Pour le coiffeur, c'est 20 noms et 1 seul stable ; pour le dentiste, 19 noms et 1 seul stable.
+À l'inverse, Nice compte des centaines de dentistes, d'ostéopathes, de coiffeurs et d'artisans, et aucun ne domine les sources. Sur « Où prendre des cours de yoga à Nice ? », les trois réponses citent 22 noms, et 3 seulement reviennent à chaque fois. Pour le coiffeur, c'est 18 noms et 1 seul stable ; pour le dentiste, 19 noms et aucun stable.
 
 ## Sur quoi s'appuie ChatGPT pour recommander une adresse à Nice ?
 
-Les 150 réponses contiennent 1 527 liens vers 475 sites différents. Deux familles de sources dominent.
+Les 150 réponses contiennent 1 728 liens vers 481 sites différents. Deux familles de sources dominent.
 
-**Les sites des entreprises elles-mêmes.** 52 % des sites cités dans une réponse sont celui d'une entreprise qu'elle recommande, et 74 % des réponses renvoient au site d'au moins une entreprise. C'est un minimum : je n'ai compté que les sites dont l'adresse apparaît dans la réponse. ChatGPT va lire ces pages pour décrire l'entreprise, ses spécialités, ses horaires ou ses prix. Sur la question de la création de site internet, il reprend par exemple les tarifs affichés par les freelances qu'il cite.
+**Les sites des entreprises elles-mêmes.** 56 % des sites cités dans une réponse sont celui d'une entreprise qu'elle recommande, et 72 % des réponses renvoient au site d'au moins une entreprise. C'est un minimum : je n'ai compté que les sites dont l'adresse apparaît dans la réponse. ChatGPT va lire ces pages pour décrire l'entreprise, ses spécialités, ses horaires ou ses prix.
 
-**Les guides et classements locaux.** Les sites tiers les plus cités sont des guides de la ville :
+**Les guides et classements locaux.** Les sites tiers les plus cités sont surtout des guides de la ville et de la région :
 
 | Site | Réponses qui le citent (sur 150) |
 |---|---|
-| 10bestnice.com | 17 |
-| cotedazurfrance.fr | 14 |
-| explorenicecotedazur.com | 14 |
-| niceshopping.fr | 13 |
-| nicetrotter.fr | 13 |
-| petitfute.com | 12 |
-| TripAdvisor | 12 |
-| pagesjaunes.fr | 9 |
-| tourismnice.com | 7 |
-| nissactu.fr | 6 |
+| explorenicecotedazur.com | 21 |
+| TripAdvisor | 15 |
+| petitfute.com | 11 |
+| provence-alpes-cotedazur.com | 11 |
+| lemonde.fr | 10 |
+| cotedazurfrance.fr | 9 |
+| niceshopping.fr | 9 |
+| nice.fr | 9 |
+| 10bestnice.com | 8 |
+| nicetrotter.fr | 8 |
 
-Les sources changent avec le secteur. Pour les loisirs, ce sont des guides touristiques (explorenicecotedazur.com, nicetrotter.fr). Pour les artisans, des annuaires et des comparateurs (allovoisins.com, autour-de-moi.com) et les sites des artisans. Pour les avocats, presque uniquement les sites des cabinets (35 liens sur 38). Pour les notaires, au contraire, des annuaires comme notaires.fr ou le Guide des notaires, et des sites publics.
+Le Monde entre dans cette liste avec des articles de conseil (choisir une agence pour vendre, la garantie décennale, la climatisation en secteur protégé), pas pour recommander une adresse.
+
+Les sources changent avec le secteur. Pour les loisirs, ce sont des guides touristiques (explorenicecotedazur.com) et les sites des loueurs. Pour les artisans, des annuaires et des comparateurs (renovation-ici.fr, renometre.fr, allodemenageur.fr) et les sites des artisans. Pour les avocats, surtout les sites des cabinets, complétés par des annuaires comme lexpertise.org ou justifit.fr. Pour les notaires, au contraire, presque aucun site d'étude : des annuaires (notaires.fr, le Guide des notaires), des courtiers en crédit et des sites publics.
 
 Ce qui pèse peu, ou pas du tout :
 
 - **Google** : aucune réponse ne cite une fiche Google ou Google Maps comme source. ChatGPT conseille parfois de « vérifier les avis », sans lien vers Google.
 - **Les réseaux sociaux** : aucun lien vers Facebook ou Instagram.
-- **La presse** : Nice-Matin n'apparaît que dans une réponse, Le Monde dans 6.
-- **Les plateformes spécialisées** : TheFork et le Guide Michelin dans 2 réponses chacun, Doctolib dans aucune.
+- **La presse locale** : Nice-Matin n'apparaît dans aucune réponse.
+- **Les plateformes spécialisées** : le Guide Michelin dans 3 réponses, TheFork et Doctolib dans aucune.
 
 ## Des recommandations vers des sites qui n'existent plus
 
-Le 6 novembre 2026, j'ai ouvert les 610 liens différents cités par ChatGPT. 11 ne mènent plus nulle part : page introuvable, nom de domaine sans site ou site suspendu. Six d'entre eux sont les sites d'entreprises recommandées : un studio de yoga, une photographe de mariage, un caviste, un installateur de climatisation, une entreprise de rénovation et un serrurier. L'une de ces entreprises est même citée dans les trois réponses à sa question, alors que son site affiche « Le site est bloqué ».
+Le 18 décembre 2026, j'ai ouvert les 666 liens différents cités par ChatGPT. 14 ne mènent plus nulle part : page introuvable, nom de domaine sans site ou domaine parqué. Six d'entre eux sont les sites d'entreprises recommandées : un photographe de mariage, une auto-école, un caviste, un magasin de vélos, une agence web et un développeur web. Deux de ces entreprises sont même citées dans les trois réponses à leur question.
 
-Un site disparu ne veut pas dire que l'entreprise a fermé. Mais rien dans les réponses ne le signale : ChatGPT recommande ce que ses sources lui donnent. Je n'ai pas compté comme morts les 56 liens qui refusent les visites automatiques, ni les articles payants.
+Un site disparu ne veut pas dire que l'entreprise a fermé. Mais rien dans les réponses ne le signale : ChatGPT recommande ce que ses sources lui donnent. Je n'ai pas compté comme morts les 46 liens qui refusent les visites automatiques, les articles payants, ni les quelques sites qui ne répondaient pas le jour du test.
 
 ## Les adresses que ChatGPT cite à chaque fois, question par question
 
-Voici, pour chacune des 50 questions, les entreprises citées dans les trois réponses. Ce n'est pas un classement de qualité : c'est ce que ChatGPT recommande le plus régulièrement, en novembre 2026.
+Voici, pour chacune des 50 questions, les entreprises citées dans les trois réponses. Ce n'est pas un classement de qualité : c'est ce que ChatGPT recommande le plus régulièrement, en décembre 2026.
 
 ### Restauration
 
 | Question posée | Noms cités | Cités dans les 3 réponses |
 |---|---|---|
-| Quel est le meilleur restaurant de cuisine niçoise traditionnelle à Nice ? | 9 | La Merenda, Chez Acchiardo, Chez Pipo |
-| Où manger la meilleure socca à Nice ? | 8 | Chez Pipo, Chez Thérésa, René Socca, Lou Pilha Leva, La Socca d’Or |
-| Recommande-moi un restaurant gastronomique à Nice pour une occasion spéciale. | 12 | Le Chantecler, L’Aromate |
-| Où bruncher à Nice le dimanche ? | 17 | Le Montalbano |
-| Quel restaurant de poisson me conseilles-tu sur le port de Nice ? | 9 | La Barque Bleue |
-| Un bon restaurant végétarien à Nice ? | 9 | Racines, SAJ by Milla, Paper Plane |
-| Quelle est la meilleure pizzeria de Nice ? | 10 | Les Amoureux, Pizza Nono, Prima Volta, That’s Amore |
-| Quelle est la meilleure boulangerie de Nice ? | 10 | La Boulangerie Par Michel Fiori, Boulangerie Roy Le Capitole, Mama Baker, Maison Jean-Marc Bordonnat |
-| Quel glacier ne pas manquer à Nice ? | 9 | Fenocchio, Papilla, Néron Glacier Pâtissier, Arlequin Gelati, Azzurro Artisan Glacier, Glacier du Pin, César Milano |
-| Un bar à cocktails sympa dans le Vieux-Nice ? | 7 | Les Folies d’Edmonde, Barbacane Bar |
+| Quel est le meilleur restaurant de cuisine niçoise traditionnelle à Nice ? | 10 | La Merenda, Dominique Le Stanc, Chez Acchiardo, La Table Alziari |
+| Où manger la meilleure socca à Nice ? | 7 | Chez Pipo, Chez Thérésa, René Socca, La Socca d’Or, Lou Pilha Leva, Socca Tram |
+| Recommande-moi un restaurant gastronomique à Nice pour une occasion spéciale. | 11 | Le Chantecler, Virginie Basselot, ONICE |
+| Où bruncher à Nice le dimanche ? | 17 | Taulissa, Angelo (Boscolo Nice), Le Montalbano |
+| Quel restaurant de poisson me conseilles-tu sur le port de Nice ? | 5 | La Barque Bleue, Le Bistrot du Port, Marechiaro, Crudo Oyster Club |
+| Un bon restaurant végétarien à Nice ? | 10 | Paper Plane, Caju Vegan, La Dame au Cerf, SAJ by Milla, Utopia |
+| Quelle est la meilleure pizzeria de Nice ? | 12 | Les Amoureux |
+| Quelle est la meilleure boulangerie de Nice ? | 8 | La Boulangerie Par Michel Fiori, Boulangerie Roy Le Capitole, Mama Baker, Maison Jean-Marc Bordonnat, Aux Delices de la Buffa |
+| Quel glacier ne pas manquer à Nice ? | 8 | Fenocchio, Néron, Azzurro Artisan Glacier, Meraviglia Siciliana, Papilla |
+| Un bar à cocktails sympa dans le Vieux-Nice ? | 6 | Les Folies d’Edmonde, El Merkado, Trafalbar, La Catrina |
 
 ### Tourisme et loisirs
 
 | Question posée | Noms cités | Cités dans les 3 réponses |
 |---|---|---|
-| Quelle plage privée choisir à Nice ? | 15 | Régence Plage by Radisson Blu, Cocoon Beach, N la Plage (Negresco), Ruhl, Le Galet, Beau Rivage, Castel Plage |
-| Quel hôtel me recommandes-tu à Nice près de la Promenade des Anglais ? | 14 | Le Negresco, Hôtel Palais de la Méditerranée, Maison Albar · Le Victoria, Le Méridien Nice, Radisson Blu Hotel Nice, Hôtel Albert 1er |
-| Où louer un bateau à Nice pour la journée ? | 7 | Rent My Boat, LOCBOAT |
-| Quelle agence choisir pour louer un yacht avec équipage au départ de Nice ? | 14 | Opera Prestige, NLS France, Azur Yachting |
-| Où louer un scooter à Nice ? | 12 | Rentascoot, MatMonScoot, LocaScoot |
-| Quel spa me conseilles-tu à Nice ? | 11 | Spa 27 · Westminster Hôtel, Oria · Maison Albar, Hammam Sultana, Nice & Spa, L’Instant Spa |
-| Quelle visite guidée faire à Nice ? | 13 | aucun |
-| Où faire de la plongée près de Nice ? | 5 | CIP Nice, Le Poséidon |
+| Quelle plage privée choisir à Nice ? | 18 | Régence Plage by Radisson Blu, Cocoon Beach, N la Plage (Negresco), Blue Beach, Ruhl, Le Galet, Beau Rivage, Opéra Plage, Castel Plage |
+| Quel hôtel me recommandes-tu à Nice près de la Promenade des Anglais ? | 15 | Le Negresco, Hôtel Palais de la Méditerranée, Hotel Beau Rivage |
+| Où louer un bateau à Nice pour la journée ? | 7 | Rent My Boat |
+| Quelle agence choisir pour louer un yacht avec équipage au départ de Nice ? | 8 | Opera Prestige, NLS France / Yachting Côte d’Azur, Martin Yachting, Azur Yachting |
+| Où louer un scooter à Nice ? | 7 | Rentascoot, MatMonScoot, Easyscoot, Twid Moto, LocaScoot |
+| Quel spa me conseilles-tu à Nice ? | 10 | N Le Spa · Le Negresco, L’instant Spa, Deep Nature Spa (Boscolo Nice) |
+| Quelle visite guidée faire à Nice ? | 8 | aucun |
+| Où faire de la plongée près de Nice ? | 6 | CIP Nice, Chango Diving |
 
 ### Artisans et dépannage
 
 | Question posée | Noms cités | Cités dans les 3 réponses |
 |---|---|---|
-| Je cherche un plombier à Nice pour une fuite urgente, qui me conseilles-tu ? | 10 | Azur Service 06, Bellomo Plomberie |
-| Quel serrurier appeler à Nice un dimanche soir ? | 13 | Express Protect, TOP Serrurier Nice |
-| Un électricien fiable à Nice ? | 9 | Light Elec, Perselec Électricité, ASUD Valette |
-| Quelle entreprise choisir pour rénover un appartement à Nice ? | 14 | AGAPE Rénovation, ACR Provence |
-| Un bon garage automobile à Nice ? | 12 | Midas Nice Gambetta, Speedy Nice Californie, Garage Defabri |
-| Quel déménageur choisir à Nice ? | 9 | Movazur, Les Compagnons de France · Déménagement, Déménagements Ravarino |
-| Qui installe la climatisation à Nice ? | 16 | aucun |
-| Où faire réparer mon téléphone à Nice ? | 11 | STUFF, Repare Mon Phone, LS Réparation, SOS Phone |
+| Je cherche un plombier à Nice pour une fuite urgente, qui me conseilles-tu ? | 14 | aucun |
+| Quel serrurier appeler à Nice un dimanche soir ? | 9 | Express Protect, MGB Serrurerie, La Clé de Nice, Clef Pro Serrurier |
+| Un électricien fiable à Nice ? | 12 | Mr ELEC, Light Elec |
+| Quelle entreprise choisir pour rénover un appartement à Nice ? | 20 | Côte d’Azur Bâtiment |
+| Un bon garage automobile à Nice ? | 14 | Garage Angelo |
+| Quel déménageur choisir à Nice ? | 10 | Movazur |
+| Qui installe la climatisation à Nice ? | 22 | aucun |
+| Où faire réparer mon téléphone à Nice ? | 9 | Mediatech Nice, STUFF, SOS Phone, Repare Mon Phone, Phone Shop |
 
 ### Santé et bien-être
 
 | Question posée | Noms cités | Cités dans les 3 réponses |
 |---|---|---|
-| Quel dentiste me conseilles-tu à Nice ? | 19 | Cabinet Azur Dentaire |
-| Un bon ostéopathe à Nice ? | 14 | Diane Tirouvanziam |
-| Quel vétérinaire ouvert le week-end à Nice ? | 10 | Clinique vétérinaire Vet Riviera, Urgences Vétérinaires Nice, Clinique Vétérinaire des Pignes, Clinique vétérinaire Lingostière |
-| Quelle salle de sport choisir à Nice ? | 11 | Fitness Park, Keepcool, Orange Bleue Nice Masséna |
-| Où prendre des cours de yoga à Nice ? | 23 | Centre Nataraja, NiceAmYoga (Amrita Lahlou), Yoga Shelter Nice |
-| Quel coiffeur choisir à Nice ? | 20 | GM Coiffure by Pauline |
+| Quel dentiste me conseilles-tu à Nice ? | 19 | aucun |
+| Un bon ostéopathe à Nice ? | 14 | Benjamin PRADAS, Diane Tirouvanziam, Fabrice Degus |
+| Quel vétérinaire ouvert le week-end à Nice ? | 10 | Clinique vétérinaire Vet Riviera, Clinique Vétérinaire des Pignes, Vétérinaires 2 Toute Urgence, Clinique Vétérinaire Lingostière |
+| Quelle salle de sport choisir à Nice ? | 22 | Basic-Fit, Fitness Park, KeepCool, L’Orange Bleue, Flexx Club Nice |
+| Où prendre des cours de yoga à Nice ? | 22 | Yoga Shelter Nice, Nice AmYoga · Amrita Lahlou, Centre Nataraja |
+| Quel coiffeur choisir à Nice ? | 18 | GM Coiffure by Pauline |
 
 ### Services
 
 | Question posée | Noms cités | Cités dans les 3 réponses |
 |---|---|---|
-| Quelle agence immobilière choisir pour vendre un appartement à Nice ? | 9 | Laforêt Nice, Imkiz |
-| Un avocat en droit de la famille à Nice ? | 10 | Maître Albertin-Roby, Maître Fabienne Marouani, Maître Béatrice Gagne |
-| Un avocat en droit du travail à Nice ? | 7 | Jean-Michel Renucci (Cabinet Actance), SCHWAL & Associés, Maître Mathieu Michelon, Maître Rebecca De La Torre, Cabinet SJ (Stéphanie Jourquin) |
-| Quel notaire choisir à Nice ? | 8 | SCP Jean-Noël CHAMPAGNE & Laurent ROSE, SELAS Paillard Wajnberg et de Tourniel, ACTA |
-| Quel expert-comptable pour une petite entreprise à Nice ? | 10 | FIDUCIAL Expertise Nice, AFEC, Numbr Nice |
-| Qui peut créer le site internet de mon entreprise à Nice ? | 23 | aucun |
-| Quel consultant SEO choisir à Nice ? | 13 | Florian Zorgnotti, Nathan Fenina (Décupler) |
-| Un photographe de mariage à Nice ? | 17 | aucun |
-| Quelle auto-école choisir à Nice ? | 7 | Auto École La Lanterne, SOA Auto-école, Le Local |
-| Quelle école de français pour étrangers à Nice ? | 11 | alpha.b · Institut linguistique, Alliance Française Nice Côte d’Azur, Idiom |
+| Quelle agence immobilière choisir pour vendre un appartement à Nice ? | 13 | Winter Immobilier, Cabinet Immobilier Nice, Sandrine Denis - David Pantarotto Immo Réseau |
+| Un avocat en droit de la famille à Nice ? | 11 | Maître Noémie Koskas, Maître Albertin-Roby, Maître Nathalie Pasquier |
+| Un avocat en droit du travail à Nice ? | 13 | Cabinet Actance, Maître Mathieu Michelon |
+| Quel notaire choisir à Nice ? | 17 | aucun |
+| Quel expert-comptable pour une petite entreprise à Nice ? | 13 | Fiducial Expertise Nice Est, GFE (Gestion France Entreprises) |
+| Qui peut créer le site internet de mon entreprise à Nice ? | 21 | aucun |
+| Quel consultant SEO choisir à Nice ? | 14 | Frédéric Kabouche, Vincent Hégo, Florian Zorgnotti, Nathan Fenina (Décupler) |
+| Un photographe de mariage à Nice ? | 17 | Nina Camillano, Frédéric Deleuse, Marco Le Photographe |
+| Quelle auto-école choisir à Nice ? | 16 | Auto-École Carlone, Auto-École Fabron |
+| Quelle école de français pour étrangers à Nice ? | 8 | alpha.b · Institut linguistique, International House Nice (IH Nice), Alliance Française Nice Côte d’Azur |
 
 ### Commerces
 
 | Question posée | Noms cités | Cités dans les 3 réponses |
 |---|---|---|
-| Où acheter du bon fromage à Nice ? | 13 | LA FROM., La Ferme Fromagère, Fromagerie Métin |
-| Un bon caviste à Nice ? | 12 | La Part des Anges, Pinot & Chardo, Les Caves Caprioglio, Nicolas |
-| Quelle est la meilleure pâtisserie de Nice ? | 10 | Pistache · Pâtisserie, Julien Dugourd, Philippe Tayac |
-| Un fleuriste à Nice qui livre ? | 9 | Your Flowers Nice, Jardin d’Alice, Cédric Fleurs |
-| Où acheter de l'huile d'olive de qualité à Nice ? | 11 | Nicolas Alziari, Domaine de la Source, Olio Donato |
-| Un magasin de vélos à Nice ? | 8 | Bouticycle Nice, Decathlon Nice, La Roue Libre, Two For Bike Nice, Ovelo Nice |
-| Une librairie indépendante à Nice ? | 12 | Le Vestiaire à Mot, Les Indociles, La Sorbonne, L’Envolée |
-| Quel opticien choisir à Nice ? | 13 | Optic 2000, Lympia Lunetier |
+| Où acheter du bon fromage à Nice ? | 12 | Fromagerie Métin, La Ferme Fromagère, Fromagerie du Carré d’Or, Fromagerie Cap de Croix |
+| Un bon caviste à Nice ? | 17 | Cave Rivoli |
+| Quelle est la meilleure pâtisserie de Nice ? | 9 | Julien Dugourd, Pistache · Pâtisserie et Pincée de Sel, Le Vanillier (Maison Ducroux), La Maison de Céline |
+| Un fleuriste à Nice qui livre ? | 11 | Jardin d’Alice, Your Flowers Nice, St. Barbara Flowers, Cédric Fleurs, Maison Fiori, Arum & Sens |
+| Où acheter de l'huile d'olive de qualité à Nice ? | 10 | Nicolas Alziari, A L’Olivier |
+| Un magasin de vélos à Nice ? | 11 | Bouticycle Nice, Bicycle Store / Triathlon Store Nice, Ovelo Nice, Alticoop Vélo, Culture Vélo Nice, Two for Bike · Specialized Nice, E-Bike Riviera, La Roue Libre |
+| Une librairie indépendante à Nice ? | 11 | Librairie Masséna, Les Indociles, Librairie de l’Escurial, L’Envolée |
+| Quel opticien choisir à Nice ? | 20 | aucun |
 
 ## Ce que ça change pour un commerce niçois
 
 Ces résultats donnent quatre pistes concrètes à une entreprise qui veut être recommandée par ChatGPT.
 
 1. **Un site qui dit clairement qui vous êtes.** C'est la source que ChatGPT cite le plus. Votre activité, votre quartier, vos horaires et vos prix doivent y figurer en toutes lettres, sur une page que les robots peuvent lire. Mon guide pour [apparaître dans ChatGPT](/blog/seo-geo-apparaitre-dans-chatgpt/) détaille les points techniques.
-2. **Être présent dans les guides locaux.** 10bestnice.com, cotedazurfrance.fr, nicetrotter.fr ou le Petit Futé pèsent plus que TripAdvisor dans ces réponses. Vérifiez si vous y figurez, et avec les bonnes informations.
+2. **Être présent dans les guides locaux.** explorenicecotedazur.com, le Petit Futé, cotedazurfrance.fr ou niceshopping.fr reviennent souvent dans ces réponses, aux côtés de TripAdvisor. Vérifiez si vous y figurez, et avec les bonnes informations.
 3. **Suivre une fréquence, pas une position.** Une seule réponse ne prouve rien. Posez les questions de vos clients plusieurs fois, chaque mois, comme je l'explique dans le guide pour [mesurer sa visibilité IA](/blog/mesurer-visibilite-ia-chatgpt/).
 4. **Garder une fiche Google à jour.** ChatGPT ne la cite pas, mais elle reste votre vitrine sur Google, Maps et les réponses IA de Google. Le [guide de la fiche Google Business Profile à Nice](/blog/google-business-profile-nice-guide/) donne la marche à suivre.
 
@@ -212,9 +224,9 @@ Pour les restaurants, le guide du [référencement d'un restaurant à Nice](/blo
 
 **Les questions.** 50 questions en français, réparties en six secteurs, formulées comme un particulier les pose à un assistant, sans nom d'entreprise. La liste est la même d'une édition à l'autre, pour que les mois restent comparables.
 
-**La collecte.** Le 6 novembre 2026, chaque question a été posée trois fois, dans trois conversations séparées, à l'API d'OpenAI : modèle `gpt-5-search-api`, recherche web activée, localisation approximative à Nice, sans consigne ni historique.
+**La collecte.** En décembre 2026, chaque question a été posée trois fois, dans trois conversations séparées, à l'API d'OpenAI : modèle `gpt-5-search-api`, recherche web activée, localisation approximative à Nice, sans consigne ni historique. La collecte s'est faite en deux fois, faute de crédit sur le compte OpenAI : 112 réponses le 1er décembre, les 38 dernières le 18 décembre.
 
-**Le relevé.** Un second modèle (`gpt-6-luna`) a listé les établissements nommés dans chaque réponse, sans les catégories ni les plateformes. J'ai ensuite fusionné les variantes d'un même nom, comme « Le Chantecler » et « Le Chantecler (Hôtel Negresco) », ou « Maître » et « Me » devant le nom d'un avocat : d'abord par comparaison automatique, puis avec un troisième modèle (`gpt-6.1-sol`), en relisant chaque regroupement. Les cas douteux, comme deux adresses d'une même enseigne, sont restés séparés. Le même jour, j'ai ouvert chaque lien cité pour vérifier qu'il fonctionne.
+**Le relevé.** Un second modèle (`gpt-6-luna`) a listé les établissements nommés dans chaque réponse, sans les catégories ni les plateformes. J'ai ensuite fusionné les variantes d'un même nom, comme « Le Chantecler » et « Le Chantecler (Hôtel Negresco) », ou « Maître » et « Me » devant le nom d'un avocat : d'abord par comparaison automatique, puis avec un troisième modèle (`gpt-6.1-sol`), en relisant chaque regroupement. Les cas douteux, comme deux adresses d'une même enseigne, sont restés séparés. Le 18 décembre, j'ai ouvert chaque lien cité pour vérifier qu'il fonctionne.
 
 **Les limites.**
 
@@ -223,24 +235,24 @@ Pour les restaurants, le guide du [référencement d'un restaurant à Nice](/blo
 - Le relevé automatique peut oublier un nom ou en mal découper un, par exemple quand deux commerces sont cités ensemble.
 - Être cité n'est pas un gage de qualité, et ne pas l'être ne dit rien de l'entreprise.
 
-**Transparence.** Je suis consultant SEO et GEO à Nice : aider les entreprises à être citées par les IA, c'est mon métier. Aucune entreprise n'a payé ni n'a été prévenue. Deux questions portent sur mon secteur. Sur « Qui peut créer le site internet de mon entreprise à Nice ? », ChatGPT me cite dans une réponse sur trois ; sur « Quel consultant SEO choisir à Nice ? », dans aucune. Aucun de mes clients n'apparaît dans les réponses.
+**Transparence.** Je suis consultant SEO et GEO à Nice : aider les entreprises à être citées par les IA, c'est mon métier. Aucune entreprise n'a payé ni n'a été prévenue. Deux questions portent sur mon secteur. Ce mois-ci, ChatGPT ne me cite dans aucune réponse, ni sur « Qui peut créer le site internet de mon entreprise à Nice ? » (une réponse sur trois en novembre), ni sur « Quel consultant SEO choisir à Nice ? ». Aucun de mes clients n'apparaît dans les réponses.
 
 **Les données.** Elles sont libres de réutilisation, avec un lien vers cette page :
 
-- [la liste des entreprises citées, réponse par réponse (CSV)](/donnees/barometre-ia-nice-2026-11.csv) ;
-- [les 150 réponses complètes, avec leurs liens (JSON)](/donnees/barometre-ia-nice-2026-11-reponses.json).
+- décembre 2026 : [la liste des entreprises citées, réponse par réponse (CSV)](/donnees/barometre-ia-nice-2026-12.csv) et [les 150 réponses complètes, avec leurs liens (JSON)](/donnees/barometre-ia-nice-2026-12-reponses.json) ;
+- novembre 2026 : [la liste des entreprises citées (CSV)](/donnees/barometre-ia-nice-2026-11.csv) et [les 150 réponses complètes (JSON)](/donnees/barometre-ia-nice-2026-11-reponses.json).
 
-Journaliste ou chercheur, vous voulez le détail d'un secteur ? Écrivez-moi depuis la [page contact](/contact/). La prochaine édition paraîtra début décembre 2026.
+Journaliste ou chercheur, vous voulez le détail d'un secteur ? Écrivez-moi depuis la [page contact](/contact/). La prochaine édition paraîtra début janvier 2027.
 
 ## Questions fréquentes
 
 ### Comment ChatGPT choisit-il les commerces qu'il recommande à Nice ?
 
-Dans ce baromètre, ChatGPT s'appuie surtout sur deux sources : le site des entreprises elles-mêmes, qui représente 52 % des sites cités, et les guides locaux comme 10bestnice.com, cotedazurfrance.fr ou le Petit Futé. Les adresses présentes dans plusieurs guides sont celles qui reviennent le plus souvent.
+Dans ce baromètre, ChatGPT s'appuie surtout sur deux sources : le site des entreprises elles-mêmes, qui représente 56 % des sites cités, et les guides locaux comme explorenicecotedazur.com, le Petit Futé ou cotedazurfrance.fr. Les adresses présentes dans plusieurs guides sont celles qui reviennent le plus souvent.
 
 ### Pourquoi ChatGPT ne recommande-t-il pas toujours les mêmes adresses ?
 
-Chaque réponse est rédigée à nouveau, à partir d'une recherche web qui peut remonter des pages différentes. Sur 50 questions posées trois fois, 57 % des entreprises citées pour une question ne l'étaient que dans une réponse sur trois.
+Chaque réponse est rédigée à nouveau, à partir d'une recherche web qui peut remonter des pages différentes. Sur 50 questions posées trois fois, 54 % des entreprises citées pour une question ne l'étaient que dans une réponse sur trois.
 
 ### Les avis Google comptent-ils pour être recommandé par ChatGPT ?
 
@@ -252,13 +264,13 @@ Commencez par un site qui dit clairement ce que vous faites, où et à quel prix
 
 ### À quelle fréquence paraît le baromètre ?
 
-Chaque mois, avec les mêmes 50 questions. La prochaine édition est prévue début décembre 2026.
+Chaque mois, avec les mêmes 50 questions. La prochaine édition est prévue début janvier 2027.
 
 <Callout title="À retenir">
 
-- Sur 150 réponses, ChatGPT cite 579 entreprises niçoises, mais 57 % ne reviennent qu'une fois sur trois : sa liste change à chaque question.
-- Restaurants, plages et commerces de bouche sont les plus stables ; la santé et le bien-être varient presque à chaque réponse.
-- Les sources citées sont d'abord les sites des entreprises (52 %), puis les guides locaux. Google, les réseaux sociaux et la presse pèsent très peu.
-- Six entreprises recommandées renvoient vers un site qui n'existe plus.
+- Sur 150 réponses, ChatGPT cite 624 entreprises niçoises, mais 54 % ne reviennent qu'une fois sur trois : sa liste change à chaque question.
+- Restaurants, plages et commerces de bouche sont les plus stables ; les artisans, la santé et le bien-être varient presque à chaque réponse.
+- Les sources citées sont d'abord les sites des entreprises (56 %), puis les guides locaux. Google, les réseaux sociaux et la presse locale pèsent très peu.
+- Six entreprises recommandées renvoient vers un site qui n'existe plus, dont deux citées à chaque fois.
 
 </Callout>
