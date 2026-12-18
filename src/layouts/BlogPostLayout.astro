@@ -41,7 +41,7 @@ const site = Astro.site;
 const canonical = new URL(pathname, site).toString();
 const homeUrl = new URL(isFr ? "/" : "/en/", site).toString();
 const blogUrl = new URL(isFr ? "/blog/" : "/en/blog/", site).toString();
-const ogImage = new URL("/og.png", site).toString();
+const ogImage = new URL(isFr ? "/og.png?v=3" : "/og-en.png?v=3", site).toString();
 const imageUrl = d.cover ? new URL(d.cover, site).toString() : ogImage;
 const personId = `${site}#person`;
 const websiteId = `${site}#website`;

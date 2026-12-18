@@ -73,11 +73,12 @@ const canonical = new URL(pathname, Astro.site).toString();
 const xDefault =
   lang === "fr" || !hasCounterpart ? canonical : new URL(altPath, Astro.site).toString();
 // 1200×630 PNG — renders on every platform (Facebook + LinkedIn included; SVG
-// OG images don't). Rasterized from og.svg; see public/og.png.
-const ogImage = new URL("/og.png", Astro.site).toString();
+// OG images don't). One banner per language (og.png FR, og-en.png EN); the
+// ?v= query makes WhatsApp, LinkedIn and Facebook fetch it again after a change.
+const ogImage = new URL(lang === "fr" ? "/og.png?v=3" : "/og-en.png?v=3", Astro.site).toString();
 // Social/share image — a per-page override (e.g. a blog post cover) falls back
 // to the site OG banner. The schema brand images keep using `ogImage`.
-const socialImage = new URL(ogImageProp ?? "/og.png", Astro.site).toString();
+const socialImage = ogImageProp ? new URL(ogImageProp, Astro.site).toString() : ogImage;
 // Blog covers are JPEG (.claude/blog/cover.mjs); keep og:image:type in step with the file.
 const socialImageType = /\.jpe?g$/i.test(new URL(socialImage).pathname)
   ? "image/jpeg"
@@ -294,9 +295,9 @@ const jsonLd = { "@context": "https://schema.org", "@graph": graph };
 
     <!-- Favicons + brand theme color. `?v=` busts the 1-year immutable cache
          set on *.svg / *.png in public/_headers — bump it when the icons change. -->
-    <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
-    <link rel="icon" href="/favicon-32.png?v=2" sizes="32x32" type="image/png" />
-    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
+    <link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png?v=3" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3" />
     <meta name="theme-color" content="#ffffff" />
 
     <!-- Google Analytics 4 -->
