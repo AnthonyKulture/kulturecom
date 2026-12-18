@@ -30,9 +30,9 @@ librement : l'ordre de la liste est l'ordre de parution.
 - [x] Core Web Vitals en 2026 : leur poids réel sur le SEO et comment les mesurer sur un site niçois → /blog/core-web-vitals-seo-nice/
 - [x] SEO pour artisans à Nice : plombier, électricien, serrurier (urgence, zone desservie, avis, Local Services) → /blog/seo-artisan-nice/
 - [x] Netlinking local sur la Côte d'Azur : obtenir des liens et des mentions qui comptent pour Google et les IA → /blog/netlinking-local-cote-azur/
+- [x] Gemini et Google Maps : comment l'IA de Google recommande les commerces locaux → /blog/gemini-google-maps-commerces-locaux/
 
 ## À écrire
-- [ ] Gemini et Google Maps : comment l'IA de Google recommande les commerces locaux
 - [ ] Menton, Villefranche-sur-Mer et Saint-Jean-Cap-Ferrat : SEO local pour le tourisme haut de gamme de la Riviera est
 - [ ] Avis clients et GEO : comment les avis (Google, Tripadvisor, Trustpilot) influencent les recommandations des IA
 - [ ] Vidéo et SEO local : YouTube, Shorts et vidéos de la fiche Google pour un commerce de Nice, et ce qu'en retiennent les IA

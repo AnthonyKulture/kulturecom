@@ -1,0 +1,84 @@
+{
+  "card": {
+    "kicker": "Google Maps · IA · Nice",
+    "title": "Gemini répond *à ta place* dans Google Maps",
+    "subtitle": "Demander à Maps est arrivé en France : ce que l'IA lit sur ton commerce, et comment préparer ta fiche."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Google Maps · IA",
+      "title": "Google Maps a une IA. Elle parle *de ton commerce ?*",
+      "body": "Demander à Maps est en France depuis le 16 novembre 2026."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Le changement",
+      "title": "Tes clients posent *des questions entières*.",
+      "body": "« Un resto avec terrasse près du port de Nice, ouvert lundi soir, pour six. » Gemini répond avec des adresses sur la carte."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les sources",
+      "title": "L'IA lit ta fiche *et tes avis*.",
+      "body": "Google cite les données de plus de 300 millions de lieux et les avis de plus de 500 millions de contributeurs."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "La personnalisation",
+      "title": "Chaque client reçoit *sa propre réponse*.",
+      "body": "Recherches récentes, lieux enregistrés, avis : selon l'aide de Google Maps, la réponse s'adapte au compte de l'utilisateur."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les avis",
+      "title": "Un avis détaillé *répond aux questions*.",
+      "body": "« Dîner à douze, menu sans gluten adapté » dit plus qu'une note seule. Demande à tes clients de raconter pourquoi ils sont venus."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Par où commencer",
+      "title": "Ta *checklist*",
+      "items": [
+        {
+          "t": "Une fiche complète",
+          "sub": "Catégorie précise, services, quartier nommé"
+        },
+        {
+          "t": "Les horaires des fêtes",
+          "sub": "Saisis à l'avance, jours fériés compris"
+        },
+        {
+          "t": "Tous les attributs vrais",
+          "sub": "Terrasse, wifi, accès fauteuil roulant"
+        },
+        {
+          "t": "Dix questions testées par mois",
+          "sub": "Dans Demander à Maps et dans Gemini"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Parlons-en",
+      "title": "Recommandé par *l'IA de Google*.",
+      "body": "Le guide complet est en lien dans la bio.",
+      "cta": "DM « MAPS » et on regarde ta fiche ensemble."
+    }
+  ],
+  "caption": "Ton commerce à Nice sort-il quand un client pose sa question à l'IA de Google Maps ?\n\nDepuis le 16 novembre 2026, Demander à Maps (l'assistant Gemini de Google Maps) répond en France à des questions entières : « coiffeur sans rendez-vous à Cannes cet après-midi », « restaurant terrasse port de Nice lundi soir ». Selon Google, il s'appuie sur les données des lieux et sur les avis. Ta fiche Google et ce que tes clients écrivent deviennent la réponse.\n\nEnregistre ce post pour ta prochaine mise à jour de fiche, et envoie-le à un commerçant de Nice, Cannes ou Monaco. Le guide complet est en lien dans la bio.",
+  "hashtags": [
+    "#googlemaps",
+    "#gemini",
+    "#seolocal",
+    "#fichegoogle",
+    "#nice06"
+  ],
+  "stories": [
+    "Le visuel carré (card.jpg) avec un sticker lien vers https://anthonyprofit.com/blog/gemini-google-maps-commerces-locaux/ : « Le guide complet est ici ».",
+    "Sondage sur fond uni : « Tu as déjà essayé Demander à Maps ? » Réponses : « Oui » / « C'est quoi ? ».",
+    "Slide 05 du carrousel (les avis) avec le texte : « Ton dernier avis raconte quoi sur ton commerce ? »",
+    "Boîte à questions : « Ta question sur Gemini et Google Maps pour ton commerce ? » (les réponses donnent les prochains sujets)."
+  ],
+  "reel": "Plan 1, texte à l'écran : « L'IA de Google Maps ». Face caméra sur le port de Nice : « Depuis novembre, tes clients peuvent poser une question entière à Google Maps. Par exemple : un resto avec terrasse près du port, ouvert lundi soir, pour six. L'IA répond avec des adresses. Et pour répondre, Google dit qu'elle s'appuie sur les données des lieux et sur les avis. Donc fais un test : ouvre Maps, appuie sur Demander à Maps, et pose la question que tes clients te posent au téléphone. Si tu ne sors pas, regarde ta fiche : horaires, services, attributs. La réponse vient de là. » Fin : « Le guide complet est en lien dans ma bio. »"
+}
