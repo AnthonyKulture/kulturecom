@@ -1,0 +1,84 @@
+{
+  "card": {
+    "kicker": "SEO local · Riviera est",
+    "title": "Tes clients te cherchent *avant d'arriver*",
+    "subtitle": "Fiche Google de saison, site en trois langues, IA : le SEO à Menton, Villefranche et au Cap-Ferrat."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "SEO local · Menton, Villefranche, Cap-Ferrat",
+      "title": "Ta fiche Google dit *« ouvert »* en janvier ?",
+      "body": "Ce qui rend visible un établissement de la Riviera est, sur Google et dans ChatGPT."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Le constat",
+      "title": "Un client sur deux vient *de l'étranger*.",
+      "body": "50 % de clientèle étrangère sur la Côte d'Azur, l'Italie en tête des séjours (Côte d'Azur France Tourisme, édition 2025)."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les langues",
+      "title": "À Menton, pense *« Mentone »*.",
+      "body": "Une version italienne pour un resto ou un commerce de Menton. Un anglais soigné d'abord à Villefranche et au Cap-Ferrat."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "La fiche Google",
+      "title": "Fermé l'hiver ? *Dis-le* à Google.",
+      "body": "Hors saison, passe ta fiche en « fermé temporairement ». Tu gardes tes avis et tes photos pour la réouverture."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les IA",
+      "title": "52 % des Britanniques préparent leur voyage *avec l'IA*.",
+      "body": "Contre 40 % en 2025, selon l'étude MMGY 2026. ChatGPT cite les adresses qu'il retrouve décrites pareil partout."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Par où commencer",
+      "title": "Ta *checklist*",
+      "items": [
+        {
+          "t": "La fiche Google de saison",
+          "sub": "Horaires à jour, statut hors saison"
+        },
+        {
+          "t": "Une page « Comment venir »",
+          "sub": "Train, voiture, parking, à pied"
+        },
+        {
+          "t": "Une page par événement",
+          "sub": "Fête du Citron : 13 au 28 février 2027"
+        },
+        {
+          "t": "L'anglais, puis l'italien",
+          "sub": "Des pages écrites, pas à moitié traduites"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Parlons-en",
+      "title": "Visible *avant leur arrivée*.",
+      "body": "Le guide complet est en lien dans la bio.",
+      "cta": "DM « RIVIERA » et on regarde ta fiche ensemble."
+    }
+  ],
+  "caption": "Ton hôtel ou ton restaurant à Menton sort-il quand un voyageur cherche depuis Londres ou Milan ?\n\nLe SEO à Menton, Villefranche-sur-Mer et Saint-Jean-Cap-Ferrat se joue avant l'arrivée du client : une fiche Google réglée selon la saison, un site en français, en anglais et parfois en italien, des pages qui répondent aux questions d'accès. Ces mêmes infos servent à ChatGPT et Gemini quand on leur demande où dormir entre Nice et Monaco.\n\nEnregistre ce post pour ta réouverture de saison, et envoie-le à un restaurateur ou un hôtelier de la Riviera. Le guide complet est en lien dans la bio.",
+  "hashtags": [
+    "#menton",
+    "#seolocal",
+    "#villefranchesurmer",
+    "#googlemaps",
+    "#cotedazur"
+  ],
+  "stories": [
+    "Le visuel carré (card.jpg) avec un sticker lien vers https://anthonyprofit.com/blog/seo-menton-villefranche-cap-ferrat/ : « Le guide complet est ici ».",
+    "Sondage sur fond uni : « Ton site est traduit en… » Réponses : « Anglais seulement » / « Anglais et italien ».",
+    "Slide 04 du carrousel (fermé l'hiver) avec le texte : « Et toi, ta fiche Google dit quoi en ce moment ? »",
+    "Boîte à questions : « Ta question sur Google ou ChatGPT pour ton établissement de la Riviera ? »"
+  ],
+  "reel": "Plan 1, texte à l'écran : « Fermé l'hiver ? ». Face caméra sur le port de Villefranche-sur-Mer : « Si ton restaurant ou ta plage ferme de novembre à mars, ne laisse pas ta fiche Google afficher \"ouvert\". Google accepte les établissements saisonniers : hors saison, tu passes la fiche en \"fermé temporairement\", et tu la rouvres au printemps avec les bons horaires. Tu gardes tes avis, tes photos, et personne ne fait la route pour rien. » Fin : « Le guide complet est en lien dans ma bio. »"
+}
