@@ -222,6 +222,27 @@
     "project9.result": "adaly-yacht.com has served the new site since 16 November 2026, with Lighthouse mobile scores of 98 to 100 and the main content painted in 2 seconds or less. The first SEO audit went from 82 to 88/100 after fixes. And the SEO/GEO follow-up carries on: a full audit on 20 November, then an action plan under way (service pages that answer owners' questions, an entity confirmed for Google and AI engines, Bing) and regular tracking of rankings and AI citations.",
     "project9.stack": "Astro · Sanity Studio · Cloudflare Pages · consent-based GA4 · ongoing SEO/GEO",
     "project9.role_meta": "Content, art direction, design, dev, long-term SEO/GEO",
-    "project9.link": "adaly-yacht.com"
+    "project9.link": "adaly-yacht.com",
+    "project10.title": "Plein Cintre",
+    "project10.headline": "An interior architect's website you walk through, room by room",
+    "project10.client": "Plein Cintre · fictional client · 2026",
+    "project10.tag": "three.js · Blender · React",
+    "project10.problem": "An interior architect sells spaces, yet the website shows them as thumbnails: here you step in and walk from room to room.",
+    "project10.summary": "A concept for a fictional client: a 3D apartment you walk through, a piano whose keys follow the music, something to do with the mouse in every room.",
+    "project10.metric": "Fictional client · 3D visit",
+    "project10.subtitle": "Brand · Art direction · 3D · Web design · Development · Sound",
+    "project10.context.label": "Context",
+    "project10.context": "Plein Cintre does not exist. I invented this Paris interior architecture practice to build the website I would love to deliver to an architect. The name, the logo, the team, the projects and the copy are made up, and the photos are generated. The website itself is real, and you can visit it online.",
+    "project10.challenge.label": "The challenge",
+    "project10.challenge": "An interior architect sells spaces, and the website often reduces them to a grid of photos. I wanted visitors to feel they are inside a place within seconds, without losing anyone on the way: the practice, the projects and the contact page stay one click away. And the apartment had to open on a phone too.",
+    "project10.role.label": "My role",
+    "project10.role": "The full project, from the idea to the sound: the brand and its content, art direction, modelling and lighting the apartment, page design, development, and the choice of music and sound effects.",
+    "project10.approach.label": "Approach",
+    "project10.approach": "The first photo fills the screen, then the camera pulls back and it turns out to be a room, seen through a round arch. From the hall you walk to the practice, the projects and the studio. Every room answers the mouse: the drawings move under your hand, a frame gives the name of the project, a material sample comes forward. At the piano, the keys go down on the notes you hear. The apartment is modelled in Blender, its light is computed ahead of time into the textures, and three.js only has to display it. A regular menu leads to the same pages for anyone who would rather go straight to the point.",
+    "project10.result.label": "Outcome",
+    "project10.result": "A complete visit, live at architecte.anthonyprofit.com, with its pages, its floor plan and a version without animation. The 3D model, textures aside, weighs 2.4 MB. The same approach suits an architect, a hotel or a gallery: any place worth visiting before the first meeting.",
+    "project10.stack": "three.js · Blender · React · TypeScript · GSAP · Cloudflare Pages",
+    "project10.role_meta": "Brand, art direction, 3D, design, dev, sound",
+    "project10.link": "architecte.anthonyprofit.com"
   }
 }

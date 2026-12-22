@@ -16,6 +16,7 @@ export interface ProjectEntry {
   num: string;
   video?: string;
   cardVideo?: string;
+  cardVideoTall?: { src: string; poster: string };
 }
 
 /**
@@ -24,7 +25,7 @@ export interface ProjectEntry {
  * of truth for slug / asset / order — so the grid and the case-study detail
  * pages can never drift. `slug` lets each card link to its case study.
  *
- * Display order: Oqoo & Co → Adaly Yacht → Surly → Eden Rock → Sun Beach House → Royal Yacht → Movida → AlexAlu → CK Atelier.
+ * Display order: Plein Cintre → Oqoo & Co → Adaly Yacht → Surly → Eden Rock → Sun Beach House → Royal Yacht → Movida → AlexAlu → CK Atelier.
  */
 export function getProjects(t: Translations): ProjectEntry[] {
   const p = t.projects as Record<string, string>;
@@ -40,5 +41,6 @@ export function getProjects(t: Translations): ProjectEntry[] {
     num: c.num,
     video: c.video,
     cardVideo: c.cardVideo,
+    cardVideoTall: c.cardVideoTall,
   }));
 }

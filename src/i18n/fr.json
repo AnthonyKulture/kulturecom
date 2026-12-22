@@ -222,6 +222,27 @@
     "project9.result": "adaly-yacht.com sert le nouveau site depuis le 16 novembre 2026, avec des scores Lighthouse de 98 à 100 sur mobile et un affichage du contenu principal en 2 secondes au plus. Le premier audit SEO est passé de 82 à 88/100 après corrections. Et le suivi SEO/GEO continue : un audit complet le 20 novembre, puis un plan d'action en cours (pages métier qui répondent aux questions des propriétaires, entité confirmée pour Google et les IA, Bing) et une mesure régulière des positions et des citations dans les IA.",
     "project9.stack": "Astro · Sanity Studio · Cloudflare Pages · GA4 sous consentement · SEO/GEO en continu",
     "project9.role_meta": "Contenu, direction artistique, design, dev, suivi SEO/GEO dans la durée",
-    "project9.link": "adaly-yacht.com"
+    "project9.link": "adaly-yacht.com",
+    "project10.title": "Plein Cintre",
+    "project10.headline": "Le site d'un architecte d'intérieur, à visiter pièce par pièce",
+    "project10.client": "Plein Cintre · client fictif · 2026",
+    "project10.tag": "three.js · Blender · React",
+    "project10.problem": "Un architecte d'intérieur vend des espaces, et son site les montre en vignettes : ici, on entre et on marche de pièce en pièce.",
+    "project10.summary": "Création libre pour un client fictif : un appartement en 3D que l'on traverse, un piano dont les touches suivent la musique, un geste à la souris dans chaque pièce.",
+    "project10.metric": "Client fictif · Visite 3D",
+    "project10.subtitle": "Marque · Direction artistique · 3D · Web Design · Développement · Son",
+    "project10.context.label": "Le contexte",
+    "project10.context": "Plein Cintre n'existe pas. J'ai inventé cette agence d'architecture d'intérieur parisienne pour construire le site que j'aimerais livrer à un architecte. Le nom, le logo, l'équipe, les chantiers et les textes sont imaginés, les photos sont générées. Le site, lui, est bien réel et se visite en ligne.",
+    "project10.challenge.label": "Le défi",
+    "project10.challenge": "Un architecte d'intérieur vend des espaces, et son site les réduit souvent à une grille de photos. Je voulais que l'on se sente dans un lieu dès les premières secondes, sans perdre personne en route : l'agence, les réalisations et le contact restent à un clic. Et que l'appartement s'ouvre aussi sur un téléphone.",
+    "project10.role.label": "Mon rôle",
+    "project10.role": "Le projet complet, de l'idée au son : la marque et ses contenus, la direction artistique, la modélisation de l'appartement et sa lumière, le design des pages, le développement, le choix de la musique et des bruitages.",
+    "project10.approach.label": "L'approche",
+    "project10.approach": "La première photo remplit l'écran, puis la caméra recule et l'on découvre une pièce, vue à travers une arche en plein cintre. Depuis le hall, on marche vers l'agence, les réalisations et le studio. Chaque pièce répond à la souris : les plans bougent sous la main, un cadre donne le nom du chantier, un échantillon s'avance. Au piano, les touches s'enfoncent sur les notes que l'on entend. L'appartement est modélisé dans Blender, sa lumière est calculée d'avance dans les textures, et three.js n'a plus qu'à l'afficher. Un menu classique mène aux mêmes pages, pour qui préfère aller droit au but.",
+    "project10.result.label": "Le résultat",
+    "project10.result": "Une visite complète, en ligne sur architecte.anthonyprofit.com, avec ses pages, son plan et une version sans animation. Le modèle 3D, hors textures, pèse 2,4 Mo. La même approche convient à un architecte, à un hôtel ou à une galerie : un lieu que l'on gagne à visiter avant le rendez-vous.",
+    "project10.stack": "three.js · Blender · React · TypeScript · GSAP · Cloudflare Pages",
+    "project10.role_meta": "Marque, direction artistique, 3D, design, dev, son",
+    "project10.link": "architecte.anthonyprofit.com"
   }
 }

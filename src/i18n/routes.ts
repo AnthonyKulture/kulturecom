@@ -197,6 +197,14 @@ export const routes: Record<string, RouteMeta> = {
     description:
       "Étude de cas Adaly Yacht : refonte Astro bilingue, catalogue de bateaux sur Sanity et suivi SEO/GEO pour une société de yachting entre Nice et Monaco.",
   },
+  "/projets/plein-cintre/": {
+    lang: "fr",
+    alt: "/en/work/plein-cintre/",
+    crumb: "Plein Cintre",
+    title: `Plein Cintre — site 3D d'architecte d'intérieur | Étude de cas`,
+    description:
+      "Création libre pour un client fictif : le site 3D d'un architecte d'intérieur, à visiter pièce par pièce. Marque, modélisation Blender, three.js, son et développement.",
+  },
   "/projets/oqoo-and-co/": {
     lang: "fr",
     alt: "/en/work/oqoo-and-co/",
@@ -459,6 +467,14 @@ export const routes: Record<string, RouteMeta> = {
     title: `Adaly Yacht — yacht management & brokerage | Case study`,
     description:
       "Adaly Yacht case study: bilingual Astro redesign, a Sanity-run boat listing and long-term SEO/GEO for a yachting company between Nice and Monaco.",
+  },
+  "/en/work/plein-cintre/": {
+    lang: "en",
+    alt: "/projets/plein-cintre/",
+    crumb: "Plein Cintre",
+    title: `Plein Cintre — 3D website for an interior architect | Case study`,
+    description:
+      "A concept for a fictional client: an interior architect's 3D website you walk through, room by room. Brand, Blender modelling, three.js, sound and development.",
   },
   "/en/work/oqoo-and-co/": {
     lang: "en",

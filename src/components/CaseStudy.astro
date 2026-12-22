@@ -60,6 +60,7 @@ const l = isFr
       pager: "Autres études de cas",
       prev: "Précédent",
       next: "Suivant",
+      film: "Voir le film avec le son",
     }
   : {
       eyebrow: "Case study",
@@ -74,6 +75,7 @@ const l = isFr
       pager: "More case studies",
       prev: "Previous",
       next: "Next",
+      film: "Watch the film with sound",
     };
 
 // Self-contained structured data: a CreativeWork (Anthony as creator, the client
@@ -96,11 +98,13 @@ const jsonLd = {
         "name": "Anthony Profit",
         "url": new URL("/", Astro.site).toString(),
       },
-      "about": {
-        "@type": "Organization",
-        "name": cs.title,
-        "url": cs.liveUrl,
-      },
+      ...(!cs.fictional && {
+        "about": {
+          "@type": "Organization",
+          "name": cs.title,
+          "url": cs.liveUrl,
+        },
+      }),
     },
     {
       "@type": "BreadcrumbList",
@@ -191,7 +195,25 @@ const mediaLabel = `${cs.title} — ${cs.tag}`;
   <section class="px-4 sm:px-6 md:px-12">
     <div class="mx-auto w-full max-w-[var(--container-wide)]">
       <div class="relative aspect-[16/10] w-full overflow-hidden bg-[var(--color-border)] sm:aspect-[16/9]">
-        {cs.video ? (
+        {cs.film ? (
+          <Fragment>
+            <video
+              src={cs.cardVideo}
+              poster={cs.image}
+              autoplay
+              muted
+              loop
+              playsinline
+              preload="metadata"
+              aria-label={mediaLabel}
+              data-film={cs.film}
+              class="absolute inset-0 block h-full w-full object-cover"
+            />
+            <button type="button" data-film-play class="btn btn-primary absolute bottom-4 left-4 sm:bottom-6 sm:left-6">
+              <span aria-hidden="true">▶</span> {l.film}
+            </button>
+          </Fragment>
+        ) : cs.video ? (
           <video
             src={cs.video}
             poster={cs.image}
@@ -251,7 +273,7 @@ const mediaLabel = `${cs.title} — ${cs.tag}`;
   </section>
 
   {/* ========== SERVICES INVOLVED ========== */}
-  <section class="px-4 pb-12 sm:px-6 sm:pb-16 md:px-12">
+  {relatedServices.length > 0 && <section class="px-4 pb-12 sm:px-6 sm:pb-16 md:px-12">
     <div class="mx-auto w-full max-w-[var(--container-wide)]">
       <h2 class="font-label mb-6 text-[13px] uppercase tracking-[0.06em] text-[var(--color-ink-muted)]">
         {l.services}
@@ -270,7 +292,7 @@ const mediaLabel = `${cs.title} — ${cs.tag}`;
         ))}
       </div>
     </div>
-  </section>
+  </section>}
 
   {/* ========== PREV / NEXT PAGER ========== */}
   <section class="px-4 pb-20 sm:px-6 sm:pb-28 md:px-12 md:pb-32">
@@ -310,6 +332,27 @@ const mediaLabel = `${cs.title} — ${cs.tag}`;
 
   <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} is:inline />
 </main>
+
+<script>
+  // The hero loops silently; the button swaps it for the film, with sound and controls.
+  const film = document.querySelector<HTMLVideoElement>("video[data-film]");
+  const play = document.querySelector<HTMLButtonElement>("[data-film-play]");
+  if (film && play) {
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      film.autoplay = false;
+      film.pause();
+    }
+    play.addEventListener("click", () => {
+      play.remove();
+      film.src = film.dataset.film!;
+      film.muted = false;
+      film.loop = false;
+      film.controls = true;
+      film.play();
+      film.focus();
+    });
+  }
+</script>
 
 <style>
   .cs-grid {

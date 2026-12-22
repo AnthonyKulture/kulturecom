@@ -25,7 +25,10 @@ const projects = getProjects(ui[lang]);
       <a href={caseStudyPath(p.slug, lang)} class="card-link">
         <span class="card-media" data-card-media>
           {p.cardVideo ? (
-            <video src={p.cardVideo} poster={p.image} autoplay muted loop playsinline preload="metadata" aria-hidden="true" width="800" height="450" />
+            <video poster={p.image} data-poster-tall={p.cardVideoTall?.poster} autoplay muted loop playsinline preload="metadata" aria-hidden="true" width="800" height="450">
+              {p.cardVideoTall && <source src={p.cardVideoTall.src} type="video/mp4" media="(min-width: 1024px)" />}
+              <source src={p.cardVideo} type="video/mp4" />
+            </video>
           ) : (
             <img src={p.image} alt="" loading="lazy" decoding="async" width="800" height="1000" />
           )}
@@ -42,6 +45,12 @@ const projects = getProjects(ui[lang]);
 </ol>
 
 <script>
+  // Wide screens: the lead card stands tall, its poster too.
+  if (matchMedia("(min-width: 1024px)").matches) {
+    for (const v of document.querySelectorAll<HTMLVideoElement>("[data-cards] video[data-poster-tall]")) {
+      v.poster = v.dataset.posterTall!;
+    }
+  }
   // Reduced motion: a card video stays on its poster.
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
     for (const v of document.querySelectorAll<HTMLVideoElement>("[data-cards] video")) {
