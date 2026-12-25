@@ -1,0 +1,84 @@
+{
+  "card": {
+    "kicker": "Avis clients · Côte d'Azur",
+    "title": "Tes avis clients, *lus par les IA*",
+    "subtitle": "Ce que ChatGPT, Gemini et Perplexity lisent dans tes avis, et comment en obtenir dans les règles."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Avis clients · Côte d'Azur",
+      "title": "Les IA lisent tes avis *avant tes clients*.",
+      "body": "Ce que les IA retiennent de tes avis Google, Tripadvisor et Trustpilot."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Le constat",
+      "title": "Chaque IA a *ses sources*.",
+      "body": "Gemini s'appuie sur les avis Google Maps. Perplexity affiche des notes Tripadvisor pour les hôtels. ChatGPT cite d'autres plateformes d'avis."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "L'étude",
+      "title": "Ton site reste *la première source*.",
+      "body": "42 % des citations locales des IA viennent des sites d'entreprise (BrightLocal, novembre 2026, étude menée hors de France)."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Le texte",
+      "title": "La note ne dit pas *pourquoi*.",
+      "body": "« Restaurant calme à Cannes pour un dîner d'affaires » : l'IA cherche ces mots dans ce que tes clients écrivent."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les règles",
+      "title": "Un cadeau contre un avis, *c'est interdit*.",
+      "body": "Google, Trustpilot et Tripadvisor refusent toute contrepartie. Tu demandes à tous tes clients, de la même façon."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Par où commencer",
+      "title": "Ta *checklist*",
+      "items": [
+        {
+          "t": "Un QR code vers le formulaire",
+          "sub": "Comptoir, facture, carte de visite"
+        },
+        {
+          "t": "Une demande à chaque client",
+          "sub": "Au même moment, sans trier"
+        },
+        {
+          "t": "Une phrase qui invite à raconter",
+          "sub": "Pourquoi il est venu, comment ça s'est passé"
+        },
+        {
+          "t": "Une réponse à chaque avis",
+          "sub": "Bon ou mauvais, sans copier-coller"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Parlons-en",
+      "title": "Des avis utiles *aux clients et aux IA*.",
+      "body": "Le guide complet est en lien dans la bio.",
+      "cta": "DM « AVIS » et on regarde tes avis ensemble."
+    }
+  ],
+  "caption": "Tes avis clients à Nice, Cannes ou Monaco, ChatGPT et Gemini les lisent-ils ?\n\nOui, et pas tous au même endroit. Gemini s'appuie sur les avis Google, Perplexity reprend des notes Tripadvisor pour les hôtels, ChatGPT cite d'autres plateformes d'avis. Dans tous les cas, le texte compte autant que la note : la prestation, le contexte, le quartier.\n\nPour un restaurant à Nice, un hôtel à Monaco ou un artisan à Cannes, la base reste la même : demander un avis à chaque client, sans cadeau, et répondre à tous.\n\nEnregistre ce post pour ta prochaine demande d'avis, et envoie-le à un commerçant qui en a besoin. Le guide complet est en lien dans la bio.",
+  "hashtags": [
+    "#avisclients",
+    "#avisgoogle",
+    "#seolocal",
+    "#geo",
+    "#cotedazur"
+  ],
+  "stories": [
+    "Le visuel carré (card.jpg) avec un sticker lien vers https://anthonyprofit.com/blog/avis-clients-geo-recommandations-ia/ : « Le guide complet est ici ».",
+    "Sondage sur fond uni : « Tu demandes un avis à… » Réponses : « Tous mes clients » / « Seulement les contents ».",
+    "Slide 04 du carrousel (le texte de l'avis) avec la question : « Ton dernier avis, il raconte quoi ? »",
+    "Boîte à questions : « Ta question sur les avis Google, Tripadvisor ou Trustpilot ? » (les réponses donnent les prochains sujets)."
+  ],
+  "reel": "Plan 1, texte à l'écran : « Tes avis, lus par l'IA ». Face caméra sur le cours Saleya à Nice : « Quand quelqu'un demande à une IA un restaurant calme pour un dîner d'affaires, elle cherche ces mots quelque part. Ta note ne les contient pas. Tes avis, si. Alors arrête de demander cinq étoiles. Demande à chaque client de raconter pourquoi il est venu et comment ça s'est passé. Sans cadeau en échange : Google, Trustpilot et Tripadvisor l'interdisent. Et réponds à chaque avis, en citant la prestation. » Fin : « Le guide complet est en lien dans ma bio. »"
+}
