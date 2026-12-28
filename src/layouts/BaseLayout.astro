@@ -13,7 +13,7 @@ import type { Lang } from "~/i18n/ui";
 import { ui } from "~/i18n/ui";
 import { getRoute } from "~/i18n/routes";
 import { SERVICE_PAGES } from "~/lib/service-pages";
-import { GOOGLE_PROFILE, PRICE, STARTING_PRICE, formatPrice } from "~/lib/facts";
+import { CALLBACK, GOOGLE_PROFILE, PRICE, STARTING_PRICE, formatPrice } from "~/lib/facts";
 import { caseStudyPath } from "~/lib/case-studies";
 import { AREA_SERVED } from "~/lib/schema";
 import { PORTRAIT } from "~/lib/about-me";
@@ -185,22 +185,21 @@ const graph: Record<string, any>[] = [
       "telephone": "+33 6 60 50 16 82",
       "availableLanguage": ["fr", "en"],
     },
+    // No street or map pin: no clients are received there, and the address is
+    // hidden on the Google Business Profile. The legal notice keeps it.
     "address": {
       "@type": "PostalAddress",
-      "streetAddress": "2 rue Pierre Pietri",
       "addressLocality": "Nice",
       "postalCode": "06000",
       "addressRegion": "Provence-Alpes-Côte d'Azur",
       "addressCountry": "FR",
     },
-    // Pin of the Google Business Profile.
-    "geo": { "@type": "GeoCoordinates", "latitude": 43.7072786, "longitude": 7.2591778 },
     // Same hours as the Google Business Profile; change both together.
     "openingHoursSpecification": {
       "@type": "OpeningHoursSpecification",
-      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      "opens": "09:00",
-      "closes": "20:00",
+      "dayOfWeek": CALLBACK.days.map((d) => ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][d]),
+      "opens": `${String(CALLBACK.fromHour).padStart(2, "0")}:00`,
+      "closes": `${CALLBACK.toHour}:00`,
     },
     // City-level areaServed sharpens relevance for "Nice"/"Côte d'Azur" queries
     // (LLMs + local pack score city entities higher than a bare Country).

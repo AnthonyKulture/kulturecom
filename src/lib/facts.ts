@@ -30,11 +30,11 @@ export const GOOGLE_PROFILE = {
 /**
  * Callback ("rappel immédiat") promise. Inside these hours (Europe/Paris) the
  * visitor is told they'll be called within `delayMin` minutes; outside, the
- * next opening (e.g. tomorrow 9 am).
+ * next opening (e.g. tomorrow 8 am).
  */
 export const CALLBACK = {
-  days: [1, 2, 3, 4, 5], // Mon–Fri (Date.getDay)
-  fromHour: 9,
+  days: [0, 1, 2, 3, 4, 5, 6], // every day (Date.getDay)
+  fromHour: 8,
   toHour: 20,
   delayMin: 15,
 } as const;
