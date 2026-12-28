@@ -24,6 +24,18 @@ export interface ServiceFaq {
   link?: { href: string; label: string };
 }
 
+/** Dedicated SEO pages linked from the services hub and the SEO & GEO page. */
+export const SEO_FOCUS_PAGES: Record<Lang, { href: string; name: string; body: string }[]> = {
+  fr: [
+    { href: "/optimisation-google-business-profile/", name: "Optimisation de fiche Google Business Profile", body: "Apparaître sur Google Maps à Nice, Cannes, Antibes et Monaco." },
+    { href: "/consultant-seo-monaco/", name: "Consultant SEO & GEO à Monaco", body: "Être trouvé en français et en anglais par une clientèle internationale." },
+  ],
+  en: [
+    { href: "/en/google-business-profile-optimization/", name: "Google Business Profile optimization", body: "Show up on Google Maps in Nice, Cannes, Antibes and Monaco." },
+    { href: "/en/seo-consultant-monaco/", name: "SEO & GEO consultant in Monaco", body: "Get found in English and French by an international clientele." },
+  ],
+};
+
 /** A priced formula shown in the "Formules" block of a service page. */
 export interface ServiceOffer {
   name: string;

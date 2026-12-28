@@ -1,6 +1,6 @@
 ---
 import type { Lang } from "~/i18n/ui";
-import { getAllServicePages } from "~/lib/service-pages";
+import { getAllServicePages, SEO_FOCUS_PAGES } from "~/lib/service-pages";
 import CTA from "~/components/CTA.astro";
 import { fromPrice } from "~/lib/facts";
 
@@ -24,6 +24,7 @@ const l = isFr
         apps: "Je perds du temps sur des tâches répétitives",
         brand: "Je lance ou je modernise ma marque",
       } as Record<string, string>,
+      focus: "Un besoin plus précis en référencement ?",
       unsure: "Vous hésitez ?",
       unsureBody: "Demandez le check-up visibilité IA offert : je regarde où vous en êtes et je vous dis par quoi commencer.",
       unsureCta: "Demander le check-up",
@@ -37,6 +38,7 @@ const l = isFr
         apps: "I lose time on repetitive tasks",
         brand: "I'm launching or refreshing my brand",
       } as Record<string, string>,
+      focus: "A more specific SEO need?",
       unsure: "Not sure?",
       unsureBody: "Ask for the free AI visibility check-up: I'll look at where you stand and tell you where to start.",
       unsureCta: "Ask for the check-up",
@@ -70,6 +72,20 @@ const cards = order.map((id) => services.find((s) => s.id === id)!);
           </span>
         </a>
       ))}
+    </div>
+    <div class="mx-auto my-12 w-full max-w-[var(--container-wide)]">
+      <h2 class="text-[22px] font-medium">{l.focus}</h2>
+      <div class="mt-4 grid gap-4 md:grid-cols-2">
+        {SEO_FOCUS_PAGES[lang].map((p) => (
+          <a href={p.href} class="hub-card group">
+            <h3 class="text-[19px] font-medium leading-snug">{p.name}</h3>
+            <span class="mt-2 flex items-center justify-between gap-4 text-[16px] text-[var(--color-ink-muted)]">
+              {p.body}
+              <span aria-hidden="true" class="hub-arrow">→</span>
+            </span>
+          </a>
+        ))}
+      </div>
     </div>
     <div class="mx-auto mt-4 flex w-full max-w-[var(--container-wide)] flex-wrap items-center justify-between gap-4 rounded-[var(--radius-card)] bg-[var(--color-bg-shade)] p-6 md:p-8">
       <div class="max-w-[60ch]">

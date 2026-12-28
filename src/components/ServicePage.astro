@@ -2,7 +2,7 @@
 import type { Lang } from "~/i18n/ui";
 import { ui } from "~/i18n/ui";
 import type { ServiceId } from "~/lib/service-pages";
-import { getServicePage } from "~/lib/service-pages";
+import { getServicePage, SEO_FOCUS_PAGES } from "~/lib/service-pages";
 import { getCaseStudy, caseStudyPath } from "~/lib/case-studies";
 import CTA from "~/components/CTA.astro";
 import Eyebrow from "~/components/Eyebrow.astro";
@@ -52,6 +52,7 @@ const labels = isFr
       choose: "Choisir cette formule",
       onQuote: "Sur devis",
       more: "En savoir plus :",
+      focus: "Pages dédiées",
       guides: "Guides liés",
     }
   : {
@@ -73,6 +74,7 @@ const labels = isFr
       choose: "Choose this package",
       onQuote: "On quote",
       more: "More about",
+      focus: "Dedicated pages",
       guides: "Related guides",
     };
 
@@ -367,6 +369,25 @@ const jsonLd = {
           {c.intro.map((p) => <p>{p}</p>)}
         </div>
       </details>
+
+      {id === "seo" && (
+        <div>
+          <h2 class="text-[22px] font-medium">{labels.focus}</h2>
+          <ul class="mt-4 grid gap-3 sm:grid-cols-2">
+            {SEO_FOCUS_PAGES[lang].map((p) => (
+              <li>
+                <a href={p.href} class="link-card group">
+                  <span class="flex flex-col">
+                    <span class="text-[18px] font-medium">{p.name}</span>
+                    <span class="text-[15px] text-[var(--color-ink-muted)]">{p.body}</span>
+                  </span>
+                  <span aria-hidden="true" class="text-[var(--color-accent)] transition-transform duration-300 group-hover:translate-x-1">→</span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
 
       {guides.length > 0 && (
         <div>
