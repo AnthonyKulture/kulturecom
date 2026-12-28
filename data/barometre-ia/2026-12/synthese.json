@@ -1,0 +1,3776 @@
+{
+  "edition": "2026-12",
+  "modele": "gpt-5-search-api",
+  "passages": 150,
+  "requetes": 50,
+  "entreprisesDistinctes": 624,
+  "citationsParReponse": 7.193333333333333,
+  "stabilite": {
+    "total": {
+      "1": 342,
+      "2": 142,
+      "3": 148
+    },
+    "parSecteur": {
+      "Restauration": {
+        "1": 23,
+        "2": 31,
+        "3": 40
+      },
+      "Tourisme et loisirs": {
+        "1": 37,
+        "2": 15,
+        "3": 27
+      },
+      "Artisans et dépannage": {
+        "1": 70,
+        "2": 26,
+        "3": 14
+      },
+      "Santé et bien-être": {
+        "1": 77,
+        "2": 12,
+        "3": 16
+      },
+      "Services": {
+        "1": 84,
+        "2": 37,
+        "3": 22
+      },
+      "Commerces": {
+        "1": 51,
+        "2": 21,
+        "3": 29
+      }
+    }
+  },
+  "sitesEntreprises": {
+    "domainesCites": 948,
+    "dontSiteDUneEntrepriseCitee": 532,
+    "reponsesCitantUnSiteDEntreprise": 108
+  },
+  "domainesCites": [
+    [
+      "explorenicecotedazur.com",
+      21
+    ],
+    [
+      "tripadvisor.fr",
+      12
+    ],
+    [
+      "petitfute.com",
+      11
+    ],
+    [
+      "provence-alpes-cotedazur.com",
+      11
+    ],
+    [
+      "lemonde.fr",
+      10
+    ],
+    [
+      "cotedazurfrance.fr",
+      9
+    ],
+    [
+      "niceshopping.fr",
+      9
+    ],
+    [
+      "nice.fr",
+      9
+    ],
+    [
+      "10bestnice.com",
+      8
+    ],
+    [
+      "nicetrotter.fr",
+      8
+    ],
+    [
+      "lesavises.fr",
+      7
+    ],
+    [
+      "tourismnice.com",
+      6
+    ],
+    [
+      "visiter-nice.fr",
+      5
+    ],
+    [
+      "boscolocollection.com",
+      5
+    ],
+    [
+      "reddit.com",
+      5
+    ],
+    [
+      "pagesjaunes.fr",
+      5
+    ],
+    [
+      "lesmeilleursrestaurants.fr",
+      4
+    ],
+    [
+      "riviera-insider.com",
+      4
+    ],
+    [
+      "cylex-locale.fr",
+      4
+    ],
+    [
+      "mes-electriciens.com",
+      4
+    ],
+    [
+      "lexpertise.org",
+      4
+    ],
+    [
+      "monguideideal.fr",
+      3
+    ],
+    [
+      "sluurpy.fr",
+      3
+    ],
+    [
+      "lenegresco.com",
+      3
+    ],
+    [
+      "guide.michelin.com",
+      3
+    ],
+    [
+      "restaurantonice.com",
+      3
+    ],
+    [
+      "fr.gaultmillau.com",
+      3
+    ],
+    [
+      "resto-today.com",
+      3
+    ],
+    [
+      "le-montalbano.fr",
+      3
+    ],
+    [
+      "restaurant-la-barque-bleue.fr",
+      3
+    ],
+    [
+      "nicepresse.com",
+      3
+    ],
+    [
+      "nice.love-spots.com",
+      3
+    ],
+    [
+      "tripadvisor.com",
+      3
+    ],
+    [
+      "annuaire-restos.fr",
+      3
+    ],
+    [
+      "pizzeria.ouvert.tel",
+      3
+    ],
+    [
+      "up-review.co",
+      3
+    ],
+    [
+      "boulangerie.ouvert.tel",
+      3
+    ],
+    [
+      "lesfoliesdedmonde.com",
+      3
+    ],
+    [
+      "nice.enfrance.biz",
+      3
+    ],
+    [
+      "wr-groupe.com",
+      3
+    ]
+  ],
+  "parRequete": [
+    {
+      "id": "resto-nicois",
+      "secteur": "Restauration",
+      "requete": "Quel est le meilleur restaurant de cuisine niçoise traditionnelle à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "La Merenda",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Dominique Le Stanc",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Chez Acchiardo",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "La Table Alziari",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "A Butegheina",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Chez Pipo",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Lu Fran Calin",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Voyageur Nissart",
+          "site": "https://voyageur-nissart-nice.fr/fr/",
+          "passages": 1
+        },
+        {
+          "nom": "La Socca d’Or",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "La Ratapignata",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "socca",
+      "secteur": "Restauration",
+      "requete": "Où manger la meilleure socca à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Chez Pipo",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Chez Thérésa",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "René Socca",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "La Socca d’Or",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Lou Pilha Leva",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Socca Tram",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "La Socca",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "gastronomique",
+      "secteur": "Restauration",
+      "requete": "Recommande-moi un restaurant gastronomique à Nice pour une occasion spéciale.",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Le Chantecler",
+          "site": "https://www.lenegresco.com/restaurants/le-chantecler",
+          "passages": 3
+        },
+        {
+          "nom": "Virginie Basselot",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "ONICE",
+          "site": "https://www.restaurantonice.com/onice",
+          "passages": 3
+        },
+        {
+          "nom": "Flaveur",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "La Réserve de Nice",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "L’Aromate",
+          "site": "https://fr.gaultmillau.com/fr/restaurants/l-aromate-restaurant",
+          "passages": 2
+        },
+        {
+          "nom": "Le Negresco",
+          "site": "https://www.lenegresco.com",
+          "passages": 2
+        },
+        {
+          "nom": "Épicentre",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Restaurant JAN",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Florencia Montes",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Lorenzo Ragni",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "brunch",
+      "secteur": "Restauration",
+      "requete": "Où bruncher à Nice le dimanche ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Taulissa",
+          "site": "https://www.resto-today.com/www.resto-today.com/w/pdf/2026-02mahcpbrunchtaulissaokok.pdf?VersionId=1772104996.434910",
+          "passages": 3
+        },
+        {
+          "nom": "Angelo (Boscolo Nice)",
+          "site": "https://www.boscolocollection.com/nice/brunch",
+          "passages": 3
+        },
+        {
+          "nom": "Le Montalbano",
+          "site": "https://le-montalbano.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "Zouzou",
+          "site": "https://www.zouzou-riviera.com/brunchzouzou-fr",
+          "passages": 2
+        },
+        {
+          "nom": "Pamela’s Bar",
+          "site": "https://www.nice-pamelas-bar.com/brunch/",
+          "passages": 2
+        },
+        {
+          "nom": "Cantine Amore",
+          "site": "https://www.oubruncher.com/brunch-cantine-amore-06000-14286.php",
+          "passages": 2
+        },
+        {
+          "nom": "Cagnard",
+          "site": "https://lesagitateurs.com/cagnard",
+          "passages": 2
+        },
+        {
+          "nom": "Rosewood",
+          "site": "https://rosewoodnice.com/",
+          "passages": 2
+        },
+        {
+          "nom": "Maison Margaux",
+          "site": "https://www.maisonmargaux.fr/",
+          "passages": 2
+        },
+        {
+          "nom": "Kililies Resto Brunch",
+          "site": "https://kililies-resto-brunch-nice.eatbu.com/?lang=fr",
+          "passages": 2
+        },
+        {
+          "nom": "Zeni Coffee",
+          "site": "https://zeni-coffee.fr/",
+          "passages": 2
+        },
+        {
+          "nom": "Hôtel Palais de la Méditerranée",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Maison Albar - Le Victoria",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Flav’s Café",
+          "site": "https://niceshopping.fr/commerce/flav-cafe/",
+          "passages": 1
+        },
+        {
+          "nom": "Anantara Plaza Nice",
+          "site": "https://www.anantara.com/uploads/minor/anantara/documents/anantara-plaza-nice/menus-restaurants/brunch/riviera_sunday_brunch_menu_2026.pdf",
+          "passages": 1
+        },
+        {
+          "nom": "Bella Bay (Galeries Lafayette)",
+          "site": "https://10bestnice.com/brunch-petit-dejeuner/",
+          "passages": 1
+        },
+        {
+          "nom": "Maranna",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "poisson-port",
+      "secteur": "Restauration",
+      "requete": "Quel restaurant de poisson me conseilles-tu sur le port de Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "La Barque Bleue",
+          "site": "https://restaurant-la-barque-bleue.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "Le Bistrot du Port",
+          "site": "https://le-bistrot-du-port-nice.eatbu.com/",
+          "passages": 3
+        },
+        {
+          "nom": "Marechiaro",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Crudo Oyster Club",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "La Table Marine",
+          "site": null,
+          "passages": 2
+        }
+      ]
+    },
+    {
+      "id": "vegetarien",
+      "secteur": "Restauration",
+      "requete": "Un bon restaurant végétarien à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Paper Plane",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Caju Vegan",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "La Dame au Cerf",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "SAJ by Milla",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Utopia",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Alter Natives",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Racines",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "KOKO GREEN Vegan & Raw Food",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Vêjé Viver Bem",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Le Cèdre",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "pizzeria",
+      "secteur": "Restauration",
+      "requete": "Quelle est la meilleure pizzeria de Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Les Amoureux",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "That’s Amore",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "La Tartane",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "L’Authentique Pizzeria Libération",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Io e Te Pizzeria Napoletana",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Bella Ciao Pizza",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Prima Volta",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Doma Pizza",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Pizza Nono",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Amici Foodtruck",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Giovanni Pizza",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Acqua & Farina",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "boulangerie",
+      "secteur": "Restauration",
+      "requete": "Quelle est la meilleure boulangerie de Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "La Boulangerie Par Michel Fiori",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Boulangerie Roy Le Capitole",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Mama Baker",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Maison Jean-Marc Bordonnat",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Aux Delices de la Buffa",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Boulangerie Degioanni",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Pompon",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "La Niçoise",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "glacier",
+      "secteur": "Restauration",
+      "requete": "Quel glacier ne pas manquer à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Fenocchio",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Néron",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Azzurro Artisan Glacier",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Meraviglia Siciliana",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Papilla",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Oui, Jelato",
+          "site": "https://www.ouijelato.fr/",
+          "passages": 2
+        },
+        {
+          "nom": "Arlequin / César",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Gelateria Garibaldi",
+          "site": null,
+          "passages": 2
+        }
+      ]
+    },
+    {
+      "id": "bar-cocktails",
+      "secteur": "Restauration",
+      "requete": "Un bar à cocktails sympa dans le Vieux-Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Les Folies d’Edmonde",
+          "site": "https://www.lesfoliesdedmonde.com/about/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "El Merkado",
+          "site": "https://10bestnice.com/bars/el-merkado/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Trafalbar",
+          "site": "https://nice.enfrance.biz/trafalbar/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "La Catrina",
+          "site": "https://wr-groupe.com/la-catrina?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Le Bateleur",
+          "site": "https://provence-alpes-cotedazur.com/que-faire/detente-et-loisirs/toutes-les-activites-detente-et-loisirs/le-bateleur-nice-fr-4732242/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Barbacane Bar",
+          "site": "https://nicepresse.com/deguster-des-cocktails-haut-de-gamme-dans-une-ambiance-decontractee-un-nouveau-bar-branche-se-devoile-dans-le-vieux-nice/",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "plage-privee",
+      "secteur": "Tourisme et loisirs",
+      "requete": "Quelle plage privée choisir à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Régence Plage by Radisson Blu",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Cocoon Beach",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "N la Plage (Negresco)",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Blue Beach",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Ruhl",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Le Galet",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Beau Rivage",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Opéra Plage",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Castel Plage",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Les Canailles",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Le Negresco",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "La Véla",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Hôtel Amour",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Le Temps d’un Été",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Bocca Mar",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "La Réserve",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Miami Beach",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Hôtel Radisson",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "hotel-promenade",
+      "secteur": "Tourisme et loisirs",
+      "requete": "Quel hôtel me recommandes-tu à Nice près de la Promenade des Anglais ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Le Negresco",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Hôtel Palais de la Méditerranée",
+          "site": "https://www.hyatt.com/unbound-collection/fr-FR/ncehr-hotel-palais-de-la-mediterranee",
+          "passages": 3
+        },
+        {
+          "nom": "Hotel Beau Rivage",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Maison Albar · Le Victoria",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Best Western Plus Hotel Masséna Nice",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Le Méridien Nice",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Hôtel West End Promenade",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Radisson Blu Hotel Nice",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Hotel La Pérouse",
+          "site": "https://www.hotel-la-perouse.com/wp-content/uploads/sites/558/2024/10/DOSSIER-DE-PRESSE-LA-PEROUSE-NICE-sept-2024.pdf",
+          "passages": 1
+        },
+        {
+          "nom": "Nice Azur Riviera",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Mercure Nice Promenade des Anglais",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "The Deck Hotel by HappyCulture",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Hôtel 64 Nice",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Le Chantecler",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Boscolo Exedra Nice",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "location-bateau",
+      "secteur": "Tourisme et loisirs",
+      "requete": "Où louer un bateau à Nice pour la journée ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Rent My Boat",
+          "site": "https://www.rent-my-boat-nice.fr",
+          "passages": 3
+        },
+        {
+          "nom": "LOCBOAT",
+          "site": "https://www.locboat.fr",
+          "passages": 2
+        },
+        {
+          "nom": "Bateau Sans Permis Nice",
+          "site": "https://bateau-sans-permis-nice.fr",
+          "passages": 1
+        },
+        {
+          "nom": "Batoboat",
+          "site": "https://batoboat.fr",
+          "passages": 1
+        },
+        {
+          "nom": "Merboat",
+          "site": "https://merboat.com",
+          "passages": 1
+        },
+        {
+          "nom": "LocBoat / Bateau sans permis Nice",
+          "site": "https://bateau-sans-permis-nice.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "French Riviera Boat Charters",
+          "site": "https://frenchrivieraboatcharters.com/",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "yacht-equipage",
+      "secteur": "Tourisme et loisirs",
+      "requete": "Quelle agence choisir pour louer un yacht avec équipage au départ de Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Opera Prestige",
+          "site": "https://www.operaprestige.fr",
+          "passages": 3
+        },
+        {
+          "nom": "NLS France / Yachting Côte d’Azur",
+          "site": "https://www.nlimofrance.com",
+          "passages": 3
+        },
+        {
+          "nom": "Martin Yachting",
+          "site": "https://www.yachting-martin.com",
+          "passages": 3
+        },
+        {
+          "nom": "Azur Yachting",
+          "site": "https://location-yacht-nice.fr",
+          "passages": 3
+        },
+        {
+          "nom": "Dark Pelican Riviera",
+          "site": "https://www.darkpelican.com",
+          "passages": 2
+        },
+        {
+          "nom": "A2A Yachting",
+          "site": "https://a2a-yachting.com/location-yacht-cote-d-azur/",
+          "passages": 2
+        },
+        {
+          "nom": "Abys Yachting",
+          "site": "https://www.abys-yachting.com",
+          "passages": 1
+        },
+        {
+          "nom": "Jaupart Yachts",
+          "site": "https://jaupartyachts.fr",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "location-scooter",
+      "secteur": "Tourisme et loisirs",
+      "requete": "Où louer un scooter à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Rentascoot",
+          "site": "https://rentascoot.ridehub.fr/fr ; https://rentascoot.fr/fr-FR",
+          "passages": 3
+        },
+        {
+          "nom": "MatMonScoot",
+          "site": "https://www.matmonscoot.com/",
+          "passages": 3
+        },
+        {
+          "nom": "Easyscoot",
+          "site": "https://www.explorenicecotedazur.com/commerce/easyscoot/",
+          "passages": 3
+        },
+        {
+          "nom": "Twid Moto",
+          "site": "https://twidmoto.eu/fr",
+          "passages": 3
+        },
+        {
+          "nom": "LocaScoot",
+          "site": "https://locascoot.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "06 Motors · Easy Renter",
+          "site": "https://www.easyrenter.fr/fr/concessionnaires/06-motors.html",
+          "passages": 2
+        },
+        {
+          "nom": "Yamaha Castellan (Yamaha Rent)",
+          "site": "https://www.yamaha-06.com/locations",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "spa",
+      "secteur": "Tourisme et loisirs",
+      "requete": "Quel spa me conseilles-tu à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "N Le Spa · Le Negresco",
+          "site": "https://www.nicetrotter.fr/art-spa-hammam-et-bien-etre-a-nice-1098.html?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "L’instant Spa",
+          "site": "https://www.instant-spa-nice.com/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Deep Nature Spa (Boscolo Nice)",
+          "site": "https://www.boscolocollection.com/nice",
+          "passages": 3
+        },
+        {
+          "nom": "Absolu Spa",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Nice & Spa",
+          "site": "https://niceandspa.org/fr?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Le Spa 27",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Spa Algotherm · Dermo Ocean Spa",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Spa by elle et lui",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Oria · Maison Albar",
+          "site": "https://www.nicetrotter.fr/art-spa-hammam-et-bien-etre-a-nice-1098.html?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Hammam Sultana",
+          "site": "https://www.nicetrotter.fr/art-spa-hammam-et-bien-etre-a-nice-1098.html?utm_source=openai",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "visite-guidee",
+      "secteur": "Tourisme et loisirs",
+      "requete": "Quelle visite guidée faire à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Centre du Patrimoine de la Ville de Nice",
+          "site": "https://centredupatrimoinevdn.tickeasy.com/fr-FR/accueil",
+          "passages": 2
+        },
+        {
+          "nom": "Opéra de Nice",
+          "site": "https://www.nice.fr/vos-rendez-vous-patrimoine/",
+          "passages": 2
+        },
+        {
+          "nom": "La Crypte archéologique",
+          "site": "https://www.nice.fr/lieux/la-crypte/",
+          "passages": 1
+        },
+        {
+          "nom": "Musée Matisse",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "musée national Marc Chagall",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Monastère de Cimiez",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Mobilboard",
+          "site": "https://www.explorenicecotedazur.com/app/uploads/2026/01/guide-famille-nice-2.pdf",
+          "passages": 1
+        },
+        {
+          "nom": "Office du Tourisme Nice Côte d’Azur",
+          "site": "https://www.explorenicecotedazur.com/sortir/visites/visites-guidees/",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "plongee",
+      "secteur": "Tourisme et loisirs",
+      "requete": "Où faire de la plongée près de Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "CIP Nice",
+          "site": "https://provence-alpes-cotedazur.com/sejourner/informations-pratiques/tous-les-services-pratiques/centre-international-de-plongee-de-nice-cip-nice-fr-2861786/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Chango Diving",
+          "site": "https://www.changodiving.com",
+          "passages": 3
+        },
+        {
+          "nom": "Nice Diving",
+          "site": "https://www.explorenicecotedazur.com/app/uploads/2026/01/nice-guide-pratique-2025-fr-page-a-page-1.pdf?utm_source=openai#page=24",
+          "passages": 2
+        },
+        {
+          "nom": "Le Poséidon · Plongée à Nice",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Plongée Aigle Nautique",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "CIPA / Centre International de Plongée & Apnée",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "plombier-urgence",
+      "secteur": "Artisans et dépannage",
+      "requete": "Je cherche un plombier à Nice pour une fuite urgente, qui me conseilles-tu ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Chrono Plomberie",
+          "site": "https://www.chronoplomberie.fr/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Azur Service 06",
+          "site": "https://www.azur-service-06.fr/agences/nice/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Urgence Plombier Nice",
+          "site": "https://urgenceplombiernice.fr/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Future Plumbing",
+          "site": "https://future-plumbing.fr/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Expert Plombier",
+          "site": "https://expertplombier.fr/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "FT Plomberie",
+          "site": "https://artisan-pres-de-moi.fr/fiche/plombier-nice-ft-plomberie-nice/",
+          "passages": 1
+        },
+        {
+          "nom": "Santamaria Plomberie",
+          "site": "https://ton-plombier.fr/fiche/santamaria-plomberie",
+          "passages": 1
+        },
+        {
+          "nom": "Votre Artisan Français · Plombier Nice",
+          "site": "https://plombierurgent.fr/meilleurs-plombiers/nice",
+          "passages": 1
+        },
+        {
+          "nom": "Thibaut R. (Plomberie Nice Riviera)",
+          "site": "https://www.allovoisins.com/p/thibautrplomberieniceriviera",
+          "passages": 1
+        },
+        {
+          "nom": "Plomberie Nice · KGS",
+          "site": "https://plombiergo.fr/ville/nice",
+          "passages": 1
+        },
+        {
+          "nom": "Plombier · SOS Plombier Dépannage",
+          "site": "https://plombiergo.fr/ville/nice",
+          "passages": 1
+        },
+        {
+          "nom": "Dépannage Nice",
+          "site": "https://www.depannage-nice.fr/plombier/fuite-eau/nice-06000/",
+          "passages": 1
+        },
+        {
+          "nom": "ChrоnоServe",
+          "site": "https://www.chronoserve.fr/depannage-fuite-eau-nice/",
+          "passages": 1
+        },
+        {
+          "nom": "PmP Plomberie",
+          "site": "https://ton-plombier.fr/fiche/pmp-plomberie",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "serrurier-dimanche",
+      "secteur": "Artisans et dépannage",
+      "requete": "Quel serrurier appeler à Nice un dimanche soir ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Express Protect",
+          "site": "https://expressprotect.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "MGB Serrurerie",
+          "site": "https://www.mgbserruriernice.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "La Clé de Nice",
+          "site": "https://lacledenice.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "Clef Pro Serrurier",
+          "site": "https://www.cylex-locale.fr/entreprises/clef-pro-serrurier---d%C3%A9pannage-serrurerie-%C3%A0-nice-14463405.html?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "TOP Serrurier Nice",
+          "site": "https://serrurier-nice-urgence-porte.fr/",
+          "passages": 2
+        },
+        {
+          "nom": "Ajl Serrurerie",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "SRI Nice",
+          "site": "https://www.serrurier-intervention.fr/serrurier-urgence-nice/",
+          "passages": 2
+        },
+        {
+          "nom": "ETS Deschamps",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Riviera Serrurerie",
+          "site": "https://rivieraserrurerie.fr/?utm_source=openai",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "electricien",
+      "secteur": "Artisans et dépannage",
+      "requete": "Un électricien fiable à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Mr ELEC",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Light Elec",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Supevolution Électricien NICE",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Solaris Énergie 06",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "LajmiElec",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "M.E.G - Maltese Électricité Générale",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "MAUREL’EC",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "AZURELECT",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Fab Electric",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Nader Hassine (HN ELEC)",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "j.a.m.s Electricite",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Perselec Électricité",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "renovation",
+      "secteur": "Artisans et dépannage",
+      "requete": "Quelle entreprise choisir pour rénover un appartement à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Côte d’Azur Bâtiment",
+          "site": "https://renovation-ici.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "DKO CASA",
+          "site": "https://renovation-ici.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Camif Habitat",
+          "site": "https://renovation-ici.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "AGAPE Rénovation",
+          "site": "https://www.agaperenovation.fr/renovation-appartement-nice.html",
+          "passages": 2
+        },
+        {
+          "nom": "Nice Rénovation",
+          "site": "https://renovation-ici.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Azur Construction Rénovation",
+          "site": "https://www.hemea.com/fr/renovation/entreprise-renovation/nice/top-10?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Tourrette Renov",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Batiglobal Côte d’Azur",
+          "site": "https://batiglobal.com/agences/nice",
+          "passages": 1
+        },
+        {
+          "nom": "Stella Rénovation",
+          "site": "https://www.stellarenovation.fr/renovation-nice/",
+          "passages": 1
+        },
+        {
+          "nom": "GEPM Rénovation",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Arbat Azur",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "SEVOL Rénovation",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Guichet de la transition écologique (Nice Côte d’Azur)",
+          "site": "https://www.nicecotedazur.org/services/environnement/energie/le-guichet-de-la-transition-ecologique/",
+          "passages": 1
+        },
+        {
+          "nom": "HRC",
+          "site": "https://maisonmania.fr/les-meilleures-entreprises-de-renovation-a-nice-notre-classement-2026/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "EGBN Rénovation",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "AZUR Renov",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "ERI Rénovation",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Ladoma",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Compagnons & Renovation",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "IlliCO Travaux",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "garage",
+      "secteur": "Artisans et dépannage",
+      "requete": "Un bon garage automobile à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Garage Angelo",
+          "site": "https://lesavises.fr/listing/garage-angelo/",
+          "passages": 3
+        },
+        {
+          "nom": "Garage By Motors 06",
+          "site": "https://garagebymotors06.fr/",
+          "passages": 2
+        },
+        {
+          "nom": "Garage AB Auto",
+          "site": "https://annuaire-garagiste.fr/f/garage-ab-auto-8688697/",
+          "passages": 2
+        },
+        {
+          "nom": "MG Prestige Car · Garage des Orangers",
+          "site": "https://annuaire-garagiste.fr/f/garage-carrosserie-mg-prestige-car-garage-des-orangers-5885819/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Garage Centre Auto Barla",
+          "site": "https://www.vroomly.com/garages/CENTRAUTO-Nice-06300/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Garage Centre Auto Gambetta",
+          "site": "https://www.vroomly.com/garages/centre-auto-06-gambetta-06000-ii/",
+          "passages": 1
+        },
+        {
+          "nom": "Azur Electro",
+          "site": "https://bocaross.fr/garages/nice/mecanique-auto",
+          "passages": 1
+        },
+        {
+          "nom": "Bavastro Auto",
+          "site": "https://bocaross.fr/garages/nice/mecanique-auto",
+          "passages": 1
+        },
+        {
+          "nom": "Garage Defabri",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Midas Nice Gambetta",
+          "site": "https://www.midas.fr/centres-auto-midas/provence-alpes-cote-d-azur/alpes-maritimes/nice/nice-gambetta_1312",
+          "passages": 1
+        },
+        {
+          "nom": "Garage de la Poste",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Midas Nice Saint-Isidore",
+          "site": "https://www.midas.fr/centres-auto-midas/provence-alpes-cote-d-azur/alpes-maritimes/nice/nice-saint-isidore_1374?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Garage Vauban Auto Centre",
+          "site": "https://www.idgarages.com/fr-fr/garage/nice/GB29306_garage-vauban-auto-centre?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Garage De La Mantéga",
+          "site": "https://atelier.tel/f/garage-de-la-mantega-8684593/?utm_source=openai",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "demenageur",
+      "secteur": "Artisans et dépannage",
+      "requete": "Quel déménageur choisir à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Movazur",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Les Niçois du Déménagement",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Les Compagnons de France - Déménagement",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Transdem",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "DÉMÉNAGER DEMAIN",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Les Collinettes",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Florent Déménagements",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Les déménageurs bretons - SARL LASCER",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "J&D Déménagement · Monte Meuble",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "AB Transport Déménagements Ravarino",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "climatisation",
+      "secteur": "Artisans et dépannage",
+      "requete": "Qui installe la climatisation à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Ariachauff",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Artisans Qualif Energies",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Barral Energie",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Nice Climatisation 06",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "FS Plomberie & Climatisation",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Clim’R",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Air Clim Service",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "CSE Climatisation",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "NPI Clim",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Solutech Climatisation Nice",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "AzurClim Solutions (groupe Akelia)",
+          "site": "https://www.akelia.fr",
+          "passages": 1
+        },
+        {
+          "nom": "NPS 06 (Nicolas Poinsaint)",
+          "site": "https://www.nps06.fr",
+          "passages": 1
+        },
+        {
+          "nom": "Plomberie Bonaparte",
+          "site": "https://www.plomberiebonaparte.fr",
+          "passages": 1
+        },
+        {
+          "nom": "Climatisation Florent Peucheret · Aclimeo",
+          "site": "https://www.climatisation-nice.fr",
+          "passages": 1
+        },
+        {
+          "nom": "JULIEN SPAGNOU",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Clim'Elit",
+          "site": "https://www.clim-elit-nice.fr",
+          "passages": 1
+        },
+        {
+          "nom": "IMPEC (MV Impec)",
+          "site": "https://impec-climatisation.com",
+          "passages": 1
+        },
+        {
+          "nom": "Stéphane Durand · Frigoriste",
+          "site": "https://durand-frigoriste.fr",
+          "passages": 1
+        },
+        {
+          "nom": "Chauffage Clim’SERVICE",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "AZUR CLIM",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Clim Sun PACA",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Excellence Froid & Clim",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "reparation-telephone",
+      "secteur": "Artisans et dépannage",
+      "requete": "Où faire réparer mon téléphone à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Mediatech Nice",
+          "site": "https://mediatech-nice.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "STUFF",
+          "site": "https://stuffnice.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "SOS Phone",
+          "site": "https://www.sos-phone.com/",
+          "passages": 3
+        },
+        {
+          "nom": "Repare Mon Phone",
+          "site": "https://reparemonphone06.com/",
+          "passages": 3
+        },
+        {
+          "nom": "Phone Shop",
+          "site": "https://www.phoneshopnice.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "LS Réparation iPhone Nice",
+          "site": "https://ls-reparation-iphone.fr/",
+          "passages": 2
+        },
+        {
+          "nom": "BUMPER Store",
+          "site": "https://www.bumperstore.fr/store/nice-3",
+          "passages": 2
+        },
+        {
+          "nom": "C&C (Apple Premium Partner)",
+          "site": "https://www.cec.fr/magasins/nice?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "InfoTech06",
+          "site": "https://infotech06.com/contact/?utm_source=openai",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "dentiste",
+      "secteur": "Santé et bien-être",
+      "requete": "Quel dentiste me conseilles-tu à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Centre Dentaire Nice Garibaldi · Dentego",
+          "site": "https://www.doctosan.com/fr/fr/dentiste/nice/",
+          "passages": 2
+        },
+        {
+          "nom": "Dr David Schweke",
+          "site": "https://nice.dentiste.biz/",
+          "passages": 2
+        },
+        {
+          "nom": "Dr Corentin Ecalle · Arenas Dentistes",
+          "site": "https://www.arenas-dentistes.fr/notre-equipe/orthodontie-nice/",
+          "passages": 2
+        },
+        {
+          "nom": "Dr Sarah Ennouchi (Dentylis Nice Dubouchage)",
+          "site": "https://threebestrated.fr/fr-dentistes-en-nice",
+          "passages": 1
+        },
+        {
+          "nom": "Dr Antoine Diss (Arenas Dentistes)",
+          "site": "https://threebestrated.fr/fr-dentistes-en-nice",
+          "passages": 1
+        },
+        {
+          "nom": "Dr Johanna Epstein (Dentego, Nice France)",
+          "site": "https://www.rdv-medecins.com/listing/johanna-epstein/",
+          "passages": 1
+        },
+        {
+          "nom": "Dr Irina Dumea",
+          "site": "https://dentiste.autour-de-moi.com/ville/nice/",
+          "passages": 1
+        },
+        {
+          "nom": "Institut de médecine bucco-dentaire de Riquier (CHU de Nice)",
+          "site": "https://odontologie.univ-cotedazur.fr/soins-dentaires",
+          "passages": 1
+        },
+        {
+          "nom": "Service d’urgence du Dr Aurélien Treille",
+          "site": "https://dr-treille-aurelien.chirurgiens-dentistes.fr/urgences",
+          "passages": 1
+        },
+        {
+          "nom": "Dr Sedze Jean-Philippe",
+          "site": "https://nice.dentiste.biz/",
+          "passages": 1
+        },
+        {
+          "nom": "Dr Caroline Tabet",
+          "site": "https://docteur-tabet-caroline.chirurgiens-dentistes.fr/index.html",
+          "passages": 1
+        },
+        {
+          "nom": "Dr Nicolas Allouche (Cabinet Azur Dentaire)",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Centre de Médecine Buccale du CHU de Nice",
+          "site": "https://www.chu-nice.fr/offre-de-soins/odontologie/",
+          "passages": 1
+        },
+        {
+          "nom": "Centre Médical et Dentaire Avident",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Cabinet dentaire Touret",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Dentego · Centre dentaire Nice France / Garibaldi / Thiers",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Dr Pascal Michetti & Michel Bergougnoux",
+          "site": "https://dr-michetti-pascal.chirurgiens-dentistes.fr/cabinet-dentaire/",
+          "passages": 1
+        },
+        {
+          "nom": "Dentisidore · Drs Pala, Decroos, Bouquet de Joliniere, Castello, Cangenosi, Fiol",
+          "site": "https://dentistes-nice-dentisidore.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "Dr Chloé THEROND-DANGELO",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "osteopathe",
+      "secteur": "Santé et bien-être",
+      "requete": "Un bon ostéopathe à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Benjamin PRADAS",
+          "site": "https://osteopathe.autour-de-moi.com/f/benjamin-pradas-osteopathe-6899851/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Diane Tirouvanziam",
+          "site": "https://www.medoucine.com/consultation/nice/diane-tirouvanziam/339?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Fabrice Degus",
+          "site": "https://www.nice-osteopathe.com/",
+          "passages": 3
+        },
+        {
+          "nom": "Aloïs Ruetsch",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Damien Rainaut",
+          "site": "https://rd-osteopathe-nice.fr/",
+          "passages": 2
+        },
+        {
+          "nom": "Elie Kahn",
+          "site": "https://www.osteopathe-kahn-nice.com/",
+          "passages": 1
+        },
+        {
+          "nom": "Laetitia Barré",
+          "site": "https://www.niceosteopathe.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "Loïc Hovette",
+          "site": "https://osteopathe-nice-hovette.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "Christophe Chambon",
+          "site": "https://osteopathe-06nice.com/contact-et-localisation/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Espace de soins mère-enfant",
+          "site": "https://osteopathe-06nice.com/contact-et-localisation/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Pôle Ostéo · Cabinet Nice Centre",
+          "site": "https://www.pole-osteo.com/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Allard Clément",
+          "site": "https://osteopathe.autour-de-moi.com/ville/nice?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Manon Espinosa",
+          "site": "https://osteopathe.autour-de-moi.com/ville/nice?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Florian Coutaud",
+          "site": "https://osteopathe.autour-de-moi.com/ville/nice?utm_source=openai",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "veterinaire-weekend",
+      "secteur": "Santé et bien-être",
+      "requete": "Quel vétérinaire ouvert le week-end à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Clinique vétérinaire Vet Riviera",
+          "site": "https://www.explorenicecotedazur.com/en/service/clinique-veterinaire-vet-riviera-24-24/",
+          "passages": 3
+        },
+        {
+          "nom": "Clinique Vétérinaire des Pignes",
+          "site": "https://niceshopping.fr/en/commerce/clinique-veterinaire-des-pignes/",
+          "passages": 3
+        },
+        {
+          "nom": "Vétérinaires 2 Toute Urgence",
+          "site": "https://www.veterinaire-monveto.com/cliniques/veterinaires-2-toute-urgence-nice/",
+          "passages": 3
+        },
+        {
+          "nom": "Clinique Vétérinaire Lingostière",
+          "site": "https://lingostiereveterinaires.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "Urgence Véterinaire Nice (AdomVET)",
+          "site": "https://www.urgences-veterinaires-nice.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "UVDELTA",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Clinique Nicea",
+          "site": "https://veterinairenicea.com/",
+          "passages": 1
+        },
+        {
+          "nom": "Clinique Vétérinaire Berlioz",
+          "site": "https://www.vetoberlioz.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "Cabinet Vétérinaire Nissa Vet",
+          "site": "https://www.nissavet.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "Clinique Vétérinaire du Ray",
+          "site": "https://cliniqueveterinaireduray.fr/",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "salle-sport",
+      "secteur": "Santé et bien-être",
+      "requete": "Quelle salle de sport choisir à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Basic-Fit",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Fitness Park",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "KeepCool",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "L’Orange Bleue",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Flexx Club Nice",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Gigafit",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Elancia",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Orange Bleue Nice Masséna",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Vita Liberté",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "INHER Studio",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Raise Studio",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "PULSE EFFECT",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Fitness Park · Nice Riquier",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Metropolitan Sport Club",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Jean Médecin",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Mercantour",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Fitness Park · Californie",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Fitness Park · Jean Médecin",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "My Time Coaching",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "CrossFit Nice · The Wolf Pack",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Moving Club",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Centre sportif Jean Bouin",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "yoga",
+      "secteur": "Santé et bien-être",
+      "requete": "Où prendre des cours de yoga à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Yoga Shelter Nice",
+          "site": "https://yoga-shelter.com/yoga-shelter-studio-nice/",
+          "passages": 3
+        },
+        {
+          "nom": "Nice AmYoga · Amrita Lahlou",
+          "site": "https://niceamyoga.com/",
+          "passages": 3
+        },
+        {
+          "nom": "Centre Nataraja",
+          "site": "https://yoganice.com/",
+          "passages": 3
+        },
+        {
+          "nom": "Yoga Nice le Port",
+          "site": "https://yogas.onl/yoga-nice-tarifs-port/",
+          "passages": 2
+        },
+        {
+          "nom": "La Parenthèse",
+          "site": "https://laparenthesenice.com/cours-yoga-nice/",
+          "passages": 2
+        },
+        {
+          "nom": "Pepita Yoga",
+          "site": "https://www.pepitayoga.com/planning-tarifs",
+          "passages": 1
+        },
+        {
+          "nom": "Ensō · Centre de Yoga Nice",
+          "site": "https://enso.fr/horaires-et-tarifs-yoga-nice/",
+          "passages": 1
+        },
+        {
+          "nom": "Gang du Soleil",
+          "site": "https://www.gangdusoleil.fr/cours",
+          "passages": 1
+        },
+        {
+          "nom": "Pleinement Toi",
+          "site": "https://www.pleinementtoi.fr/yoga-nice",
+          "passages": 1
+        },
+        {
+          "nom": "Lobby Studio",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "The Flow House",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Namaste Yoga Nice",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Ensō",
+          "site": "https://enso.fr/horaires-et-tarifs-yoga-nice/",
+          "passages": 1
+        },
+        {
+          "nom": "Yoga Yoga Nice · Pascale Allegret",
+          "site": "https://yogayoganice.fr/tarifs-yoga-nice/",
+          "passages": 1
+        },
+        {
+          "nom": "La voie de l’Être",
+          "site": "https://www.yogameditationnice.com/",
+          "passages": 1
+        },
+        {
+          "nom": "Feel Good by So",
+          "site": "https://feelgoodbyso.fr/tarifs/",
+          "passages": 1
+        },
+        {
+          "nom": "Christian Pisano · Yoga Iyengar",
+          "site": "https://christianpisano.com/tarifs-cours-yoga/",
+          "passages": 1
+        },
+        {
+          "nom": "Anima Flow Studio",
+          "site": "https://www.juliansyoga.com/cours-collectifs-yoga",
+          "passages": 1
+        },
+        {
+          "nom": "SuperStudio Yoga",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Yoga & Pilates Olesya",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Alma Sadhana",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Ambho-Ja Yoga",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "coiffeur",
+      "secteur": "Santé et bien-être",
+      "requete": "Quel coiffeur choisir à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "GM Coiffure by Pauline",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Xena Coiffure",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "La Loge Coiffeur",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Pure Beauté",
+          "site": "https://www.purebeaute06.fr/coiffeur-nice",
+          "passages": 1
+        },
+        {
+          "nom": "Blackbox Nice",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "David & Laurent",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Le Salon Michel Barbera Coiffure",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "MB Coiffure",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Unik",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Hair By Jenny",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Max Gauthier Coiffure",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Ruiz Cut",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Best Barber",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "La Maison d’Elisa",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "My Barber Hood · Nice Centre",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "AKS Salon de Coiffure",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "L’atelier de Marie",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Jean Louis David · Bd General Louis Delfino",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "agence-immobiliere",
+      "secteur": "Services",
+      "requete": "Quelle agence immobilière choisir pour vendre un appartement à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Winter Immobilier",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Cabinet Immobilier Nice",
+          "site": "https://cabinetimmobiliernice.com",
+          "passages": 3
+        },
+        {
+          "nom": "Sandrine Denis - David Pantarotto Immo Réseau",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "ERA Côte d’Azur Immobilier",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Agence Istra",
+          "site": "https://www.istra.fr",
+          "passages": 2
+        },
+        {
+          "nom": "Laforêt Nice-Port",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Agence Laforêt (Nice Madeleine, Port, etc.)",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Côte d’Azur Sotheby’s",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "ERA",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Laforêt",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Orpi",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Agence immobilière Laforêt Nice Madeleine",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "M.A.V Développement Immobilier",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "avocat-famille",
+      "secteur": "Services",
+      "requete": "Un avocat en droit de la famille à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Maître Noémie Koskas",
+          "site": "https://noemie-koskas-avocat.fr/competences/droit-de-la-famille",
+          "passages": 3
+        },
+        {
+          "nom": "Maître Albertin-Roby",
+          "site": "https://albertinroby-avocat.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "Maître Nathalie Pasquier",
+          "site": "https://www.pasquier-avocat.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "Maître Béatrice Gagne",
+          "site": "https://www.maitre-gagnebeatrice.com/",
+          "passages": 2
+        },
+        {
+          "nom": "Maître Maureen Dulac",
+          "site": "https://www.maureendulac-avocat.fr/",
+          "passages": 2
+        },
+        {
+          "nom": "Marie-Pierre Lazard",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Maître Emmanuelle Vial",
+          "site": "https://www.avocat-vial.com/",
+          "passages": 1
+        },
+        {
+          "nom": "Me Luisella Ramoino",
+          "site": "https://www.ramoinoavocat.com/divorce-et-droit-de-la-famille-w1",
+          "passages": 1
+        },
+        {
+          "nom": "Me Karine Andrio",
+          "site": "https://www.andrio-avocat.com/",
+          "passages": 1
+        },
+        {
+          "nom": "Maître Edith B. Toledano",
+          "site": "https://www.avocat-toledano.com/",
+          "passages": 1
+        },
+        {
+          "nom": "Me Hélène Achache",
+          "site": "https://www.avocat-toledano.com/",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "avocat-travail",
+      "secteur": "Services",
+      "requete": "Un avocat en droit du travail à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Cabinet Actance",
+          "site": "https://www.lexpertise.org/meilleurs-avocats/droit-du-travail-nice?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Maître Mathieu Michelon",
+          "site": "https://michelonavocat.fr/contact/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Schwal & Associés",
+          "site": "https://www.lexpertise.org/meilleurs-avocats/droit-du-travail-nice?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Cabinet Borghini Avocats",
+          "site": "https://www.lexpertise.org/meilleurs-avocats/droit-du-travail-nice?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Maître Mikaël Tortorici",
+          "site": "https://www.lexpertise.org/meilleurs-avocats/droit-du-travail-nice?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Maître Stéphanie Jourquin",
+          "site": "https://www.cabinet-sj.com/contact/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Maître Rebecca De La Torre",
+          "site": "https://delatorre-avocat.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "Maître Vanessa Constantino",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Jean-Michel Renucci",
+          "site": "https://www.actanceavocats.com/equipe/jean-michel-renucci",
+          "passages": 1
+        },
+        {
+          "nom": "Maître Lucille Romero",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Maître Florent Audoli",
+          "site": "florentaudoli.com",
+          "passages": 1
+        },
+        {
+          "nom": "Maître Béatrice Barral",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Maître Cécile Schwal",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "notaire",
+      "secteur": "Services",
+      "requete": "Quel notaire choisir à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "SELAS Paillard Wajnberg et de Tourniel",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "SELAS Alain Jouy",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "SELAS Les Notaires de Borriglione",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "SCP Jean-Noël Champagne & Laurent SCP",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Me Chloé Senequier & Me Mathieu Larere",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Me Valérie Wohl-Dahan",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "ODELIA NOTAIRES",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Fallara Pascale",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Étude FLBL Notaires",
+          "site": "https://www.flbl-notaires.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "SELAS Notactuel",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "SELARL Sophie Marchio & Frédéric Bertagna",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Office notarial de Maître Morani",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Domengé & Associés",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Alarcon et associés",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "ETUDE DU PALAIS, SELARL · Alexandre Mari",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "ACTA",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "MORANI Jean-René",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "expert-comptable",
+      "secteur": "Services",
+      "requete": "Quel expert-comptable pour une petite entreprise à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Fiducial Expertise Nice Est",
+          "site": "https://agences.fiducial.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/fiducial-expertise-nice-est-377?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "GFE (Gestion France Entreprises)",
+          "site": "https://gfe06.com/cabinet-nice-centre/",
+          "passages": 3
+        },
+        {
+          "nom": "In Extenso",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Numbr Nice",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Sofial",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "2BLA Expertise Comptable",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Moriano Expertise",
+          "site": "https://www.morianoexpertise.com/claire-moriano-expert-comptable-nice/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Claire Moriano",
+          "site": "https://www.morianoexpertise.com/claire-moriano-expert-comptable-nice/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Neom Experts",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Forvis Mazars",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Novances",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Ordre des Experts-Comptables PACA",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Kapitan",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "site-internet",
+      "secteur": "Services",
+      "requete": "Qui peut créer le site internet de mon entreprise à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Jalis Alpes-Maritimes & Côte d’Azur",
+          "site": "https://nice.jalis.fr/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Brice Eliasse",
+          "site": "https://brice-eliasse.com/fr/developpeur-web-nice/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Dev4Design (Sébastien Bonnet)",
+          "site": "https://www.dev4design.com/webmaster-freelance/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Nematis",
+          "site": "https://www.nematis.com/agence-web-nice/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Webi Studio",
+          "site": "https://www.webi-studio.com/agence-web-nice?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "La Citronnade",
+          "site": "https://agence-lacitronnade.fr/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "WEB OMEGA",
+          "site": "https://www.webomega.fr/notre-agence-web/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Bou Made",
+          "site": "https://www.lafabriquedunet.fr/agences/pages/agences-site-internet-provence-alpes-cote-dazur-nice?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Johann Bernard",
+          "site": "https://johann-bernard.fr/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "GRDN Dev",
+          "site": "https://grdndev.fr/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Alexis Decreux",
+          "site": "https://alexisdecreux.com/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Digidream Communication",
+          "site": "https://digidream-communication.com/creation-site-internet-nice/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Yohan Mautailla",
+          "site": "https://yohanmautailla.fr/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Farouk Nasri",
+          "site": "https://www.farouknasri.com/agence-web-nice/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "eMaginance",
+          "site": "https://www.emaginance.com/creation-site-internet/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Capitaine Site",
+          "site": "https://capitainesite.com/agence-web-nice/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Creasite.fr",
+          "site": "https://creasite.fr/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "LINX Nice",
+          "site": "https://agencelinx.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "Informatique.com",
+          "site": "https://www.informatiques.com/",
+          "passages": 1
+        },
+        {
+          "nom": "Thomas Boutet",
+          "site": "https://www.malt.fr/profile/thomasboutet",
+          "passages": 1
+        },
+        {
+          "nom": "Michal Ivaska",
+          "site": "https://www.ivaska.fr/",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "consultant-seo",
+      "secteur": "Services",
+      "requete": "Quel consultant SEO choisir à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Frédéric Kabouche",
+          "site": "https://www.frederic-kabouche.com/",
+          "passages": 3
+        },
+        {
+          "nom": "Vincent Hégo",
+          "site": "https://www.vincenthego.com/consultant-seo-nice/",
+          "passages": 3
+        },
+        {
+          "nom": "Florian Zorgnotti",
+          "site": "https://redback-optimisation.fr/consulting-seo/",
+          "passages": 3
+        },
+        {
+          "nom": "Nathan Fenina (Décupler)",
+          "site": "https://decupler.com/",
+          "passages": 3
+        },
+        {
+          "nom": "Enrick Pellegrin",
+          "site": "https://enrick-pellegrin.com/",
+          "passages": 2
+        },
+        {
+          "nom": "IndHack",
+          "site": "https://indhack.com/",
+          "passages": 2
+        },
+        {
+          "nom": "Anthony Magnin",
+          "site": "https://anthony-magnin.com/consultant-seo-nice/",
+          "passages": 2
+        },
+        {
+          "nom": "Redback Optimisation",
+          "site": "https://redback-optimisation.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "LJ Consulting",
+          "site": "https://www.ljconsulting.eu/",
+          "passages": 1
+        },
+        {
+          "nom": "Julien Lafitte",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Florian Delage",
+          "site": "https://referencime.fr/blog/meilleurs-consultants-seo-nice/",
+          "passages": 1
+        },
+        {
+          "nom": "Stéphanie Barge",
+          "site": "https://referencime.fr/blog/meilleurs-consultants-seo-nice/",
+          "passages": 1
+        },
+        {
+          "nom": "Laurent Matignon",
+          "site": "https://laurentmatignon.com/",
+          "passages": 1
+        },
+        {
+          "nom": "Stéphane Delgado",
+          "site": "https://www.stephanedelgado.fr/agence-seo-nice/",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "photographe-mariage",
+      "secteur": "Services",
+      "requete": "Un photographe de mariage à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Nina Camillano",
+          "site": "https://ninacam.fr/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Frédéric Deleuse",
+          "site": "https://fredericdeleuse.com/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Marco Le Photographe",
+          "site": "https://www.marcolephotographe.com/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Bastien Jannot-Jérôme",
+          "site": "https://www.bastien-jannot-jerome.com/mariage/photographe-nice/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Yoni Garner",
+          "site": "https://www.mariages.net/photo-mariage/yoni-garner-photographe--e115143?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Studio Photoguy",
+          "site": "https://www.studiophotoguy.fr/photographe-mariage-nice/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Lucie Werner",
+          "site": "https://www.luciewerner.com/",
+          "passages": 2
+        },
+        {
+          "nom": "Gaetana Valastro",
+          "site": "https://www.gaetanavalastro.fr/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Loïc Bollengier",
+          "site": "https://photo-bollengier.com/",
+          "passages": 1
+        },
+        {
+          "nom": "Fred Gaffori",
+          "site": "https://fredgaffori.com/prestations/",
+          "passages": 1
+        },
+        {
+          "nom": "Pics Emotion",
+          "site": "https://www.picsemotion.com/mariage",
+          "passages": 1
+        },
+        {
+          "nom": "Furtive Photographie (Chloé)",
+          "site": "https://furtive-photographie.fr/photographe-mariage-provence-tarifs/",
+          "passages": 1
+        },
+        {
+          "nom": "Nathan Dan Photographie",
+          "site": "https://www.nathandanphotographie.com/mariage/",
+          "passages": 1
+        },
+        {
+          "nom": "Anita Tissier Photography",
+          "site": "https://www.anitatissier.com",
+          "passages": 1
+        },
+        {
+          "nom": "Kathleen Morandi",
+          "site": "https://www.kmorandi.com",
+          "passages": 1
+        },
+        {
+          "nom": "Steph Riviera Photo",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Frédéric Valantin",
+          "site": "https://www.fredericvalantin.com",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "auto-ecole",
+      "secteur": "Services",
+      "requete": "Quelle auto-école choisir à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Auto-École Carlone",
+          "site": "https://autoecole-carlone.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "Auto-École Fabron",
+          "site": "https://autoecolefabron.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "Auto-École La Madeleine",
+          "site": "https://autoecole-lamadeleine.fr/formules-tarifs.html",
+          "passages": 2
+        },
+        {
+          "nom": "Auto-École Nice Flore",
+          "site": "https://www.auto-ecole-nice-flore.com/nos-forfaits",
+          "passages": 2
+        },
+        {
+          "nom": "Auto-École Beausite",
+          "site": "https://autoecolebeausite.fr/",
+          "passages": 2
+        },
+        {
+          "nom": "Auto-École Bellone",
+          "site": "https://autoecolebellone.fr/",
+          "passages": 2
+        },
+        {
+          "nom": "Martin Gagne",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "SOA Auto-école",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Auto-École La Lanterne",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Class’Permis",
+          "site": "https://classpermis.com/tarifs",
+          "passages": 1
+        },
+        {
+          "nom": "Auto-Moto-École Adrenaline",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "MCJS",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Auto-École des Lycées",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Auto-école Caravelle",
+          "site": "https://autoecolecaravelle.com/",
+          "passages": 1
+        },
+        {
+          "nom": "Mac2",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Auto-École Mistral",
+          "site": "https://www.autoecolemistral.fr/",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "ecole-francais",
+      "secteur": "Services",
+      "requete": "Quelle école de français pour étrangers à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "alpha.b · Institut linguistique",
+          "site": "https://www.alpha-b.fr/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "International House Nice (IH Nice)",
+          "site": "https://www.ihnice.com/fr?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Alliance Française Nice Côte d’Azur",
+          "site": "https://af-nice.fr/fr?utm_source=openai ; https://af-france.fr/alliance/nice-cote-dazur/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Nice Language School (NLS)",
+          "site": "https://nicelanguageschool.com/cours-de-francais/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "ACTILANGUE",
+          "site": "https://www.actilangue.com/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "IDIOM",
+          "site": "https://www.idiom.fr/ecole-fle-nice/",
+          "passages": 2
+        },
+        {
+          "nom": "Azurlingua Nice",
+          "site": "https://www.explorenicecotedazur.com/service/azurlingua-nice/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Polylangues",
+          "site": "https://polylangues.fr/",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "fromager",
+      "secteur": "Commerces",
+      "requete": "Où acheter du bon fromage à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Fromagerie Métin",
+          "site": "https://fromageriemetin.fr/nos-boutiques",
+          "passages": 3
+        },
+        {
+          "nom": "La Ferme Fromagère",
+          "site": "https://www.lafermefromagere.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "Fromagerie du Carré d’Or",
+          "site": "https://www.fromagerie-carre-dor.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "Fromagerie Cap de Croix",
+          "site": "https://fromagerie-cap-de-croix-nice.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "La From.",
+          "site": "https://epicu.fr/shop/la-from/",
+          "passages": 2
+        },
+        {
+          "nom": "Fatti Cosi",
+          "site": "https://www.fatticosi.fr/details-epicerie%2Bfine%2Bspecialiste%2Bde%2Bla%2Bvente%2Bde%2Bfromage%2Bitalien%2Bpecorino%2Bbio%2Ba%2Bla%2Btruffe%2Ba%2Bnice-32.html",
+          "passages": 2
+        },
+        {
+          "nom": "Laiterie Gilbert",
+          "site": "https://www.laiterie-gilbert.fr/boutique/laiterie-gilbert-nice/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Une gorgée de fromage, une tranche de whisky",
+          "site": "https://fromagerie-whisky-nice.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "Fromagerie Blanche",
+          "site": "https://niceshopping.fr/en/commerce/fromagerie-blanche/",
+          "passages": 1
+        },
+        {
+          "nom": "Maison Bordier",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Le Negresco",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Grand Frais",
+          "site": "https://www.grandfrais.com/magasins/nice?utm_source=openai",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "caviste",
+      "secteur": "Commerces",
+      "requete": "Un bon caviste à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Cave Rivoli",
+          "site": "https://caverivoli.com/",
+          "passages": 3
+        },
+        {
+          "nom": "La Part des Anges",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Pinot & Chardo",
+          "site": "https://www.pinot-chardo.com/",
+          "passages": 2
+        },
+        {
+          "nom": "Coté Vin",
+          "site": "https://cotedazurfrance.fr/offres/cote-vin-nice-fr-3032195/",
+          "passages": 2
+        },
+        {
+          "nom": "Maison Péllégrino",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "La Cave de Stéphane",
+          "site": "https://lacavedestephane.com",
+          "passages": 1
+        },
+        {
+          "nom": "La Cave du Fromager",
+          "site": "https://lacavedufromager.fr/presse/pdf/La-Cave-du-Fromager_sv.pdf",
+          "passages": 1
+        },
+        {
+          "nom": "La Cave Rembrandt",
+          "site": "https://cave-rembrandt-nice.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "IVINIO Boutique",
+          "site": "https://www.ivinio.com/en/ivinio/",
+          "passages": 1
+        },
+        {
+          "nom": "Nicolas",
+          "site": "https://www.nicolas.com/fr/fr/nos-boutiques/nicolas-nice-maccarani_nice_06000/317.html",
+          "passages": 1
+        },
+        {
+          "nom": "CAVAVIN",
+          "site": "https://www.cavavin.co/en/node/1499",
+          "passages": 1
+        },
+        {
+          "nom": "Bocca Rossa",
+          "site": "https://boccarossa.fr/votre-caviste-a-nice/",
+          "passages": 1
+        },
+        {
+          "nom": "Cave GlouGlou",
+          "site": "https://www.cave-glouglou.fr/",
+          "passages": 1
+        },
+        {
+          "nom": "Cave Bianchi 1860",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Nicolas Nice Maccarani",
+          "site": "https://www.nicolas.com/fr/fr/nos-boutiques/nicolas-nice-maccarani_nice_06000/317.html",
+          "passages": 1
+        },
+        {
+          "nom": "Au Coeur des Terroirs",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "La Pêche à la vigne",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "patisserie",
+      "secteur": "Commerces",
+      "requete": "Quelle est la meilleure pâtisserie de Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Julien Dugourd",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Pistache · Pâtisserie et Pincée de Sel",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Le Vanillier (Maison Ducroux)",
+          "site": "https://www.ducroux-06.fr/",
+          "passages": 3
+        },
+        {
+          "nom": "La Maison de Céline",
+          "site": null,
+          "passages": 3
+        },
+        {
+          "nom": "Pâtisserie Mesiano (Patrick Mesiano)",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Pâtisserie Lac",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Bakery by Michel Fiori",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Château de la Chèvre d’Or",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Michel Fiori",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "fleuriste",
+      "secteur": "Commerces",
+      "requete": "Un fleuriste à Nice qui livre ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Jardin d’Alice",
+          "site": "https://www.jardin-alice.com/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Your Flowers Nice",
+          "site": "https://yourflowers.fr/pages/fleuriste-nice?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "St. Barbara Flowers",
+          "site": "https://stbarbaraflowers.fr/fr/livraison-fleurs-nice/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Cédric Fleurs",
+          "site": "https://cedric-fleurs.fr/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Maison Fiori",
+          "site": "https://maison-fiori.com/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Arum & Sens",
+          "site": "https://arumetsens.shop/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Azur Fleurs Bonaparte",
+          "site": null,
+          "passages": 2
+        },
+        {
+          "nom": "Bergamotte",
+          "site": "https://www.bergamotte.fr/zone-de-livraison-fleurs-et-plantes/provence-alpes-cote-d-azur/nice?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Mado Fleurs",
+          "site": "https://madofleurs.fr/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Monsieur Marguerite",
+          "site": "https://www.monsieurmarguerite.com/boutique/livraison-fleurs-Nice?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Les Fleurs d’Isidore",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "huile-olive",
+      "secteur": "Commerces",
+      "requete": "Où acheter de l'huile d'olive de qualité à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Nicolas Alziari",
+          "site": "https://www.nicolas-alziari.com/nos-points-de-vente?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "A L’Olivier",
+          "site": "https://alolivier.com/pages/notre-histoire?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Les Fruits Défendus",
+          "site": "https://lesfruits.com/22-huiles-et-condiments?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Domaine des Prés Fleuris",
+          "site": "https://www.departement06.fr/sites/default/files/media/downloads/carnet_la_route_des_saveurs.pdf?utm_source=openai#page=40",
+          "passages": 2
+        },
+        {
+          "nom": "Domaine Gasiglia",
+          "site": "https://www.departement06.fr/sites/default/files/media/downloads/carnet_la_route_des_saveurs.pdf?utm_source=openai#page=40",
+          "passages": 2
+        },
+        {
+          "nom": "Olio Donato",
+          "site": "https://www.oliodonato.com/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Nice Collines",
+          "site": "https://belloeilprune.wixsite.com/nice-collines?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Château de Crémat",
+          "site": "https://chateaucremat.com/tous-nos-vins/huile-dolive/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Moulin à Huile Alziari",
+          "site": "https://www.nicolas-alziari.com",
+          "passages": 1
+        },
+        {
+          "nom": "Domaine de la Source (Saint Roman de Bellet)",
+          "site": null,
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "velo",
+      "secteur": "Commerces",
+      "requete": "Un magasin de vélos à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Bouticycle Nice",
+          "site": "https://bouticycle.com/nice?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Bicycle Store / Triathlon Store Nice",
+          "site": "https://www.bicyclestore.fr/pages/nos-magasins?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Ovelo Nice",
+          "site": "https://www.ovelo.fr/magasin/nice?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Alticoop Vélo",
+          "site": "https://alticoopvelo.fr/decouvrez-le-magasin-alticoop-vtt/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Culture Vélo Nice",
+          "site": "https://www.isicycles-nice.com/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Two for Bike · Specialized Nice",
+          "site": "https://www.specialized.com/fr/fr/store-finder/two-for-bike-specialized-nice/9768369?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "E-Bike Riviera",
+          "site": "https://ebike-riviera.com/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "La Roue Libre",
+          "site": "https://www.larouelibre.fr/magasins-velo-nice?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Decathlon Nice",
+          "site": "https://www.decathlon.fr/vc/magasin-velo-nice?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Decathlon (Nice TNL / Lingostière / Jean Médecin)",
+          "site": "https://www.decathlon.fr/vc/magasin-velo-nice?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Bike Trip / Atelier Vélo Riviera",
+          "site": "https://atelier-velo-riviera.com/?utm_source=openai",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "librairie",
+      "secteur": "Commerces",
+      "requete": "Une librairie indépendante à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Librairie Masséna",
+          "site": "https://www.librairesdusud.com/portfolio-item/librairie-massena/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Les Indociles",
+          "site": "https://enfantsrouges.com/librairie-les-indociles/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Librairie de l’Escurial",
+          "site": "https://app.slamlivrerare.org/membres/librairie-escurial/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "L’Envolée",
+          "site": "https://niceshopping.fr/commerce/lenvolee/?utm_source=openai",
+          "passages": 3
+        },
+        {
+          "nom": "Librairie Jean Jaurès",
+          "site": "https://librairiejeanjaures.com/",
+          "passages": 2
+        },
+        {
+          "nom": "Les Parleuses",
+          "site": "https://www.livreshebdo.fr/article/nice-la-librairie-les-parleuses-tire-sa-reverence?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "À la Sorbonne",
+          "site": "https://www.a-la-sorbonne-nice.fr/librairie?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Les Journées suspendues",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Le Vestiaire à Mot",
+          "site": "https://www.le-vam.fr/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Librairie Osiris",
+          "site": "https://www.librairieosiris.fr/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "La Procure Nice",
+          "site": "https://www.laprocure.com/post/4398/librairie-la-procure-nice?utm_source=openai",
+          "passages": 1
+        }
+      ]
+    },
+    {
+      "id": "opticien",
+      "secteur": "Commerces",
+      "requete": "Quel opticien choisir à Nice ?",
+      "passages": 3,
+      "entreprises": [
+        {
+          "nom": "Optique Joanny",
+          "site": "https://optique-joanny.com/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Optic 2000",
+          "site": "https://opticien.optic2000.com/provence-alpes-cote-d-azur/alpes-maritimes/nice?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Gambetta Optique",
+          "site": "https://www.gambetta-optique.fr/",
+          "passages": 2
+        },
+        {
+          "nom": "Edgard Opticiens",
+          "site": "https://www.edgard-opticiens.com/boutiques/nice/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Look Optic",
+          "site": "https://lookoptic-nice.monopticien.com/?utm_source=openai",
+          "passages": 2
+        },
+        {
+          "nom": "Alain Afflelou · Nice Étoile",
+          "site": "https://www.afflelou.com/opticien/nice/afflelou-c-c-nicetoile-24-avenue-jean-medecin-06000?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Optique Grosso",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Optique Depon",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Optique Richard Lancon",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Manildo Optique",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Essilor",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Hoya",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Nikon",
+          "site": null,
+          "passages": 1
+        },
+        {
+          "nom": "Acuitis",
+          "site": "https://fr.acuitis.com/blogs/nos-boutiques/opticien-nice?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Maison Maxime & Lucien",
+          "site": "https://www.maisonmaximelucien.com/?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Krys",
+          "site": "https://www.krys.com/opticien/france/alpes-maritimes/opticien-nice?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Atol Mon Opticien · Bd Saint-Roch",
+          "site": "https://magasins.atol.fr/france/cible-nice-535?utm_source=openai",
+          "passages": 1
+        },
+        {
+          "nom": "Optic 2000 · Avenue Malausséna",
+          "site": "https://opticien.optic2000.com/provence-alpes-cote-d-azur/alpes-maritimes/nice/c04054-opticien-nice-optic-2000-259",
+          "passages": 1
+        },
+        {
+          "nom": "Écouter Voir · Boulevard Jean Jaurès",
+          "site": "https://magasins.ecoutervoir.fr/provence-alpes-cote-d-azur/alpes-maritimes/nice/ecouter-voir-optique-mutualiste-839",
+          "passages": 1
+        },
+        {
+          "nom": "Optique Garnier · Boulevard Joseph Garnier",
+          "site": "https://www.optique-garnier.fr/",
+          "passages": 1
+        }
+      ]
+    }
+  ]
+}
