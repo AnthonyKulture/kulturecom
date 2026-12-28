@@ -43,6 +43,8 @@ const c = isFr
       h1: ["Consultant SEO & GEO", "à Monaco."],
       lead: "Je fais trouver les entreprises de Monaco sur Google et citer dans les réponses de ChatGPT, Perplexity et Gemini, en français comme en anglais. Tout commence par un audit gratuit : ce que voient vos clients, de Monte-Carlo à Londres, quand ils vous cherchent.",
       facts: ["Audit gratuit", `Résultat en ${DELAY.seoAudit.fr}`, "Français et anglais", "Rendez-vous à Monaco ou en visio"],
+      clients: "Parmi mes clients à Monaco :",
+      and: "et",
       ctaAudit: "Demander l'audit gratuit",
       callback: "Être rappelé",
       whyTitle: "Pourquoi Monaco ne se référence pas comme une ville française",
@@ -90,6 +92,7 @@ const c = isFr
         { q: "Êtes-vous installé à Monaco ?", a: "Non, je suis basé à Nice, à une vingtaine de minutes en train, et je viens volontiers vous rencontrer à Monaco. Ce qui compte est de connaître le marché et ses règles : je travaille avec des entreprises monégasques, dans le yachting notamment, et aussi à distance, en français ou en anglais." },
       ],
       guidesTitle: "Guides pour aller plus loin",
+      gbpLink: "Optimisation de fiche Google Business Profile",
       webMonacoLink: "Création de site sur-mesure à Monaco",
       seoLink: "Tout le service SEO & GEO",
     }
@@ -98,6 +101,8 @@ const c = isFr
       h1: ["SEO & GEO consultant", "in Monaco."],
       lead: "I get Monaco businesses found on Google and cited in the answers of ChatGPT, Perplexity and Gemini, in English as well as French. It starts with a free audit: what your clients see, from Monte Carlo to London, when they look for you.",
       facts: ["Free audit", `Results in ${DELAY.seoAudit.en}`, "English and French", "Meetings in Monaco or by video"],
+      clients: "My clients in Monaco include",
+      and: "and",
       ctaAudit: "Request the free audit",
       callback: "Get a call back",
       whyTitle: "Why SEO in Monaco is not SEO for a French town",
@@ -145,6 +150,7 @@ const c = isFr
         { q: "Are you based in Monaco?", a: "No, I'm based in Nice, about twenty minutes away by train, and happy to meet you in Monaco. What counts is knowing the market and its rules: I work with Monaco businesses, in yachting in particular, and remotely too, in English or French." },
       ],
       guidesTitle: "Guides to go further",
+      gbpLink: "Google Business Profile optimization",
       webMonacoLink: "Custom web design in Monaco",
       seoLink: "The full SEO & GEO service",
     };
@@ -212,6 +218,9 @@ const jsonLd = {
       <ul class="mt-7 flex flex-wrap gap-2 text-[15px]">
         {c.facts.map((f, i) => <li class:list={["fact", i === 0 && "fact--accent"]}>{f}</li>)}
       </ul>
+      <p class="mt-6 text-[17px]">
+        {c.clients} <a href={caseStudyPath("royal-yacht-international", lang)} class="text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-accent-strong)]">Royal Yacht International</a> {c.and} IBD Monaco.
+      </p>
       <div class="mt-8 flex flex-wrap items-center gap-x-6 gap-y-4">
         <a href="#contact" data-project-open="seo" data-project-offer="0" class="btn btn-primary">{c.ctaAudit} <span aria-hidden="true">→</span></a>
         <button type="button" data-callback-open class="text-[16px] font-medium text-[var(--color-ink)] underline underline-offset-4 hover:text-[var(--color-accent)]">
@@ -344,6 +353,12 @@ const jsonLd = {
             </a>
           </li>
         ))}
+        <li>
+          <a href={isFr ? "/optimisation-google-business-profile/" : "/en/google-business-profile-optimization/"} class="link-card group">
+            <span class="text-[17px] font-medium leading-snug">{c.gbpLink}</span>
+            <span aria-hidden="true" class="text-[var(--color-accent)] transition-transform duration-300 group-hover:translate-x-1">→</span>
+          </a>
+        </li>
         <li>
           <a href={isFr ? "/creation-site-internet-monaco/" : "/en/web-design-monaco/"} class="link-card group">
             <span class="text-[17px] font-medium leading-snug">{c.webMonacoLink}</span>
