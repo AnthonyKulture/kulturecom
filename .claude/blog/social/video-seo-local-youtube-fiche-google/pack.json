@@ -1,0 +1,84 @@
+{
+  "card": {
+    "kicker": "Vidéo · SEO local · Nice",
+    "title": "Tes vidéos travaillent aussi *pour Google*",
+    "subtitle": "Fiche Google, YouTube, Shorts : ce que chaque format apporte à un commerce niçois."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "Vidéo · SEO local · Nice",
+      "title": "Tu filmes ton commerce *que pour Instagram* ?",
+      "body": "Fiche Google, YouTube, Shorts : la même vidéo peut aussi te faire trouver sur Google."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "La fiche Google",
+      "title": "*30 secondes*, pas plus.",
+      "body": "C'est la durée maximale d'une vidéo sur ta fiche Google (75 Mo, 720p minimum). Filme ta devanture, ta salle, un geste du métier."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "YouTube",
+      "title": "Une question de client, *une vidéo*.",
+      "body": "Sur YouTube, chaque vidéo a sa propre page. C'est elle que Google peut afficher dans ses résultats vidéo."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les IA de Google",
+      "title": "YouTube, le site *le plus cité*.",
+      "body": "Dans les AI Overviews, youtube.com arrive premier des domaines cités selon Ahrefs et Profound (novembre 2026, données américaines)."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Bonne nouvelle",
+      "title": "Pas besoin d'une *grosse chaîne*.",
+      "body": "69 % des vidéos longues citées par les IA de Google ont moins de 10 000 vues (Profound, novembre 2026)."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Avant de publier",
+      "title": "Ta *checklist*",
+      "items": [
+        {
+          "t": "Un titre comme une question",
+          "sub": "Avec ton métier et ta ville"
+        },
+        {
+          "t": "Ta ville dite à voix haute",
+          "sub": "Dès les premières secondes"
+        },
+        {
+          "t": "Des sous-titres relus",
+          "sub": "Surtout les noms propres"
+        },
+        {
+          "t": "Une description complète",
+          "sub": "Adresse, horaires, lien vers ton site"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Parlons-en",
+      "title": "Tes vidéos, visibles *sur Google*.",
+      "body": "Le guide complet est en lien dans la bio.",
+      "cta": "DM « VIDÉO » et on regarde ta fiche ensemble."
+    }
+  ],
+  "caption": "Tes vidéos servent-elles ton SEO local à Nice, ou seulement ton feed ?\n\nSur ta fiche Google, tu peux ajouter des vidéos de 30 secondes : devanture, salle, un geste du métier. Sur YouTube, une vidéo qui répond à une question de client (« plombier Nice », « restaurant port de Nice ») a sa propre page, que Google peut afficher. Et selon Ahrefs et Profound (novembre 2026, données américaines), YouTube est le site le plus cité dans les AI Overviews de Google.\n\nEnregistre ce post pour ton prochain tournage, et envoie-le à un commerçant de la Côte d'Azur qui filme déjà. Le guide complet est en lien dans la bio.",
+  "hashtags": [
+    "#seolocal",
+    "#nice06",
+    "#videomarketing",
+    "#fichegoogle",
+    "#cotedazur"
+  ],
+  "stories": [
+    "Le visuel carré (card.jpg) avec un sticker lien vers https://anthonyprofit.com/blog/video-seo-local-youtube-fiche-google/ : « Le guide complet est ici ».",
+    "Sondage sur fond uni : « Ta fiche Google a déjà une vidéo ? » Réponses : « Oui » / « Que des photos ».",
+    "Slide 05 du carrousel (pas besoin d'une grosse chaîne) avec le texte : « Et toi, ta dernière vidéo YouTube date de quand ? »",
+    "Boîte à questions : « Ta question sur YouTube ou la fiche Google pour ton commerce ? » (les réponses donnent les prochains sujets)."
+  ],
+  "reel": "Plan 1, texte à l'écran : « Ta ville, à voix haute ». Face caméra sur le cours Saleya, à Nice : « Quand tu filmes ton commerce, dis ton nom, ton quartier et ta ville dans les premières secondes. YouTube transcrit ce que tu dis, et il s'en sert, avec ta description, pour repérer les lieux mentionnés dans la vidéo. Ensuite, relis les sous-titres automatiques : son aide demande de les vérifier, parce que les accents et le bruit de fond créent des erreurs. Commence par les noms propres, socca, Riquier, Cap-d'Ail. » Fin : « Le guide complet est en lien dans ma bio. »"
+}
