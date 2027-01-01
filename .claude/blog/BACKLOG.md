@@ -34,9 +34,9 @@ librement : l'ordre de la liste est l'ordre de parution.
 - [x] Menton, Villefranche-sur-Mer et Saint-Jean-Cap-Ferrat : SEO local pour le tourisme haut de gamme de la Riviera est → /blog/seo-menton-villefranche-cap-ferrat/
 - [x] Avis clients et GEO : comment les avis (Google, Tripadvisor, Trustpilot) influencent les recommandations des IA → /blog/avis-clients-geo-recommandations-ia/
 - [x] Vidéo et SEO local : YouTube, Shorts et vidéos de la fiche Google pour un commerce de Nice, et ce qu'en retiennent les IA → /blog/video-seo-local-youtube-fiche-google/
+- [x] Grasse, Mougins et Valbonne : SEO local pour la parfumerie, la gastronomie et l'arrière-pays cannois → /blog/seo-grasse-mougins-valbonne/
 
 ## À écrire
-- [ ] Grasse, Mougins et Valbonne : SEO local pour la parfumerie, la gastronomie et l'arrière-pays cannois
 - [ ] Google Ads ou ChatGPT Ads pour un commerce de la Côte d'Azur : où mettre son premier budget publicitaire
 - [ ] SEO pour professions libérales à Nice et Monaco : avocats, experts-comptables, médecins (règles de communication, fiche Google, IA)
 - [ ] Événements de la Côte d'Azur (Festival de Cannes, Grand Prix de Monaco, Carnaval de Nice) : préparer ses pages et sa fiche Google avant le pic de recherches

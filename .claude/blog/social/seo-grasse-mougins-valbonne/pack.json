@@ -1,0 +1,84 @@
+{
+  "card": {
+    "kicker": "SEO local · Grasse, Mougins, Valbonne",
+    "title": "Tes clients dorment *à Cannes*, pas chez toi",
+    "subtitle": "Fiche Google, page d'accès, IA : le SEO dans l'arrière-pays cannois, pour les ateliers et les tables."
+  },
+  "slides": [
+    {
+      "type": "cover",
+      "eyebrow": "SEO local · Grasse, Mougins, Valbonne",
+      "title": "Ton client te cherche *depuis Cannes*.",
+      "body": "Ce qui rend visible un atelier, une boutique ou une table de l'arrière-pays, sur Google et dans ChatGPT."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Le constat",
+      "title": "On visite Grasse, *on n'y dort pas*.",
+      "body": "16 hôtels et 2 % des séjours de la Côte d'Azur pour le Pays de Grasse (Côte d'Azur France Tourisme, édition 2025). Tes visiteurs montent pour la journée."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Ton site",
+      "title": "Écris la page *« Venir depuis Cannes »*.",
+      "body": "Temps de trajet, parking, marche jusqu'à ta porte. Les grandes plateformes ne l'écrivent pas."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "La fiche Google",
+      "title": "Vente en ligne seule ? *Pas de fiche.*",
+      "body": "Google réserve les fiches aux entreprises en contact direct avec leurs clients. Un atelier ouvert au public, même sur rendez-vous, y a droit."
+    },
+    {
+      "type": "statement",
+      "eyebrow": "Les IA",
+      "title": "ChatGPT compose *la sortie entière*.",
+      "body": "« Atelier parfum et déjeuner dans un village depuis Cannes » : ton adresse peut y figurer si elle est décrite clairement à plusieurs endroits."
+    },
+    {
+      "type": "list",
+      "eyebrow": "Par où commencer",
+      "title": "Ta *checklist*",
+      "items": [
+        {
+          "t": "Une fiche Google en règle",
+          "sub": "Catégorie, horaires exacts, photos récentes"
+        },
+        {
+          "t": "Une page par prestation",
+          "sub": "Durée, prix, langue, réservation"
+        },
+        {
+          "t": "L'anglais sur ces pages",
+          "sub": "Surtout à Mougins et Valbonne"
+        },
+        {
+          "t": "Des mentions ailleurs",
+          "sub": "Office de tourisme, guides, presse locale"
+        }
+      ]
+    },
+    {
+      "type": "cta",
+      "eyebrow": "Parlons-en",
+      "title": "Visible depuis *le littoral*.",
+      "body": "Le guide complet est en lien dans la bio.",
+      "cta": "DM « GRASSE » et on regarde ta fiche ensemble."
+    }
+  ],
+  "caption": "Ton atelier à Grasse ou ta table à Mougins sortent-ils quand un visiteur logé à Cannes cherche quoi faire demain ?\n\nLe SEO à Grasse, Mougins et Valbonne se joue sur des clients qui ne dorment pas sur place. Ils tapent « atelier parfum Grasse depuis Nice » ou « restaurant Mougins village » depuis leur hôtel du littoral. Une fiche Google en règle, une page d'accès et des pages de prestations avec durée et prix leur répondent, et donnent à ChatGPT et Gemini de quoi te citer.\n\nEnregistre ce post pour ta prochaine mise à jour de site, et envoie-le à un artisan ou un restaurateur de l'arrière-pays. Le guide complet est en lien dans la bio.",
+  "hashtags": [
+    "#seolocal",
+    "#grasse",
+    "#mougins",
+    "#valbonne",
+    "#cotedazur"
+  ],
+  "stories": [
+    "Le visuel carré (card.jpg) avec un sticker lien vers https://anthonyprofit.com/blog/seo-grasse-mougins-valbonne/ : « Le guide complet est ici ».",
+    "Sondage sur fond uni : « Tes clients viennent surtout… » Réponses : « Du coin » / « Du littoral pour la journée ».",
+    "Slide 03 du carrousel (la page d'accès) avec le texte : « Ton site explique-t-il comment venir depuis Cannes ou Nice ? »",
+    "Boîte à questions : « Ta question sur Google Maps ou ChatGPT pour ton commerce de l'arrière-pays ? »"
+  ],
+  "reel": "Plan 1, texte à l'écran : « Clients logés à Cannes ». Face caméra sur la Croisette, à Cannes : « Si tu as un atelier à Grasse ou un resto à Mougins, ton client est peut-être ici ce soir, à son hôtel, en train de chercher quoi faire demain. Il tape \"atelier parfum Grasse depuis Cannes\". Alors écris cette page sur ton site : le temps de trajet, où se garer, combien de temps dure ta prestation, son prix et comment réserver. C'est ce que Google et ChatGPT reprennent pour lui répondre. » Fin : « Le guide complet est en lien dans ma bio. »"
+}
